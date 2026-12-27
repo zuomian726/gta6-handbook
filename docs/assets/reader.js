@@ -149,8 +149,17 @@ panel.addEventListener('close',()=>{
  id('results').replaceChildren();pendingImport=null;
 });
 panel.addEventListener('click',ev=>{if(ev.target===panel){const r=panel.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)closePanel()}});
+let revealFrame;
+function cancelReveal(){
+ if(revealFrame!==undefined)cancelAnimationFrame(revealFrame);
+ revealFrame=undefined;
+ manualMove=false;
+ clearTimeout(scrollTimer);
+}
 function reveal(e,flash=false){
  if(!e)return;
+ // Only the latest destination may realign the viewport or save a reading position.
+ cancelReveal();
  const s=e.closest('.chapter');
  const filters=s && $('[data-unchecked]',s);
  if(e.hidden && filters){filters.setAttribute('aria-pressed','false');updateChecks(s)}
@@ -162,7 +171,8 @@ function reveal(e,flash=false){
  manualMove=true;
  e.scrollIntoView({block:'start',behavior:'instant'});
  if(flash){e.classList.remove('lit');void e.offsetWidth;e.classList.add('lit')}
- requestAnimationFrame(()=>{
+ revealFrame=requestAnimationFrame(()=>{
+    revealFrame=undefined;
     if(!e.isConnected){manualMove=false;return}
     if(e.getBoundingClientRect().top<$('.mast').offsetHeight-2)e.scrollIntoView({block:'start'});
     track();manualMove=false;
@@ -268,7 +278,7 @@ async function follow(target,update=true){
     }
     updatePlaces();
     if(point && id(name)){id(name).open=true;reveal(id(name),true)}else reveal(id('atlas'));
- }else if(name==='cover'){scrollTo(0,0);track()}
+ }else if(name==='cover'){cancelReveal();scrollTo(0,0);track()}
  else {
     if(name==='atlas'){resetPlaceInput();updatePlaces()}
     reveal(entry,!Object.hasOwn(listNames,name));
