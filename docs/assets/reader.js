@@ -17,6 +17,7 @@ const tokens=q=>fold(q.slice(0,120)).trim().split(/\s+/).filter(Boolean);
 let active='cover', toastTimer, scrollTimer, tocFocus=null, typingTimer, lastY=0, loadingPlaces;
 let manualMove=false, scope='all', extraHits=0, data=[], lookup=[], offset=0, searchToken=0;
 let placeById=new Map(), filtered=[], catalog=[], pinOptions={}, areaOptions={};
+const bySearchID=new Map();
 let persist=true, clearPending=false;
 const empty=()=>({type:'md',theme:'system',read:'cover',marks:[],done:[],visited:[]});
 let saved=empty();
@@ -172,7 +173,7 @@ function loadPlaces(){
  if(loadingPlaces)return loadingPlaces;
  loadingPlaces=new Promise((resolve,reject)=>{
     const script=document.createElement('script');
-    script.src='assets/places.js?v=20261227-2';
+    script.src='assets/places.js?v=20261227-3';
     script.onload=()=>{
         if(!Array.isArray(window.guidePoints)){reject(new Error('索引不可用'));return}
         data=window.guidePoints;
@@ -181,6 +182,7 @@ function loadPlaces(){
         lookup=data.map((row,i)=>{
             const [pin,kind,area,name,x,y,cell,what,cue,near,,detail]=row;
             placeById.set(pin,i);
+            bySearchID.set(pin.toLowerCase(),i);
             return fold([name,pin,area,areaOptions[area],pinOptions[kind].label,pinOptions[kind].alias,cell,x,y,what,cue,near,detail].join(' '));
         });
         saved.visited=saved.visited.filter(k=>placeById.has(k));visited=new Set(saved.visited);
@@ -200,7 +202,7 @@ function matchesPin(i,words){
 function updatePlaces(){
  if(!lookup.length){loadPlaces();return}
  const phrase=id('place-query').value.trim(),words=tokens(phrase),kind=id('kind').value,area=id('area').value,all=id('show-special').checked,visits=id('visits').value;
- const exact=placeById.get(phrase.toLowerCase());
+ const exact=bySearchID.get(fold(phrase));
  filtered=[];
  for(let i=0;i<data.length;i++){
     const row=data[i];
@@ -219,8 +221,10 @@ function paintPlaces(){
     const sum=node('summary','');
     sum.append(node('b',cell),node('span',name),node('span',areaOptions[area],'more'),node('i',''));
     d.append(sum);
-    d.append(node('p',[pinOptions[kind].label,what,special?'终极版专属':''].filter(Boolean).join(' · ')));
-    if(near || cue)d.append(node('p',[near,cue].filter(Boolean).join('　/　')));
+    const labels=new Set([pinOptions[kind].label,...what.split(' · '),special?'终极版专属':''].filter(Boolean));
+    d.append(node('p',[...labels].join(' · ')));
+    if(near)d.append(node('p',near));
+    if(cue)d.append(node('p','社区线索　'+cue,'clue-label'));
     if(detail)d.append(node('p',detail,'muted'));
     d.append(node('p','X '+x+'　Y '+y+'　·　'+pin,'pinref'));
     const last=node('div','','pin-tools');
@@ -317,7 +321,7 @@ async function runSearch(){
  if(scope==='all'||scope==='pin'){
     counter.textContent='正在查询地点…';
     if(await loadPlaces()){
-        const indexed=placeById.get(query.toLowerCase());
+        const indexed=bySearchID.get(fold(query));
         pins=indexed===undefined?data.reduce((acc,v,i)=>{if(matchesPin(i,words))acc.push(i);return acc},[]):[indexed];
     }
     if(token!==searchToken)return;
@@ -366,6 +370,12 @@ document.addEventListener('click',event=>{
     return;
  }
  if(t.classList.contains('shade')){toggleToc(false);return}
+ if(t.dataset.clue){
+    id('kind').value=t.dataset.clue;
+    id('place-query').value=t.dataset.word;
+    updatePlaces();
+    return;
+ }
  if(t.dataset.copy){copyLink(t.dataset.copy);return}
  if(t.dataset.star){mark(t.dataset.star);return}
  if(t.dataset.scope){
