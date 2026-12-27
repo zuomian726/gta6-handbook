@@ -13,9 +13,9 @@
 <meta property="og:image" content="https://zuomian726.github.io/gta6-handbook/assets/cover.jpg">
 <meta property="og:type" content="book">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css?v=3f351f89">
-<link rel="stylesheet" href="assets/print.css?v=3f351f89" media="print">
-<script src="assets/reader.js?v=3f351f89" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=1e74b374">
+<link rel="stylesheet" href="assets/print.css?v=1e74b374" media="print">
+<script src="assets/reader.js?v=1e74b374" defer></script>
 </head>
 <body>
 <a class="skip" href="#cover">跳至正文</a>
@@ -1448,7 +1448,8 @@
 <p class="smallnote">展开剧情章节会看到任务名称。下载的书稿和电子书含展开后的全部任务。</p>
 <fieldset><legend>阅读记录</legend><div class="prefs"><button id="save-file">导出备份</button><button id="open-file">导入备份</button></div>
 <input id="read-file" type="file" accept=".json,application/json" hidden>
-<p class="smallnote" id="file-help" role="status">导出书签、清单、打卡和阅读偏好。明文文件只在本机处理。</p></fieldset>
+<p class="smallnote" id="file-help" role="status">导出书签、清单、打卡和阅读偏好。明文文件只在本机处理。续读条目仅保存在当前浏览器，备份记录到章。</p>
+<button type="button" id="purge-settings" aria-controls="confirm">清除本浏览器的阅读记录</button></fieldset>
 <div class="downloads"><a href="handbook.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13m-5-5l5 5 5-5M4 16v4h16v-4"/></svg> PDF</a><a href="handbook.epub" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13m-5-5l5 5 5-5M4 16v4h16v-4"/></svg> EPUB</a><a href="reader-offline.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13m-5-5l5 5 5-5M4 16v4h16v-4"/></svg> 离线网页</a></div>
 </section>
 <section id="import-preview" hidden><p id="incoming"></p><p class="smallnote">会合并书签、清单与地点打卡，并采用备份里的阅读位置与偏好。已有勾选和书签会保留。</p><div class="prefs"><button id="abort-file">取消</button><button id="apply-file">确认导入</button></div></section>

@@ -80,6 +80,18 @@ main{max-width:940px;margin-inline:auto;padding:32px 0 0;width:100%;min-width:0}
 .paths svg{position:absolute;right:9px;top:26px;opacity:0;transition:opacity .2s}.paths a:hover svg{opacity:1}
 .introblock{padding-top:6px}.introblock h3{font-size:19px;margin-bottom:12px}.introblock p{font-size:.93em;color:var(--sub)}
 .resume{margin-top:18px;font-size:14px}.resume a{padding:10px 0}
+.resume a{display:block;overflow-wrap:anywhere;line-height:1.6}
+.record .cited{display:inline-flex;min-height:30px;align-items:center;color:var(--green);font:600 13px/1.5 var(--sans);padding:3px 0}
+.record .cited:hover{text-decoration:underline}
+.citation-info{padding:18px;border-radius:12px;background:var(--soft);overflow-wrap:anywhere}
+.citation-info h3{margin:6px 0 14px;font:700 20px/1.5 var(--serif)}
+.citation-links{display:flex;gap:7px 17px;align-items:center;flex-wrap:wrap;font:580 14px/1.5 var(--sans)}
+.citation-links a{padding:9px 0}
+.citation-links .small{margin-left:auto}
+.citation-count{font-size:15px;margin:26px 0 4px}
+.citation-entries .hit[aria-current]{background:var(--soft);padding:10px}
+.citation-entries .from-here{color:var(--green);font-weight:630}
+#purge-settings{display:block;min-height:42px;text-align:left;color:var(--red);font-size:14px;text-decoration:underline;text-underline-offset:3px}
 .downloads{gap:10px;flex-wrap:wrap;margin-top:22px}
 .downloads a,.outlinks a{border:1px solid var(--line);border-radius:8px;padding:10px 16px;gap:8px;color:var(--green);font-size:14px;text-decoration:none}
 .downloads a:hover,.outlinks a:hover{background:var(--soft)}
@@ -108,6 +120,10 @@ main{max-width:940px;margin-inline:auto;padding:32px 0 0;width:100%;min-width:0}
 .topic footer,.step footer,.trip footer{margin-top:17px;font-size:14px;line-height:1.7;flex-wrap:wrap}
 .refs{font:12px/1.75 var(--mono);letter-spacing:.01em;color:var(--sub)}
 .refs a{text-decoration:none}.refs a:hover{text-decoration:underline}.refs span{font:12px var(--sans);margin-right:5px}
+@media screen and (max-width:930px),screen and (any-pointer:coarse){
+ .refs a{display:inline-flex;align-items:center;justify-content:center;min-width:36px;min-height:36px;vertical-align:middle}
+ .refs a:active{border-radius:6px;background:var(--soft)}
+}
 .where{display:inline-flex;align-items:center;font-size:13px;gap:5px}.where svg{height:15px;width:15px}
 .see-also{display:inline-flex;gap:7px 13px;align-items:baseline;flex-wrap:wrap;font-size:13px}
 .see-also>span{color:var(--sub);font-size:12px}

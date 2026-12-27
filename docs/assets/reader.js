@@ -27,6 +27,7 @@ try{
     saved.theme=['light','dark','system'].includes(prior.theme)?prior.theme:'system';
     saved.type=['sm','md','lg'].includes(prior.type)?prior.type:'md';
     saved.read=Object.hasOwn(listNames,prior.read)?prior.read:'cover';
+    if(typeof prior.spot==='string' && prior.spot.length<=120)saved.spot=prior.spot;
     for(const [field,selector] of [['marks','[data-star]'],['done','[data-check]']]){
         const valid=new Set($$(selector).map(b=>b.dataset.star||b.dataset.check));
         if(Array.isArray(prior[field]))saved[field]=[...new Set(prior[field].filter(k=>valid.has(k)))];
@@ -69,6 +70,7 @@ function track(){
  for(const section of sections){if(section.getBoundingClientRect().top<=top)current=section.id;else break}
  if(scrollY>=html.scrollHeight-innerHeight-6 && scrollY>300)current='rights';
  if(current!==active || !navigation[0].hasAttribute('aria-current')){
+    if(current==='cover' && active!==current)renderResume();
     active=current;
     id('section-name').textContent=listNames[active];
     for(const a of navigation){
@@ -84,7 +86,7 @@ function track(){
  id('totop').hidden=scrollY<840;
  if(!manualMove && !clearPending && scrollY>0 && Math.abs(lastY-scrollY)>5 && active!=='cover'){
     clearTimeout(scrollTimer);lastY=scrollY;
-    scrollTimer=setTimeout(()=>{if(active!=='cover'){saved.read=active;store()}},250);
+    scrollTimer=setTimeout(()=>noteReading(id(active)),250);
  }
 }
 function setMark(button){
@@ -132,21 +134,26 @@ function scoreAll(){
  for(const b of $$('[data-check]'))b.checked=saved.done.includes(b.dataset.check);
  for(const el of $$('[data-score]'))updateChecks(el.closest('.chapter'));
 }
-function openPanel(name){
- const labels={searchpane:'搜索全书',prefs:'阅读设置',marks:'我的书签',confirm:'清除阅读记录？','import-preview':'确认导入阅读记录'};
+function openPanel(name,caption){
+ const labels={searchpane:'搜索全书',prefs:'阅读设置',marks:'我的书签',sourcecard:'参考文献',confirm:'清除阅读记录？','import-preview':'确认导入阅读记录'};
  for(const section of $$('section',panel))section.hidden=section.id!==name;
- id('paneltitle').textContent=labels[name];
+ id('paneltitle').textContent=caption||labels[name];
  if(!panel.open)panel.showModal();
  panel.scrollTop=0;document.body.style.overflow='hidden';
  if(name==='searchpane'){search.focus();search.select();runSearch()}
  if(name==='marks')showMarks();
  if(name==='confirm')id('leave').focus();
 }
-function closePanel(){if(panel.open)panel.close()}
+function closePanel(){
+ if(!panel.open)return;
+ panel.close();
+ // Restore page width before measuring the destination, including non-overlay scrollbars.
+ document.body.style.overflow='';
+}
 panel.addEventListener('close',()=>{
  if(panel.open)return;
  document.body.style.overflow='';searchToken++;clearTimeout(typingTimer);
- id('results').replaceChildren();pendingImport=null;
+ id('results').replaceChildren();citationCard.replaceChildren();pendingImport=null;
 });
 panel.addEventListener('click',ev=>{if(ev.target===panel){const r=panel.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)closePanel()}});
 let revealFrame;
@@ -170,13 +177,15 @@ function reveal(e,flash=false){
  }
  manualMove=true;
  e.scrollIntoView({block:'start',behavior:'instant'});
+ const alignedY=scrollY;
  if(flash){e.classList.remove('lit');void e.offsetWidth;e.classList.add('lit')}
  revealFrame=requestAnimationFrame(()=>{
     revealFrame=undefined;
     if(!e.isConnected){manualMove=false;return}
+    if(Math.abs(alignedY-scrollY)>4){manualMove=false;lastY=alignedY;track();return}
     if(e.getBoundingClientRect().top<$('.mast').offsetHeight-2)e.scrollIntoView({block:'start'});
-    track();manualMove=false;
-    if(s && s.id!=='cover' && !clearPending){saved.read=s.id;store()}
+    track();manualMove=false;lastY=scrollY;
+    noteReading(s,e);
  });
 }
 function loadPlaces(){
@@ -372,6 +381,7 @@ document.addEventListener('click',event=>{
  if(t.matches('a[href^="#"]')){
     event.preventDefault();
     const attr=t.getAttribute('href');
+    if(attr.startsWith('#ref-') && t.closest('.refs') && viewCitation(attr.slice(1),t.closest(passageSelector)||t.closest('.chapter')))return;
     if(t.dataset.kind!==undefined){
         const param=new URLSearchParams({kind:t.dataset.kind,q:t.dataset.q||''});
         follow('#atlas?'+param.toString());
@@ -380,6 +390,7 @@ document.addEventListener('click',event=>{
     return;
  }
  if(t.classList.contains('shade')){toggleToc(false);return}
+ if(t.dataset.citations){viewCitation(t.dataset.citations);return}
  if(t.dataset.clue){
     id('kind').value=t.dataset.clue;
     id('place-query').value=t.dataset.word;
@@ -414,13 +425,13 @@ document.addEventListener('click',event=>{
     case 'bookmarks':openMarkList();break;
     case 'settings':openPanel('prefs');break;
     case 'dismiss':case 'leave':closePanel();break;
-    case 'purge':openPanel('confirm');break;
+    case 'purge-settings':case 'purge':openPanel('confirm');break;
     case 'forget':
         clearTimeout(scrollTimer);clearPending=true;
         try{localStorage.removeItem(key)}catch{persist=false}
         saved=empty();appearance();scoreAll();$$('[data-star]').forEach(setMark);
         visited=new Set();if(data.length){resetPlaceInput();updatePlaces()}
-        id('resume').hidden=true;
+        renderResume();
         closePanel();toast('已清除阅读记录');break;
     case 'prev':movePlaces(-1);break;
     case 'next':movePlaces(1);break;
@@ -470,6 +481,106 @@ window.addEventListener('afterprint',()=>{
  for(const el of stateForPrint)el.tagName==='DETAILS'?el.open=false:el.hidden=true;
  stateForPrint=[];
 });
+/* The optional local cursor is a stable section ID, never search text or a pixel offset.
+   Keep exported chapter IDs compatible with native and older file readers. */
+const passageSelector='.topic[id],.step[id],.trip[id],.group-title[id],.record[id]';
+function safePassage(chapter,key){
+ if(!chapter||typeof key!=='string'||!key||key.length>120)return;
+ const el=id(key);
+ return el?.matches(passageSelector) && el.closest('.chapter')===chapter ? el : undefined;
+}
+function passageName(el){
+ if(el.closest('details.spoiler')){
+    const labels={m:'主线',s:'支线',t:'成就'};
+    return (labels[el.id[0]]||'项目')+' '+el.id.slice(1)+'（含剧透）';
+ }
+ return el.dataset.title||el.dataset.name||$('h3',el)?.textContent||'';
+}
+function noteReading(chapter,item){
+ if(!chapter || clearPending || chapter.id==='cover' || !Object.hasOwn(listNames,chapter.id))return;
+ if(!item){
+    const line=$('.mast').offsetHeight+Math.min(150,innerHeight*.21);
+    for(const e of $$(passageSelector,chapter)){
+      const r=e.getBoundingClientRect();
+      if(!r.height)continue;
+      if(r.top>line)break;
+      if(r.bottom>=line-110 || e.matches('.group-title'))item=e;
+    }
+ }
+ const selected=safePassage(chapter,item?.id);
+ const spot=selected?.id||'';
+ if(saved.read===chapter.id && saved.spot===spot)return;
+ saved.read=chapter.id;saved.spot=spot;store();
+}
+function renderResume(){
+ const resume=id('resume'),chapter=id(saved.read);
+ resume.replaceChildren();resume.hidden=!chapter||saved.read==='cover';
+ if(resume.hidden)return;
+ const passage=safePassage(chapter,saved.spot);
+ const label=passage && passageName(passage);
+ const link=node('a','接着上次阅读　·　'+listNames[saved.read]+(label?' / '+label:'')+' →');
+ link.href='#'+(passage||chapter).id;
+ resume.append(link);
+}
+/* Footnotes stay as ordinary links without script. When enhanced, readers can inspect
+   sources without losing their place, or find other passages citing the same work. */
+const sourceReaders=new Map();
+const citationCard=node('section','');
+citationCard.hidden=true;
+citationCard.id='sourcecard';
+panel.append(citationCard);
+for(const link of $$('#pages .refs a[href^="#ref-"]')){
+ const key=link.getAttribute('href').slice(1);
+ const entry=id(key),chapter=link.closest('.chapter');
+ if(!entry?.matches('#references .record') || !chapter)continue;
+ const origin=link.closest(passageSelector)||chapter;
+ if(!sourceReaders.has(key))sourceReaders.set(key,new Set());
+ sourceReaders.get(key).add(origin);
+ link.setAttribute('aria-haspopup','dialog');
+ link.setAttribute('aria-label','参考文献 '+link.textContent+' '+entry.dataset.title);
+}
+for(const [key,readers] of sourceReaders){
+ const entry=id(key),button=node('button','文中引用 · '+readers.size+' 处','cited screen');
+ button.type='button';button.dataset.citations=key;
+ button.setAttribute('aria-label','文中引用 · '+readers.size+' 处，查看引用《'+entry.dataset.title+'》的条目');
+ button.setAttribute('aria-haspopup','dialog');
+ $('em',entry).after(button);
+}
+function viewCitation(key,origin){
+ const readers=sourceReaders.get(key),entry=id(key);
+ if(!readers?.size||!entry)return false;
+ const meta=node('div','','citation-info');
+ const position=$('small',entry).textContent;
+ meta.append(node('p',$('em',entry).textContent,'smallnote'),node('h3',entry.dataset.title));
+ const external=$('a',entry).cloneNode(false);
+ external.textContent='打开原文 ↗';
+ const links=node('div','','citation-links');
+ links.append(external);
+ if(origin){
+   const ref=node('a','在附录中查看');
+   ref.href='#'+entry.id;links.append(ref);
+ }
+ const leave=node('button',origin?'返回正文':'返回文献','small');
+ leave.type='button';leave.addEventListener('click',closePanel);
+ links.append(leave);meta.append(links);
+ const heading=node('h3','文中引用 · '+readers.size+' 处','citation-count');
+ const list=node('div','','citation-entries');
+ for(const passage of readers){
+   const section=passage.closest('.chapter');
+   const subtitle=passage===section?'章节导读':'第 '+section.dataset.number+' 章 · '+section.dataset.name;
+   const item=hit(passageName(passage),subtitle,passage.id);
+   if(passage===origin){
+      item.setAttribute('aria-current','location');
+      item.append(node('span','正在阅读','from-here'));
+   }
+   list.append(item);
+ }
+ citationCard.replaceChildren(meta,heading,list);
+ openPanel('sourcecard','参考文献 '+position);
+ id('dismiss').focus({preventScroll:true});
+ return true;
+}
+
 /* Local progress export. Parse only known IDs and merge only after showing the incoming counts. */
 let pendingImport,visited=new Set(saved.visited);
 const setTip=s=>{id('file-help').textContent=s};
@@ -509,9 +620,7 @@ id('apply-file').addEventListener('click',()=>{
  for(const k of ['done','marks','visited'])pendingImport[k]=[...new Set([...pendingImport[k],...saved[k]])];
  saved=pendingImport;pendingImport=null;visited=new Set(saved.visited);
  clearPending=false;store();appearance();scoreAll();$$('[data-star]').forEach(setMark);if(data.length)updatePlaces();
- const resume=id('resume');resume.replaceChildren();
- if(saved.read!=='cover'){const a=node('a','接着上次阅读　·　'+listNames[saved.read]+' →');a.href='#'+saved.read;resume.append(a)}
- resume.hidden=saved.read==='cover';closePanel();toast(persist?'已合并阅读记录':'仅在本次阅读中合并了记录');
+ renderResume();closePanel();toast(persist?'已合并阅读记录':'仅在本次阅读中合并了记录');
 });
 function visitButton(pin){
  let yes=visited.has(pin);
@@ -775,10 +884,7 @@ else window.addEventListener('resize',scheduleMap);
 
 appearance();scoreAll();$$('[data-star]').forEach(setMark);html.classList.add('enhanced');
 if(!/Mac|iPhone|iPad/.test(navigator.platform))$('kbd').textContent='Ctrl K';
-if(saved.read!=='cover'){
- const a=node('a','接着上次阅读　·　'+listNames[saved.read]+' →');
- a.href='#'+saved.read;id('resume').append(a);id('resume').hidden=false;
-}
+renderResume();
 if('IntersectionObserver' in window){
  const observe=new IntersectionObserver(entries=>{
     if(entries.some(e=>e.isIntersecting)){loadPlaces();observe.disconnect()}
