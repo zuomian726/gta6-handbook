@@ -188,6 +188,17 @@ function reveal(e,flash=false){
     noteReading(s,e);
  });
 }
+// The first map response may arrive after the reader has turned to an appendix.
+// Only compensate for a shift the browser hasn't already anchored. Measuring
+// the current view also preserves a manual scroll made during the download.
+function finishPlaces(change){
+ const lookupBox=id('lookup'),edge=lookupBox.getBoundingClientRect().bottom;
+ const above=edge<=$('.mast').getBoundingClientRect().bottom;
+ change();
+ if(!above)return;
+ const shift=lookupBox.getBoundingClientRect().bottom-edge;
+ if(Math.abs(shift)>1)window.scrollBy({top:shift,behavior:'instant'});
+}
 function loadPlaces(){
  if(loadingPlaces)return loadingPlaces;
  loadingPlaces=new Promise((resolve,reject)=>{
@@ -205,12 +216,12 @@ function loadPlaces(){
             return fold([name,pin,area,areaOptions[area],pinOptions[kind].label,pinOptions[kind].alias,cell,x,y,what,cue,near,detail].join(' '));
         });
         saved.visited=saved.visited.filter(k=>placeById.has(k));visited=new Set(saved.visited);
-        updatePlaces();resolve(true);
+        finishPlaces(updatePlaces);resolve(true);
     };
     script.onerror=()=>reject(new Error('地点索引载入失败'));
     if(Array.isArray(window.guidePoints))queueMicrotask(script.onload);else document.head.append(script);
  }).catch(()=>{
-    id('places-count').textContent='地点数据未载入。可重试或使用下方数据链接。';
+    finishPlaces(()=>{id('places-count').textContent='地点数据未载入。可重试或使用下方数据链接。'});
     loadingPlaces=null;return false;
  });
  return loadingPlaces;
