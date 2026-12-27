@@ -109,6 +109,15 @@ main{max-width:940px;margin-inline:auto;padding:32px 0 0;width:100%;min-width:0}
 .refs{font:12px/1.75 var(--mono);letter-spacing:.01em;color:var(--sub)}
 .refs a{text-decoration:none}.refs a:hover{text-decoration:underline}.refs span{font:12px var(--sans);margin-right:5px}
 .where{display:inline-flex;align-items:center;font-size:13px;gap:5px}.where svg{height:15px;width:15px}
+.see-also{display:inline-flex;gap:7px 13px;align-items:baseline;flex-wrap:wrap;font-size:13px}
+.see-also>span{color:var(--sub);font-size:12px}
+.see-also a{text-decoration:none}.see-also a:hover{text-decoration:underline}
+.in-this-chapter{margin:0 0 29px;border-block:1px solid var(--line);color:var(--green)}
+.in-this-chapter>summary{font-size:.9em;color:var(--green);padding:13px 4px}
+.in-this-chapter>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));column-gap:30px;padding-bottom:12px}
+.in-this-chapter a{font:540 .92em/1.5 var(--sans);display:flex;align-items:center;gap:15px;min-height:44px;padding:10px 4px;border-top:1px dotted var(--line);color:var(--text);text-decoration:none}
+.in-this-chapter a:hover{color:var(--green);background:var(--soft)}
+.in-this-chapter b{font:italic 600 1.1em/1.2 Georgia,serif;color:var(--red)}
 .inset{padding:20px 26px;margin:20px 0 28px;background:var(--soft);border-left:3px solid var(--green);font-size:.94em}
 .inset h4{font-size:1.08em;color:var(--green);margin-bottom:8px}.inset p{max-width:46em}
 .group-title{margin:36px 0 14px;align-items:baseline}.group-title h3{font-size:1.32em}.group-title>span{color:var(--sub);font:13px var(--sans)}

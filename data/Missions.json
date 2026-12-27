@@ -13,7 +13,11 @@
    "games",
    "ppstory"
   ],
-  "art": "keys"
+  "art": "keys",
+  "related": [
+   "a01",
+   "a02"
+  ]
  },
  {
   "id": "m02",
@@ -29,7 +33,11 @@
    "games",
    "ppstory"
   ],
-  "art": "keys"
+  "art": "keys",
+  "related": [
+   "a58",
+   "a26"
+  ]
  },
  {
   "id": "m03",
@@ -44,7 +52,10 @@
    "games",
    "ppstory"
   ],
-  "art": "keys"
+  "art": "keys",
+  "related": [
+   "a45"
+  ]
  },
  {
   "id": "m04",
@@ -132,7 +143,11 @@
    "games",
    "ppstory"
   ],
-  "art": "keys"
+  "art": "keys",
+  "related": [
+   "a55",
+   "s10"
+  ]
  },
  {
   "id": "m10",
@@ -162,7 +177,11 @@
    "games",
    "ppstory"
   ],
-  "art": "keys"
+  "art": "keys",
+  "related": [
+   "a04",
+   "a41"
+  ]
  },
  {
   "id": "m12",
@@ -193,7 +212,11 @@
    "games",
    "ppstory"
   ],
-  "art": "keys"
+  "art": "keys",
+  "related": [
+   "a24",
+   "a11"
+  ]
  },
  {
   "id": "m14",
@@ -208,7 +231,10 @@
    "games",
    "ppstory"
   ],
-  "art": "keys"
+  "art": "keys",
+  "related": [
+   "a42"
+  ]
  },
  {
   "id": "m15",
@@ -326,7 +352,10 @@
    "games",
    "ppstory"
   ],
-  "art": "keys"
+  "art": "keys",
+  "related": [
+   "a43"
+  ]
  },
  {
   "id": "m23",
@@ -370,7 +399,10 @@
    "games",
    "ppstory"
   ],
-  "art": "port"
+  "art": "port",
+  "related": [
+   "a40"
+  ]
  },
  {
   "id": "m26",
@@ -416,7 +448,11 @@
    "games",
    "ppstory"
   ],
-  "art": "port"
+  "art": "port",
+  "related": [
+   "a09",
+   "a23"
+  ]
  },
  {
   "id": "m29",
@@ -445,7 +481,11 @@
    "games",
    "ppstory"
   ],
-  "art": "port"
+  "art": "port",
+  "related": [
+   "a04",
+   "m31"
+  ]
  },
  {
   "id": "m31",
@@ -461,7 +501,11 @@
    "games",
    "ppstory"
   ],
-  "art": "port"
+  "art": "port",
+  "related": [
+   "a04",
+   "a41"
+  ]
  },
  {
   "id": "m32",
@@ -506,7 +550,10 @@
    "games",
    "ppstory"
   ],
-  "art": "vice"
+  "art": "vice",
+  "related": [
+   "r02"
+  ]
  },
  {
   "id": "m35",
@@ -713,7 +760,10 @@
    "games",
    "ppstory"
   ],
-  "art": "vice"
+  "art": "vice",
+  "related": [
+   "s28"
+  ]
  },
  {
   "id": "m49",
@@ -829,7 +879,10 @@
    "games",
    "ppstory"
   ],
-  "art": "vice"
+  "art": "vice",
+  "related": [
+   "a46"
+  ]
  },
  {
   "id": "m57",
@@ -989,7 +1042,10 @@
    "games",
    "ppstory"
   ],
-  "art": "mill"
+  "art": "mill",
+  "related": [
+   "a25"
+  ]
  },
  {
   "id": "m68",
@@ -1119,7 +1175,11 @@
    "games",
    "ppstory"
   ],
-  "art": "mill"
+  "art": "mill",
+  "related": [
+   "a08",
+   "a35"
+  ]
  },
  {
   "id": "m77",
@@ -1176,7 +1236,10 @@
    "games",
    "ppstory"
   ],
-  "art": "mill"
+  "art": "mill",
+  "related": [
+   "a08"
+  ]
  },
  {
   "id": "m81",
@@ -1335,6 +1398,9 @@
    "games",
    "ppstory"
   ],
-  "art": "coast"
+  "art": "coast",
+  "related": [
+   "a43"
+  ]
  }
 ]

@@ -10,6 +10,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a07",
+   "a43"
   ]
  },
  {
@@ -23,6 +27,11 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a06",
+   "a07",
+   "a37"
   ]
  },
  {
@@ -37,6 +46,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "t43",
+   "a12"
   ]
  },
  {
@@ -51,6 +64,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a28",
+   "g11"
   ]
  },
  {
@@ -65,6 +82,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "t49",
+   "a28"
   ]
  },
  {
@@ -79,6 +100,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "t39",
+   "g09"
   ]
  },
  {
@@ -93,6 +118,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "t34",
+   "a28"
   ]
  },
  {
@@ -107,6 +136,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a24",
+   "g09"
   ]
  },
  {
@@ -121,6 +154,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a24",
+   "g06"
   ]
  },
  {
@@ -135,6 +172,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a11",
+   "a24"
   ]
  },
  {
@@ -149,6 +190,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "t40",
+   "g04"
   ]
  },
  {
@@ -163,6 +208,11 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a23",
+   "a10",
+   "t26"
   ]
  },
  {
@@ -176,7 +226,13 @@
   "map": "treasure",
   "sources": [
    "check",
-   "neon"
+   "neon",
+   "treasure"
+  ],
+  "related": [
+   "a55",
+   "a14",
+   "t23"
   ]
  },
  {
@@ -191,6 +247,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a16",
+   "t30"
   ]
  },
  {
@@ -205,6 +265,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a13",
+   "t31"
   ]
  },
  {
@@ -219,6 +283,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a14",
+   "a55"
   ]
  },
  {
@@ -233,6 +301,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a16",
+   "a54"
   ]
  },
  {
@@ -247,6 +319,11 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a27",
+   "t28",
+   "s08"
   ]
  },
  {
@@ -260,7 +337,12 @@
   "map": "flamingo",
   "sources": [
    "check",
-   "neon"
+   "neon",
+   "flamingo"
+  ],
+  "related": [
+   "a52",
+   "a36"
   ]
  },
  {
@@ -269,12 +351,18 @@
   "group": "探索与活动",
   "title": "特殊播放列表",
   "english": "Unique Playlists",
-  "body": "做完 2 组。地图上的各个分段只是一组中的步骤，最后再核对整组进度。",
+  "body": "第一组四张海报，第二组一张。确认两组都已解锁，地图上七个候选点仅供查找。",
   "target": 2,
   "map": "playlist",
   "sources": [
    "check",
-   "neon"
+   "neon",
+   "playlist",
+   "poster"
+  ],
+  "related": [
+   "a53",
+   "a58"
   ]
  },
  {
@@ -283,12 +371,17 @@
   "group": "探索与活动",
   "title": "发现造型",
   "english": "Styles",
-  "body": "完成 79 项中的 70 项。翻过杂志后留意穿搭、纹身和腕表是否也登记到了图鉴。",
+  "body": "79 项中收集 70 项，包含 45 项杂志造型和 34 款腕表。按图鉴中的四个分类核对。",
   "target": 70,
   "map": "watch",
   "sources": [
    "check",
-   "neon"
+   "neon",
+   "styles"
+  ],
+  "related": [
+   "a54",
+   "a44"
   ]
  },
  {
@@ -303,6 +396,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a30",
+   "t19"
   ]
  },
  {
@@ -317,6 +414,9 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a30"
   ]
  },
  {
@@ -331,6 +431,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a32",
+   "t17"
   ]
  },
  {
@@ -339,13 +443,19 @@
   "group": "探索与活动",
   "title": "玩过的电子游戏",
   "english": "Video Games",
-  "body": "启动 4 款不同的游戏即可，另有成就要求通关一款。记下玩过的名称。",
+  "body": "家用游戏机上的三款和外面街机上的一款，各玩过一次。另有成就要求任选一款通关。",
   "target": 4,
   "map": "arcade",
   "sources": [
    "check",
-   "neon"
-  ]
+   "neon",
+   "arcade"
+  ],
+  "related": [
+   "a49",
+   "t21"
+  ],
+  "query": "街机"
  },
  {
   "kind": "goal",
@@ -358,8 +468,14 @@
   "map": "arcade",
   "sources": [
    "check",
-   "neon"
-  ]
+   "neon",
+   "sport"
+  ],
+  "related": [
+   "a48",
+   "t16"
+  ],
+  "query": "台球"
  },
  {
   "kind": "goal",
@@ -372,8 +488,14 @@
   "map": "arcade",
   "sources": [
    "check",
-   "neon"
-  ]
+   "neon",
+   "ball"
+  ],
+  "related": [
+   "a48",
+   "t16"
+  ],
+  "query": "迷你高尔夫"
  },
  {
   "kind": "goal",
@@ -386,7 +508,12 @@
   "map": "hoop",
   "sources": [
    "check",
-   "neon"
+   "neon",
+   "sport"
+  ],
+  "related": [
+   "a47",
+   "t16"
   ]
  },
  {
@@ -395,12 +522,18 @@
   "group": "探索与活动",
   "title": "无人机计时",
   "english": "Drone Time Trials",
-  "body": "42 场均需完成。这里记录计时赛完成数，奖杯条件另看成就清单。",
+  "body": "14 个地点，每处三场。前两场达到目标时间，第三场完赛。逐项核对全部 42 场。",
   "target": 42,
   "map": "drone",
   "sources": [
    "check",
-   "neon"
+   "neon",
+   "drone",
+   "topfun"
+  ],
+  "related": [
+   "a50",
+   "t18"
   ]
  },
  {
@@ -415,6 +548,11 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a31",
+   "a51",
+   "t15"
   ]
  },
  {
@@ -428,6 +566,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a29",
+   "t32"
   ]
  },
  {
@@ -441,7 +583,13 @@
   "map": "bret",
   "sources": [
    "check",
-   "neon"
+   "neon",
+   "target"
+  ],
+  "related": [
+   "a56",
+   "t29",
+   "s15"
   ]
  },
  {
@@ -456,6 +604,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a13",
+   "t35"
   ]
  },
  {
@@ -470,6 +622,10 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a28",
+   "a45"
   ]
  },
  {
@@ -484,6 +640,11 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a15",
+   "a26",
+   "a56"
   ]
  }
 ]

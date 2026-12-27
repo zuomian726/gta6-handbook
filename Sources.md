@@ -28,6 +28,11 @@
 - Rockstar Support · [辅助操作、显示、音频与镜头选项](https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features)
 - Rockstar Support · [主机安装问题排查入口](https://support.rockstargames.com/articles/3t8W3cKfObijZuwZuqT2eM/issues-installing-grand-theft-auto-vi)
 - Rockstar Support · [11 月 23 日存档与来电修复](https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s)
+- Rockstar Support · [领取终极版奖励的方法](https://support.rockstargames.com/articles/1tnvcdbUMG0v1yJ1SVn0WU/claiming-ultimate-edition-bonuses-in-grand-theft-auto-vi)
+- Rockstar Support · [预购内容与领取说明](https://support.rockstargames.com/articles/11zWw5XQuGh1h9UDRE9nQs/grand-theft-auto-vi-pre-order-bonus-faq)
+- Rockstar Support · [电台解锁条件及音频设置](https://support.rockstargames.com/articles/3y2wC6RnyZReZ1B30vU8gg/in-game-radio-not-working-in-grand-theft-auto-vi)
+- Rockstar Support · [游戏激活与平台兑换帮助](https://support.rockstargames.com/articles/5gwDh0peG05GQhMej2ukbY/game-activation-for-grand-theft-auto-vi)
+- Rockstar Support · [主机报错的官方排查入口](https://support.rockstargames.com/articles/28kSeQ3zMV0PtXdGOoD8Jo/grand-theft-auto-vi-error-troubleshooting)
 
 ## 流程
 
@@ -41,6 +46,8 @@
 - PC Gamer · [章节与任务列表](https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/)
 - VGC · [分任务攻略入口](https://www.videogameschronicle.com/news/grand-theft-auto-6-complete-walkthrough-hub/)
 - 游民星空 · [简中人物与地名对照（含剧情）](https://www.gamersky.com/handbook/202612/2260225_4.shtml)
+- GTA Xtreme · [任务内重试与已完成任务](https://www.gta-xtreme.com/en/gta-6-replay-missions)
+- GTA6Smash · [检查点、退出与读取旧存档](https://gta6smash.com/guides/gta-6-replay-missions-retry-skip-checkpoint/)
 
 ## 收集
 
@@ -60,6 +67,16 @@
 - PowerPyx · [靶场与金牌分组](https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/)
 - PowerPyx · [书刊、漫画与换书点的计数](https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/)
 - PowerPyx · [水下发现的名称与统计页](https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/)
+- PowerPyx · [可收集的火烈鸟与普通装饰](https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations)
+- PowerPyx · [两组特殊播放列表的扫描条件](https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/)
+- PowerPyx · [发现造型的四类来源](https://www.powerpyx.com/gta-6-all-styles-locations)
+- PowerPyx · [腕表的数量与衣柜记录](https://www.powerpyx.com/gta-6-all-luxury-watches-locations/)
+- PowerPyx · [肯顿委托与成套宝藏](https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites)
+- GTAside · [潜点里的整套宝物与独立发现](https://gtaside.com/tips/gta6/kenton-treasures/)
+- GTABase · [布雷特任务链、提示与进度入口](https://www.gtabase.com/gta-6/strangers/brets-hunting-decks)
+- PowerPyx · [布雷特目标卡的条件与交付](https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts)
+- TechWiser · [两组扫描与海报的辨认线索](https://techwiser.com/all-unique-playlist-locations-gta-6/)
+- GTA.Guide · [造型杂志与腕表分别统计](https://gta.guide/gta-6/guides/style-magazines)
 
 ## 玩法
 
@@ -80,6 +97,30 @@
 - GTA6 Japan · [加油站与补给提示](https://gta6-japan.com/en/tips/fuel-refuel/)
 - PowerPyx · [两名角色的体能与专注成长](https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/)
 - Red Bull · [渔具、饵料与钓鱼操作](https://www.redbull.com/int-en/gta-6-fishing-guide)
+- All Things How · [通讯录与错过的提醒](https://allthings.how/gta-6-how-to-use-phone-call-contacts/)
+- Beebom · [游戏手机的操作与应用](https://beebom.com/gta-6-phone-guide/)
+- Vice Atlas · [界面图示与状态条](https://www.vice-atlas.com/briefings/gta6-hud-explained/)
+- GTA Wiki · [通缉等级和状态标记](https://thegta.wiki/wiki/wanted-level-in-grand-theft-auto-vi/)
+- Output Lag · [恢复生命和轮盘提示](https://outputlag.com/guides/gta-6-how-to-heal/)
+- Neon Atlas · [物品栏与护甲状态](https://neonatlasguide.com/gameplay/gta-6-healing-body-armor/)
+- All Things How · [住所、休息和闹钟](https://allthings.how/gta-6-how-to-sleep-skip-time/)
+- Leonida Pro · [选择醒来时段与时间推进](https://leonidapro.com/guides/gta-6-sleep-skip-time)
+- All Things How · [两位角色的关系提示](https://allthings.how/gta-6-relationship-levels-hot-together/)
+- Beebom · [搭档菜单与相处方式](https://beebom.com/gta-6-jason-and-lucia-relationship-explained/)
+- All Things How · [专注训练与健身应用](https://allthings.how/gta-6-how-to-level-up-focus/)
+- GTA 6 Notebook · [衣柜、整套搭配与车载穿搭](https://gta6notebook.com/guides/how-to-change-clothes-in-gta-6/)
+- GTA Playbook · [角色造型、成套穿搭与衣柜](https://gtaplaybook.com/gta6/guides/changing-clothes-and-masks/)
+- GTA Bites · [车辆后备厢和装载物](https://www.gtabites.com/guides/car-trunk-storage)
+- All Things How · [后备厢的装备与衣物操作](https://allthings.how/gta-6-car-trunk-stow-longarms-change-outfits/)
+- GTA.Guide · [手机相册和摄影模式的保存位置](https://gta.guide/gta-6/guides/photo-mode-where-photos-saved)
+- Pixel Twelve · [PS5 拍摄和查看游戏截图](https://pixeltwelve.com/guides/gta-6-photo-studio)
+- PlayerManual · [手机自拍与游戏摄影模式](https://playermanual.com/guides/photo-mode/)
+- HowToGTA6 · [篮球架、台球和迷你高尔夫](https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100)
+- GTA6 Wiki EU · [球类活动与不同种类的电玩](https://gta6wiki.eu/guides/gta-6-pool-mini-golf-arcade-basketball/)
+- PowerPyx · [四款游戏及其达成条件](https://www.powerpyx.com/gta-6-all-video-game-locations)
+- GTA6 Briefing · [家用游戏机与街机的分布](https://gta6briefing.com/guides/gta-6-arcade-games-locations)
+- PowerPyx · [无人机分站与计时赛](https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/)
+- GTA6Ops · [无人机地点、第三场与目标时间](https://gta6ops.com/collectibles/drone-time-trials/)
 
 ## 地图
 

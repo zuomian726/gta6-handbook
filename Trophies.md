@@ -4,7 +4,7 @@
 
 PS5 共 55 杯。Xbox 共 55 项、1,000 G，其中收官一项为 0 G。涉及结局的条件可能剧透。
 
-核对来源 [PowerPyx](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/) · [Exophase](https://www.exophase.com/game/grand-theft-auto-vi-xbox/achievements/) · [Xboxygen](https://www.xboxygen.com/en/News-en/377210-gta-6-achievements-trophies-list)
+核对来源 [PowerPyx](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/) · [Exophase](https://www.exophase.com/game/grand-theft-auto-vi-xbox/achievements/) · [Xboxygen](https://www.xboxygen.com/en/News-en/377210-gta-6-achievements-trophies-list) · [PowerPyx](https://www.powerpyx.com/gta-6-all-video-game-locations)
 
 ## 白金 · 1 项
 
@@ -48,7 +48,7 @@ PS5 共 55 杯。Xbox 共 55 项、1,000 G，其中收官一项为 0 G。涉及�
 
 - [ ] **20  钓鱼搭子** · Baited My Tackle · 10 G<br>与卡尔进行一场钓鱼挑战并获胜。普通自由垂钓不会替代挑战。
 
-- [ ] **21  街机高手** · Stick Fiddler · 10 G<br>完整通关一款街机游戏。只进入一次可以帮助活动计数，这项还要求玩到结尾。
+- [ ] **21  街机高手** · Stick Fiddler · 10 G<br>四款电玩中任选一款，打完全部关卡。开始一次只够登记完成度里的“玩过”。
 
 - [ ] **22  安迪的最后委托** · Road to Rehabilitation · 15 G · 隐藏<br>第三章用露西娅留意安迪的标记，跟完她的可选任务线。
 

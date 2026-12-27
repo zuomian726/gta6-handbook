@@ -481,5 +481,292 @@
   "publisher": "PowerPyx",
   "title": "水下发现的名称与统计页",
   "url": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+ },
+ {
+  "id": "phone",
+  "group": "玩法",
+  "publisher": "All Things How",
+  "title": "通讯录与错过的提醒",
+  "url": "https://allthings.how/gta-6-how-to-use-phone-call-contacts/"
+ },
+ {
+  "id": "call",
+  "group": "玩法",
+  "publisher": "Beebom",
+  "title": "游戏手机的操作与应用",
+  "url": "https://beebom.com/gta-6-phone-guide/"
+ },
+ {
+  "id": "status",
+  "group": "玩法",
+  "publisher": "Vice Atlas",
+  "title": "界面图示与状态条",
+  "url": "https://www.vice-atlas.com/briefings/gta6-hud-explained/"
+ },
+ {
+  "id": "stars",
+  "group": "玩法",
+  "publisher": "GTA Wiki",
+  "title": "通缉等级和状态标记",
+  "url": "https://thegta.wiki/wiki/wanted-level-in-grand-theft-auto-vi/"
+ },
+ {
+  "id": "health",
+  "group": "玩法",
+  "publisher": "Output Lag",
+  "title": "恢复生命和轮盘提示",
+  "url": "https://outputlag.com/guides/gta-6-how-to-heal/"
+ },
+ {
+  "id": "armor",
+  "group": "玩法",
+  "publisher": "Neon Atlas",
+  "title": "物品栏与护甲状态",
+  "url": "https://neonatlasguide.com/gameplay/gta-6-healing-body-armor/"
+ },
+ {
+  "id": "sleep",
+  "group": "玩法",
+  "publisher": "All Things How",
+  "title": "住所、休息和闹钟",
+  "url": "https://allthings.how/gta-6-how-to-sleep-skip-time/"
+ },
+ {
+  "id": "clock",
+  "group": "玩法",
+  "publisher": "Leonida Pro",
+  "title": "选择醒来时段与时间推进",
+  "url": "https://leonidapro.com/guides/gta-6-sleep-skip-time"
+ },
+ {
+  "id": "partner",
+  "group": "玩法",
+  "publisher": "All Things How",
+  "title": "两位角色的关系提示",
+  "url": "https://allthings.how/gta-6-relationship-levels-hot-together/"
+ },
+ {
+  "id": "together",
+  "group": "玩法",
+  "publisher": "Beebom",
+  "title": "搭档菜单与相处方式",
+  "url": "https://beebom.com/gta-6-jason-and-lucia-relationship-explained/"
+ },
+ {
+  "id": "focus",
+  "group": "玩法",
+  "publisher": "All Things How",
+  "title": "专注训练与健身应用",
+  "url": "https://allthings.how/gta-6-how-to-level-up-focus/"
+ },
+ {
+  "id": "retry",
+  "group": "流程",
+  "publisher": "GTA Xtreme",
+  "title": "任务内重试与已完成任务",
+  "url": "https://www.gta-xtreme.com/en/gta-6-replay-missions"
+ },
+ {
+  "id": "retry2",
+  "group": "流程",
+  "publisher": "GTA6Smash",
+  "title": "检查点、退出与读取旧存档",
+  "url": "https://gta6smash.com/guides/gta-6-replay-missions-retry-skip-checkpoint/"
+ },
+ {
+  "id": "dresser",
+  "group": "玩法",
+  "publisher": "GTA 6 Notebook",
+  "title": "衣柜、整套搭配与车载穿搭",
+  "url": "https://gta6notebook.com/guides/how-to-change-clothes-in-gta-6/"
+ },
+ {
+  "id": "outfit",
+  "group": "玩法",
+  "publisher": "GTA Playbook",
+  "title": "角色造型、成套穿搭与衣柜",
+  "url": "https://gtaplaybook.com/gta6/guides/changing-clothes-and-masks/"
+ },
+ {
+  "id": "trunk",
+  "group": "玩法",
+  "publisher": "GTA Bites",
+  "title": "车辆后备厢和装载物",
+  "url": "https://www.gtabites.com/guides/car-trunk-storage"
+ },
+ {
+  "id": "loadout",
+  "group": "玩法",
+  "publisher": "All Things How",
+  "title": "后备厢的装备与衣物操作",
+  "url": "https://allthings.how/gta-6-car-trunk-stow-longarms-change-outfits/"
+ },
+ {
+  "id": "photo",
+  "group": "玩法",
+  "publisher": "GTA.Guide",
+  "title": "手机相册和摄影模式的保存位置",
+  "url": "https://gta.guide/gta-6/guides/photo-mode-where-photos-saved"
+ },
+ {
+  "id": "studio",
+  "group": "玩法",
+  "publisher": "Pixel Twelve",
+  "title": "PS5 拍摄和查看游戏截图",
+  "url": "https://pixeltwelve.com/guides/gta-6-photo-studio"
+ },
+ {
+  "id": "album",
+  "group": "玩法",
+  "publisher": "PlayerManual",
+  "title": "手机自拍与游戏摄影模式",
+  "url": "https://playermanual.com/guides/photo-mode/"
+ },
+ {
+  "id": "sport",
+  "group": "玩法",
+  "publisher": "HowToGTA6",
+  "title": "篮球架、台球和迷你高尔夫",
+  "url": "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100"
+ },
+ {
+  "id": "ball",
+  "group": "玩法",
+  "publisher": "GTA6 Wiki EU",
+  "title": "球类活动与不同种类的电玩",
+  "url": "https://gta6wiki.eu/guides/gta-6-pool-mini-golf-arcade-basketball/"
+ },
+ {
+  "id": "arcade",
+  "group": "玩法",
+  "publisher": "PowerPyx",
+  "title": "四款游戏及其达成条件",
+  "url": "https://www.powerpyx.com/gta-6-all-video-game-locations"
+ },
+ {
+  "id": "arcade2",
+  "group": "玩法",
+  "publisher": "GTA6 Briefing",
+  "title": "家用游戏机与街机的分布",
+  "url": "https://gta6briefing.com/guides/gta-6-arcade-games-locations"
+ },
+ {
+  "id": "drone",
+  "group": "玩法",
+  "publisher": "PowerPyx",
+  "title": "无人机分站与计时赛",
+  "url": "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/"
+ },
+ {
+  "id": "topfun",
+  "group": "玩法",
+  "publisher": "GTA6Ops",
+  "title": "无人机地点、第三场与目标时间",
+  "url": "https://gta6ops.com/collectibles/drone-time-trials/"
+ },
+ {
+  "id": "flamingo",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "可收集的火烈鸟与普通装饰",
+  "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations"
+ },
+ {
+  "id": "playlist",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "两组特殊播放列表的扫描条件",
+  "url": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/"
+ },
+ {
+  "id": "styles",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "发现造型的四类来源",
+  "url": "https://www.powerpyx.com/gta-6-all-styles-locations"
+ },
+ {
+  "id": "watch",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "腕表的数量与衣柜记录",
+  "url": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+ },
+ {
+  "id": "treasure",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "肯顿委托与成套宝藏",
+  "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites"
+ },
+ {
+  "id": "divesites",
+  "group": "收集",
+  "publisher": "GTAside",
+  "title": "潜点里的整套宝物与独立发现",
+  "url": "https://gtaside.com/tips/gta6/kenton-treasures/"
+ },
+ {
+  "id": "target",
+  "group": "收集",
+  "publisher": "GTABase",
+  "title": "布雷特任务链、提示与进度入口",
+  "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks"
+ },
+ {
+  "id": "bret",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "布雷特目标卡的条件与交付",
+  "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts"
+ },
+ {
+  "id": "ultimate",
+  "group": "支持",
+  "publisher": "Rockstar Support",
+  "title": "领取终极版奖励的方法",
+  "url": "https://support.rockstargames.com/articles/1tnvcdbUMG0v1yJ1SVn0WU/claiming-ultimate-edition-bonuses-in-grand-theft-auto-vi"
+ },
+ {
+  "id": "preorder",
+  "group": "支持",
+  "publisher": "Rockstar Support",
+  "title": "预购内容与领取说明",
+  "url": "https://support.rockstargames.com/articles/11zWw5XQuGh1h9UDRE9nQs/grand-theft-auto-vi-pre-order-bonus-faq"
+ },
+ {
+  "id": "radio",
+  "group": "支持",
+  "publisher": "Rockstar Support",
+  "title": "电台解锁条件及音频设置",
+  "url": "https://support.rockstargames.com/articles/3y2wC6RnyZReZ1B30vU8gg/in-game-radio-not-working-in-grand-theft-auto-vi"
+ },
+ {
+  "id": "key",
+  "group": "支持",
+  "publisher": "Rockstar Support",
+  "title": "游戏激活与平台兑换帮助",
+  "url": "https://support.rockstargames.com/articles/5gwDh0peG05GQhMej2ukbY/game-activation-for-grand-theft-auto-vi"
+ },
+ {
+  "id": "console",
+  "group": "支持",
+  "publisher": "Rockstar Support",
+  "title": "主机报错的官方排查入口",
+  "url": "https://support.rockstargames.com/articles/28kSeQ3zMV0PtXdGOoD8Jo/grand-theft-auto-vi-error-troubleshooting"
+ },
+ {
+  "id": "poster",
+  "group": "收集",
+  "publisher": "TechWiser",
+  "title": "两组扫描与海报的辨认线索",
+  "url": "https://techwiser.com/all-unique-playlist-locations-gta-6/"
+ },
+ {
+  "id": "clippings",
+  "group": "收集",
+  "publisher": "GTA.Guide",
+  "title": "造型杂志与腕表分别统计",
+  "url": "https://gta.guide/gta-6/guides/style-magazines"
  }
 ]

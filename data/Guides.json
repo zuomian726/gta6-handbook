@@ -14,6 +14,12 @@
    "save",
    "check",
    "miss"
+  ],
+  "related": [
+   "a02",
+   "a37",
+   "a19",
+   "a06"
   ]
  },
  {
@@ -30,6 +36,11 @@
    "save",
    "save2",
    "output"
+  ],
+  "related": [
+   "a43",
+   "a35",
+   "a07"
   ]
  },
  {
@@ -47,6 +58,98 @@
    "basics",
    "features",
    "pad2"
+  ],
+  "related": [
+   "a38",
+   "a37",
+   "a04"
+  ]
+ },
+ {
+  "id": "a37",
+  "kind": "guide",
+  "group": "快速上手",
+  "title": "手机、来电和提醒",
+  "english": "Contacts & Reminders",
+  "body": "想回一个电话，轻点方向键 ↑。选绿色电话图标 Contacts，找到名字后再选 Call。用十字键移动，PS5 用 × 确认，Xbox 用 A 确认。一直按着 ↑ 会打开扫描界面。\n没看清刚才的弹窗，先到手机的 Reminders 翻提醒，再从联系人页找对应的消息。联系人旁边出现多个选项时，查看文字消息和直接打电话是两条不同的入口。\n打不通不一定是卡关。先确认正在操控的是收到邀请的人，并查看屏幕下方是否还有未完成的互动提示。",
+  "map": "",
+  "art": "vice",
+  "tags": "手机 通讯录 提醒 未接来电 WhatUp 消息 电话 联系人 扫描",
+  "sources": [
+   "phone",
+   "call",
+   "pad2"
+  ],
+  "related": [
+   "a19",
+   "a46",
+   "a04"
+  ]
+ },
+ {
+  "id": "a38",
+  "kind": "guide",
+  "group": "快速上手",
+  "title": "屏幕上的状态条和星号",
+  "english": "Reading the HUD",
+  "body": "路上临时找不到目标，先轻点方向键 ↓，把当前任务说明和小地图叫出来。再看左上角的生命与专注状态，紫色一栏留给专注，装备护甲后还会多出蓝色显示。\n右上角的星星用来表示游戏中的通缉等级，最高六颗。星星下面出现的红色小图标是额外的识别提示。统计等级时只看星形。\n想练习辨认图示，可以先在自由活动时观察界面，再到 Settings 的 UI 分类调整小地图和文字显示。开了色觉辅助时，以图形及说明为准。",
+  "map": "",
+  "art": "skyline",
+  "tags": "状态栏 通缉 星级 星星 状态条 小地图 血条 HUD 红色图标 六星",
+  "sources": [
+   "status",
+   "stars",
+   "armor",
+   "features",
+   "pad2"
+  ],
+  "related": [
+   "a39",
+   "a42",
+   "a20"
+  ]
+ },
+ {
+  "id": "a39",
+  "kind": "guide",
+  "group": "快速上手",
+  "title": "生命、护甲和随身物品",
+  "english": "Health & Body Armor",
+  "body": "角色受伤时先看生命条。等一会儿可以恢复一部分，仍有缺口就检查随身物品。PS5 按住 L1，Xbox 按住 LB，轮盘左下方会显示常用物品和剩余数量。\n在 Items 页查看背包和护甲。取得护甲后还要确认是否已装备，蓝色条才表示当前可用的防护。恢复生命不会同时补回护甲。\n路边的急救包可能拾取时就生效。想为下一段流程留点余量，出发前看一眼角色实际携带的数量，再对照物品旁的快捷键。",
+  "map": "shop",
+  "art": "vice",
+  "tags": "生命值 受伤 恢复 补血 医疗 血量 补给 物品栏 护甲 轮盘 背包",
+  "sources": [
+   "health",
+   "armor",
+   "pad3"
+  ],
+  "related": [
+   "a38",
+   "a25",
+   "a45"
+  ]
+ },
+ {
+  "id": "a40",
+  "kind": "guide",
+  "group": "快速上手",
+  "title": "睡一觉，等到合适的时段",
+  "english": "Rest & Game Time",
+  "body": "打开游戏手机看时间。如果目标只在夜里出现，先找当前主角可用的住处，走到床边按提示休息，选择 Sleep，再在闹钟里选起床时段。\n早晨、正午、傍晚和夜间是几种常见选择。要开一段山路才到观察点，就挑傍晚，给自己留出路程。醒来后再看手机，确认时间和任务提示。\n有沙漏的邀请可能会过期。先处理限时事项或另留手动存档，再推进时间。若只有坐下或起身提示，先看角色是否仍处在任务中。",
+  "map": "safehouse",
+  "art": "keys",
+  "tags": "睡觉 休息 跳时间 起床 时间 时段 夜晚 白天 闹钟 住宿",
+  "sources": [
+   "sleep",
+   "clock",
+   "miss",
+   "save"
+  ],
+  "related": [
+   "a02",
+   "a15",
+   "a56"
   ]
  },
  {
@@ -64,6 +167,11 @@
    "audio",
    "preload",
    "features"
+  ],
+  "related": [
+   "a20",
+   "a33",
+   "a59"
   ]
  },
  {
@@ -79,6 +187,11 @@
   "sources": [
    "features",
    "settings"
+  ],
+  "related": [
+   "a59",
+   "a05",
+   "a33"
   ]
  },
  {
@@ -96,12 +209,17 @@
    "audio",
    "settings",
    "rights"
+  ],
+  "related": [
+   "a20",
+   "a58",
+   "a05"
   ]
  },
  {
   "id": "a04",
   "kind": "guide",
-  "group": "快速上手",
+  "group": "搭档与能力",
   "title": "切换杰森与露西娅",
   "english": "Partner Menu",
   "body": "流程前段会指定操控角色。第二章完成 Breakfast Run 后，接着留意旅馆里的 Coffee Break，等系统开放自由切换。\n按住方向键 → 打开搭档菜单，再按 PS5 的 R1 或 Xbox 的 RB。想呼叫搭档时，同样先按住 → 再按 △ 或 Y。\n某些任务会暂时锁住视角。先退出任务场景回到自由活动，再检查搭档菜单和邀请条件。",
@@ -113,6 +231,56 @@
    "pad2",
    "output",
    "features"
+  ],
+  "related": [
+   "a41",
+   "a42",
+   "p01",
+   "p02"
+  ]
+ },
+ {
+  "id": "a41",
+  "kind": "guide",
+  "group": "搭档与能力",
+  "title": "两个人一起出门",
+  "english": "Partner Activities",
+  "body": "能自由同行以后，按住方向键 → 查看搭档菜单。按系统提示发出邀请，等另一位主角到场，再选一项两个人都能参加的活动。一起去钓鱼，途中还能观察互动提示。\n留意带加号的心形标记。两个人各自做的事都会影响关系，轮流操控、回应来电和消息，比单纯盯着一边的进度更容易看出变化。\n有的目标要求指定主角独自完成。遇到无法开始的活动，先读屏幕说明，必要时结束同行，办完再重新约见。",
+  "map": "fishing",
+  "art": "keys",
+  "tags": "搭档关系 好感 同行 关系 等级 恋爱 邀请 心形 杰森 露西娅",
+  "sources": [
+   "partner",
+   "together",
+   "switch",
+   "fish"
+  ],
+  "related": [
+   "a04",
+   "a26",
+   "t20"
+  ]
+ },
+ {
+  "id": "a42",
+  "kind": "guide",
+  "group": "搭档与能力",
+  "title": "专注条用完了怎么办",
+  "english": "Using Focus",
+  "body": "剧情开放相关能力后，默认布局下同时按下左右摇杆进入专注。用不动时先看紫色量表，再检查当前场景有没有限制。手柄设成辅助布局后，请回操作表确认自己的组合键。\n探索时可以短暂使用专注寻找附近的互动提示，看清后收起，留些余量给后面的目标。两位主角都有相应能力，换人后重新检查状态。\n想提高上限，可以去靶场做一次训练。训练结束看游戏手机的 Fitness 应用，分清刚恢复的一段能量与能力上限的变化。",
+  "map": "range",
+  "art": "mill",
+  "tags": "专注模式 特殊能力 L3 R3 双摇杆 慢动作 紫条 能量 上限",
+  "sources": [
+   "focus",
+   "pad2",
+   "workout",
+   "features"
+  ],
+  "related": [
+   "a25",
+   "a32",
+   "t36"
   ]
  },
  {
@@ -131,6 +299,12 @@
    "plat",
    "output",
    "meditate"
+  ],
+  "related": [
+   "s01",
+   "s02",
+   "s08",
+   "a40"
   ]
  },
  {
@@ -147,6 +321,10 @@
    "output",
    "games",
    "ppstory"
+  ],
+  "related": [
+   "s16",
+   "s17"
   ]
  },
  {
@@ -164,6 +342,32 @@
    "output",
    "ppstory",
    "novfix"
+  ],
+  "related": [
+   "a43",
+   "a35",
+   "a37"
+  ]
+ },
+ {
+  "id": "a43",
+  "kind": "guide",
+  "group": "开局提醒",
+  "title": "重试检查点，还是读取旧档？",
+  "english": "Retry, Restart & Replay",
+  "body": "当前任务还没结束时，按 Options 或 Menu 暂停。想重做刚才一小段，找 Retry Checkpoint。想从这次任务开头再来，找 Restart Mission。可选项会随任务阶段变化。\n已经结算后，Story Recap 适合核对任务名和发生过的事情。按本版资料，回顾列表没有通用的已完成关卡重玩按钮。\n要尝试另一种走法，先把现在的进度另存到空栏位。再去 Game → Load Game 找到目标发生之前的存档，核对任务名与时间。旧档之后的物品和进度不会合并回来。",
+  "map": "",
+  "art": "keys",
+  "tags": "检查点 重试 重开 回顾 重玩 重新开始 已完成 读档 重播 回放",
+  "sources": [
+   "retry",
+   "retry2",
+   "save2"
+  ],
+  "related": [
+   "a02",
+   "a07",
+   "a35"
   ]
  },
  {
@@ -180,6 +384,11 @@
    "ride",
    "taxi",
    "switch"
+  ],
+  "related": [
+   "a21",
+   "a09",
+   "a10"
   ]
  },
  {
@@ -196,6 +405,10 @@
    "features",
    "drive",
    "tips"
+  ],
+  "related": [
+   "a03",
+   "a22"
   ]
  },
  {
@@ -214,7 +427,11 @@
    "garage",
    "map"
   ],
-  "query": "加油站"
+  "query": "加油站",
+  "related": [
+   "a23",
+   "a09"
+  ]
  },
  {
   "id": "a09",
@@ -231,6 +448,11 @@
    "plat",
    "output",
    "garage"
+  ],
+  "related": [
+   "a23",
+   "a45",
+   "a10"
   ]
  },
  {
@@ -248,7 +470,56 @@
    "basics",
    "output"
   ],
-  "query": "车库"
+  "query": "车库",
+  "related": [
+   "a45",
+   "a09",
+   "a44",
+   "m28"
+  ]
+ },
+ {
+  "id": "a44",
+  "kind": "guide",
+  "group": "车辆与资金",
+  "title": "换好衣服，再把搭配带上车",
+  "english": "Wardrobe & Outfits",
+  "body": "回到能自由活动的住所，找到衣柜。先在 Outfits 里试一套现成搭配，或从各个分类选好衣物、配件，保存成一套。切换角色后会看到各自的衣柜。\n在已存搭配上找 Add to Trunk。按住 □ 或 Xbox 的 X，完成后看旁边有没有小汽车标记。只把衣服穿在身上，车里未必就多出一套。\n到了外面，走到自己的车后方，打开后备厢，从 Loadout 切到 Items，找到衣架图标。如果只能选当前穿着，就回衣柜重新检查那枚车标。",
+  "map": "shop",
+  "art": "vice",
+  "tags": "衣服 换装 换衣服 套装 造型 服装店 衣架 搭配 车载衣柜",
+  "sources": [
+   "dresser",
+   "outfit",
+   "loadout"
+  ],
+  "query": "服装店",
+  "related": [
+   "a45",
+   "a54",
+   "a09"
+  ]
+ },
+ {
+  "id": "a45",
+  "kind": "guide",
+  "group": "车辆与资金",
+  "title": "后备厢里的东西去哪了？",
+  "english": "Loadout & Storage",
+  "body": "车辆菜单里打开后盖，只完成了开盖这一步。停稳后走到车尾，靠近能互动的位置，看看当前出现的是 Loadout 还是 Storage。\nLoadout 管理随车装备和服装。想换搭配，在 Items 找衣架。Storage 用来放车上的物件，容量按车辆而变。\n留意是哪一辆车装了东西。临时借来的车和自己的登记车辆能用的选项不同，放在某辆车里的物件也可能跟着那辆车走。换车之前先取回想保留的物品。",
+  "map": "safehouse",
+  "art": "mill",
+  "tags": "后备厢 后备箱 车尾 装备 物品丢失 收纳 储物空间 行李",
+  "sources": [
+   "trunk",
+   "loadout",
+   "garage"
+  ],
+  "related": [
+   "a44",
+   "a23",
+   "a09"
+  ]
  },
  {
   "id": "a10",
@@ -263,6 +534,11 @@
   "sources": [
    "cars",
    "vehicles"
+  ],
+  "related": [
+   "a09",
+   "a22",
+   "a23"
   ]
  },
  {
@@ -279,6 +555,10 @@
    "cash",
    "output",
    "basics"
+  ],
+  "related": [
+   "a24",
+   "a17"
   ]
  },
  {
@@ -297,7 +577,11 @@
    "tips",
    "map"
   ],
-  "query": "自动提款机"
+  "query": "自动提款机",
+  "related": [
+   "a11",
+   "g12"
+  ]
  },
  {
   "id": "a25",
@@ -314,7 +598,12 @@
    "tips",
    "features"
   ],
-  "query": "健身房"
+  "query": "健身房",
+  "related": [
+   "a42",
+   "a27",
+   "a32"
+  ]
  },
  {
   "id": "a26",
@@ -331,6 +620,11 @@
    "species",
    "features",
    "plat"
+  ],
+  "related": [
+   "s09",
+   "t20",
+   "g35"
   ]
  },
  {
@@ -348,6 +642,121 @@
    "check",
    "map",
    "plat"
+  ],
+  "related": [
+   "s08",
+   "g18",
+   "t28"
+  ]
+ },
+ {
+  "id": "a46",
+  "kind": "guide",
+  "group": "日常与活动",
+  "title": "照片存到了哪里？",
+  "english": "Phone Camera & Photo Studio",
+  "body": "想让角色留张合照，用游戏手机里的 Camera。拍完在同一角色的 Gallery → My Photos 查看。任务发来的图片可能分在别的相册，别只翻自拍那一栏。\n想把风景保存到主机，打开暂停菜单里的 Photo Studio，调整视角后选 Save Photo。PS5 在媒体库找，Xbox 在 Captures 找。部分剧情场景会限制镜头选项。\n如果目标要求扫描，手机普通拍照和摄影模式都不能代替扫描。长按方向键 ↑，等画面出现识别提示后再确认。",
+  "map": "nature",
+  "art": "coast",
+  "tags": "照片 画廊 相册 拍照 自拍 摄影模式 截图 媒体库 保存位置 主机",
+  "sources": [
+   "photo",
+   "studio",
+   "album",
+   "pad2"
+  ],
+  "related": [
+   "a18",
+   "a13",
+   "a37"
+  ]
+ },
+ {
+  "id": "a47",
+  "kind": "guide",
+  "group": "日常与活动",
+  "title": "清一片街区的篮球架",
+  "english": "Basketball Hoops",
+  "body": "在地点索引里只选篮球架，先挑相邻的几处。地图上一块球场可能有两个篮架，到场后从靠近入口的一端开始，投进以后再去场地另一头。\n在游戏地图的 Exploration 分类里查看 Basketball Hoops，核对这一处是否已记入，再回手册标记。跑了整场却只多一条记录时，先检查两端有没有分别得分。\n总共有 100 个篮架，完成度要求 90 个。围墙里面或者暂时进不去的场地，可以先跳过，等整区跑完再看还差多少。",
+  "map": "hoop",
+  "art": "vice",
+  "tags": "篮球场 投篮 篮球框 篮架 篮筐 球架 得分",
+  "sources": [
+   "sport",
+   "ball",
+   "check",
+   "map"
+  ],
+  "related": [
+   "g28",
+   "a48",
+   "t16"
+  ]
+ },
+ {
+  "id": "a48",
+  "kind": "guide",
+  "group": "日常与活动",
+  "title": "台球找对手，高尔夫找球场",
+  "english": "Pool & Mini Golf",
+  "body": "台球桌多于可挑战的对手。进店先看能不能开始对局，赢下之后记对手名字。七名不同对手里赢过五人即可。空桌上的自由练习不能补缺少的姓名。\n迷你高尔夫按不同场地统计。选择 Mini Golf，先从起点完整打完一轮，等记分卡结算，再换到另一处。三个场地里玩过两个就能满足这一项。\n在手册里查“台球”或“迷你高尔夫”可以缩小范围。普通大球场和迷你高尔夫混在一起时，看地点名和玩法提示再出发。",
+  "map": "arcade",
+  "art": "park",
+  "tags": "台球 撞球 斯诺克 美式八球 迷你高尔夫 记分卡 对手 球场",
+  "sources": [
+   "sport",
+   "ball",
+   "check",
+   "map"
+  ],
+  "related": [
+   "g26",
+   "g27",
+   "a47",
+   "t16"
+  ]
+ },
+ {
+  "id": "a49",
+  "kind": "guide",
+  "group": "日常与活动",
+  "title": "四款电玩，哪一款必须通关？",
+  "english": "Video Games & Arcades",
+  "body": "先找家里电视旁的游戏机。Tenebrae Lux、Street Trash III 和 Time Jackers Rewind 各启动一次。第四款 Bang For Your Buck 要找外面的街机，手册地图可以直接用英文名定位。\n每次开始游戏后回到统计页核对。四款都玩过就能满足这一项完成度，同名游戏换台机器再玩不会增加种类。\n想拿 Stick Fiddler 成就，再挑其中一款打完全部关卡。选自己最顺手的那一款即可，无需四款都通关。",
+  "map": "arcade",
+  "art": "mill",
+  "tags": "电玩 街机 游戏机 主机 电视 通关 小游戏 Stick Fiddler",
+  "sources": [
+   "arcade",
+   "arcade2",
+   "plat",
+   "check"
+  ],
+  "query": "Bang For Your Buck",
+  "related": [
+   "g25",
+   "t21"
+  ]
+ },
+ {
+  "id": "a50",
+  "kind": "guide",
+  "group": "日常与活动",
+  "title": "无人机一站要飞几次？",
+  "english": "Top Fun Drones",
+  "body": "在游戏地图的 Activities 里找 Top Fun Drones。全州有 14 个分站，每站 3 场，所以手册按 42 条赛道编目。同一辆车旁边的多条记录各自对应一场。\n先练第一场，记住转角和高度变化，再尝试达标。每站前两场需要达到目标时间，才能按顺序继续。为了完成度，第三场飞到终点即可。\n每离开一站，核对本地三条记录。42 场全部完成时，前两场合计已有 28 次时间达标。另有按地点核对的成就，可去奖杯页单独检查。",
+  "map": "drone",
+  "art": "skyline",
+  "tags": "无人机 计时赛 赛道 目标时间 解锁 飞行 Top Fun 分站",
+  "sources": [
+   "drone",
+   "topfun",
+   "check",
+   "plat"
+  ],
+  "related": [
+   "g29",
+   "t18"
   ]
  },
  {
@@ -364,6 +773,11 @@
    "gold",
    "check",
    "plat"
+  ],
+  "related": [
+   "g22",
+   "g23",
+   "t19"
   ]
  },
  {
@@ -383,7 +797,35 @@
    "plat",
    "map"
   ],
-  "query": "定点跳伞"
+  "query": "定点跳伞",
+  "related": [
+   "a51",
+   "g30",
+   "t15"
+  ]
+ },
+ {
+  "id": "a51",
+  "kind": "guide",
+  "group": "日常与活动",
+  "title": "定点跳伞要不要破纪录？",
+  "english": "Base Jumps",
+  "body": "同一张地图里既有伞具拾取点，也有定点跳伞挑战。想补特技进度，直接搜“定点跳伞”，让清单只留下 25 个挑战。\n找到第一处后，在游戏地图的 Exploration → Stunt Spots → Base Jumps 核对名称。亲自到过的起跳点和已经成功完成的项目会显示不同状态。\n先按屏幕提示通过路线并落到要求的位置。完成度侧重成功结束，下次再考虑刷新时间。只在附近捡过一顶伞不会增加特技计数。",
+  "map": "basejump",
+  "art": "park",
+  "tags": "定点跳伞 降落伞 伞具 挑战 飞跃 计时 特技",
+  "sources": [
+   "parachute",
+   "jumps",
+   "check",
+   "map"
+  ],
+  "query": "定点跳伞",
+  "related": [
+   "a31",
+   "g30",
+   "t15"
+  ]
  },
  {
   "id": "a32",
@@ -400,6 +842,10 @@
    "check",
    "plat",
    "map"
+  ],
+  "related": [
+   "g24",
+   "t17"
   ]
  },
  {
@@ -416,6 +862,11 @@
    "check",
    "neon",
    "plat"
+  ],
+  "related": [
+   "a28",
+   "a36",
+   "a29"
   ]
  },
  {
@@ -432,6 +883,12 @@
    "db",
    "diving",
    "check"
+  ],
+  "related": [
+   "a12",
+   "a13",
+   "a14",
+   "a54"
   ]
  },
  {
@@ -449,6 +906,12 @@
    "pad1",
    "pad2",
    "db"
+  ],
+  "related": [
+   "g15",
+   "g33",
+   "t31",
+   "t35"
   ]
  },
  {
@@ -467,6 +930,34 @@
    "pad1",
    "map",
    "diving"
+  ],
+  "related": [
+   "a55",
+   "g16",
+   "g13"
+  ]
+ },
+ {
+  "id": "a55",
+  "kind": "guide",
+  "group": "全收集",
+  "title": "潜水寻宝怎样才算一套",
+  "english": "Kenton’s Treasure Sets",
+  "body": "从肯顿交给你的潜点开始。将光标放到游戏地图上的紫色宝箱，先读这片海域的物品数。下水后围绕同一片残骸或搜索区查找，别在还差一件时换到下一片海。\n每收齐一组都回地图检查分子和分母。完成前三处后留意肯顿的来电，后续委托会带出更多潜点。若海面上找不到新标记，先看有没有待办的会面。\n七套中完成五套可满足这一项完成度。水下发现、单件金币和整套宝藏各有用途。做完一趟后，分别核对宝藏套组和 33 处水下发现。",
+  "map": "treasure",
+  "art": "keys",
+  "tags": "潜点 肯顿 宝藏 沉船 寻宝 海底 潜水 宝箱 金币 几套",
+  "sources": [
+   "treasure",
+   "divesites",
+   "check",
+   "diving"
+  ],
+  "related": [
+   "g13",
+   "g16",
+   "a14",
+   "s10"
   ]
  },
  {
@@ -482,6 +973,34 @@
   "sources": [
    "check",
    "neon"
+  ],
+  "related": [
+   "a56",
+   "g35",
+   "a26"
+  ]
+ },
+ {
+  "id": "a56",
+  "kind": "guide",
+  "group": "全收集",
+  "title": "布雷特的目标卡去哪里看",
+  "english": "Bret’s Target Decks",
+  "body": "切到杰森，在游戏地图的 Activities 里找 Target Deck。还可以从 Progress → Contacts 打开 Bret Vogel，看看本轮拿到的卡片和完成状态。\n先看布雷特发来的消息，尤其是目标出现的时段。紫色区域给出大致范围，动物会移动。地图索引里的候选点只适合确定从哪一片区域开始。\n读清卡片要求的品种和状态。交付后确认当前组已经结算，再等下一条消息。完成度看的是 15 组卡片，望远镜的物种观察记录单独统计。",
+  "map": "bret",
+  "art": "park",
+  "tags": "布雷特 目标卡 目标牌 卡组 动物 物种 搜索区 Bret Vogel 狩猎",
+  "sources": [
+   "target",
+   "bret",
+   "check",
+   "map"
+  ],
+  "related": [
+   "g32",
+   "s15",
+   "a15",
+   "t29"
   ]
  },
  {
@@ -499,6 +1018,77 @@
    "neon",
    "map",
    "books"
+  ],
+  "related": [
+   "g14",
+   "g17",
+   "a54",
+   "t30"
+  ]
+ },
+ {
+  "id": "a52",
+  "kind": "guide",
+  "group": "全收集",
+  "title": "认准火烈鸟的喙",
+  "english": "Flamingo Figures",
+  "body": "花园里的粉色摆件有两种。黑白相间的喙是有效收集品的重要特征，黑黄配色通常只是装饰。先看身体和喙的颜色，别因为站在正确坐标就直接打卡。\n等有效摆件被打破、内部的包裹露出来之后，再查进度有没有增加。把看到过和已完成分开，能省掉以后绕回同一条街的时间。\n本书有 132 个社区候选位置，攻略按 125 个有效摆件统计，完成度需要其中 100 个。数字有出入时优先看游戏结算。",
+  "map": "flamingo",
+  "art": "keys",
+  "tags": "鸟嘴 鸟喙 火烈鸟 摆件 粉色 包裹 真假 收集品",
+  "sources": [
+   "flamingo",
+   "check",
+   "map"
+  ],
+  "related": [
+   "g19",
+   "a36"
+  ]
+ },
+ {
+  "id": "a53",
+  "kind": "guide",
+  "group": "全收集",
+  "title": "五张海报，两组记录",
+  "english": "Unique Playlists",
+  "body": "在罪恶城 La Perle 找餐厅、纹身店、服装店里的海报，留意收银台和靠门的桌面。再到 Crosstown 的 Jack of Hearts，去楼上找录音间。这四张共同解锁第一组。\n第二组集中在 The Vault。留意通往俱乐部主区域前的红色海报，使用 WAiNK 扫描。手机拍照不会替你登记扫描。\n手册地图保留了七条社区线索，其中 The Vault 有多个候选位置。攻略按四加一张海报记录。最终看 On Demand 下两组是否出现，别按地点条数判断。",
+  "map": "playlist",
+  "art": "vice",
+  "tags": "扫描 海报 播放列表 隐藏电台 俱乐部 The Vault Jack of Hearts La Perle",
+  "sources": [
+   "playlist",
+   "poster",
+   "check",
+   "map"
+  ],
+  "related": [
+   "g20",
+   "a58",
+   "a13"
+  ]
+ },
+ {
+  "id": "a54",
+  "kind": "guide",
+  "group": "全收集",
+  "title": "发型、纹身和腕表怎么补",
+  "english": "Discovered Styles",
+  "body": "打开 Progress → Collections → Exploration，找到 Discovered Styles，看右下角的分类。总数 79 项，分为杰森的 13 项、露西娅的 15 项、纹身 17 项和腕表 34 项。\n前三类来自造型杂志。拿起游戏手机扫描，之后去相应的理发店、美容店或纹身店查看。腕表需要实际拾取，回家到衣柜配件页对照已拥有的款式。\n完成度要求其中 70 项。比如 45 项杂志造型全部记上之后，还要 25 款腕表。地图里的腕表地点多于款式，同一款重复出现也只占一格。",
+  "map": "watch",
+  "art": "vice",
+  "tags": "造型 收集 发型 发色 化妆 胡须 纹身 配件 腕表 表款 服饰",
+  "sources": [
+   "styles",
+   "watch",
+   "clippings",
+   "check",
+   "map"
+  ],
+  "related": [
+   "g21",
+   "a44",
+   "g17"
   ]
  },
  {
@@ -515,6 +1105,10 @@
    "challenge",
    "check",
    "plat"
+  ],
+  "related": [
+   "g31",
+   "t32"
   ]
  },
  {
@@ -532,6 +1126,11 @@
    "db",
    "check",
    "books"
+  ],
+  "related": [
+   "a12",
+   "a16",
+   "g14"
   ]
  },
  {
@@ -548,6 +1147,137 @@
    "launch",
    "edition",
    "preload"
+  ],
+  "related": [
+   "a57",
+   "a59",
+   "a34"
+  ]
+ },
+ {
+  "id": "a57",
+  "kind": "guide",
+  "group": "版本与资料",
+  "title": "终极版和预购奖励在哪里",
+  "english": "Claiming Bonuses",
+  "body": "暂停后打开 Store。买了终极版，找 Ultimate Edition。想核对预购内容，选预购奖励的入口。如果是关联账号的奖励，查看 Rockstar Games Account。\n选中单项奖励后读它的领取方法。部分内容要回到游戏里的相应场所才能取得。先核对当前主机账号、拥有的版本和要求，再去对应地点找。\n账号关联奖励还需要主机账号已完成关联。请通过 Rockstar 官方账号页核对，不要把登录资料、兑换码或购买凭证贴进公开讨论区。",
+  "map": "",
+  "art": "mill",
+  "tags": "终极版 预购奖励 未到账 领取 关联账号 商店 服装 可下载内容 DLC",
+  "sources": [
+   "ultimate",
+   "preorder",
+   "account",
+   "edition"
+  ],
+  "related": [
+   "a17",
+   "a60",
+   "s20"
+  ]
+ },
+ {
+  "id": "a34",
+  "kind": "guide",
+  "group": "版本与资料",
+  "title": "安装失败时先检查什么",
+  "english": "Installation",
+  "body": "先确认当前设备是 PS5 或 Xbox Series X|S。记录屏幕上的错误代码，区分下载停住、安装失败和安装完成后无法启动。\n从下方 Rockstar 支持页选择对应平台。检查下载队列、可用空间和账号里的游戏版本，再按所在平台的提示继续排查。\n遇到问题时保留存档。向官方支持提交截图前，遮住订单号、邮箱与其他私人信息。",
+  "map": "",
+  "art": "skyline",
+  "tags": "下载 安装 平台 错误 支持 PS5 Xbox",
+  "sources": [
+   "install",
+   "edition"
+  ],
+  "related": [
+   "a60",
+   "a17",
+   "a35"
+  ]
+ },
+ {
+  "id": "a60",
+  "kind": "guide",
+  "group": "版本与资料",
+  "title": "激活报错时先记下什么",
+  "english": "Codes & Console Errors",
+  "body": "先辨认出错环节。兑换游戏代码时被拒，查对应主机商店的兑换帮助。已经能进入游戏、运行中出现主机错误代码，就按代码到相应平台的错误查询页找。\n建议记下平台、实体盒装兑换码或数字版、报错原文和出现时机。只有某份存档报错时，再补充最近完成的任务名和能否回到主菜单。\n下方两条官方支持资料分别通往游戏激活和主机报错入口。完整兑换码、订单和账号信息只交给经过确认的官方客服渠道。",
+  "map": "",
+  "art": "mill",
+  "tags": "激活码 下载码 兑换 盒装 数字版 礼品码 主机错误 错误码 平台客服",
+  "sources": [
+   "key",
+   "console"
+  ],
+  "related": [
+   "a34",
+   "a57",
+   "a35"
+  ]
+ },
+ {
+  "id": "a35",
+  "kind": "guide",
+  "group": "版本与资料",
+  "title": "没有来电或自动保存",
+  "english": "Updates & Progress",
+  "body": "先找暂停菜单里的读取记录，确认最近一笔存档的时间。如果能手动保存，另选空栏位。再查看主机是否仍有更新在等待安装。\n11 月 23 日的公告提及自动保存和推进剧情的来电，12 月 8 日的记录涉及若干具体关卡。对照你遇到的现象和版本号，别把旧版问题直接套到当前进度上。\n仍无法推进时，记录平台、关卡英文名、角色和最后一个正常目标。先留住可用存档，再向官方支持反馈。",
+  "map": "",
+  "art": "skyline",
+  "tags": "卡关 电话 不存档 更新 修复 补丁",
+  "sources": [
+   "novfix",
+   "update",
+   "save"
+  ],
+  "related": [
+   "a43",
+   "a08",
+   "a02"
+  ]
+ },
+ {
+  "id": "a58",
+  "kind": "guide",
+  "group": "版本与资料",
+  "title": "车里为什么没有电台声音？",
+  "english": "Radio & Recording",
+  "body": "刚进故事时，车载电台尚未开放。官方支持说明把解锁点放在 Gone Fishing 完成之后，送卡尔回家时会出现相关操作提示。\n已过这段剧情，先确认车里选中了电台，再打开 Settings → Audio，检查 Mute Licensed Music。正常游玩想听电台时设为 Off，录制时希望静音受许可音乐则设为 On。\n如果对白和引擎声也听不见，先核对游戏主音量和当前输出设备，再分别测试耳机与扬声器。这个静音选项只处理相应的音乐。",
+  "map": "",
+  "art": "vice",
+  "tags": "电台没声音 音频 静音 录制 收音机 直播 授权音乐 声音",
+  "sources": [
+   "radio",
+   "audio",
+   "settings",
+   "pad3"
+  ],
+  "related": [
+   "a33",
+   "a37",
+   "m02"
+  ]
+ },
+ {
+  "id": "a59",
+  "kind": "guide",
+  "group": "版本与资料",
+  "title": "画面帧率和手柄反馈",
+  "english": "Display & Haptics",
+  "body": "Rockstar 在主机版发布前说明，PS5 和 Xbox Series X|S 的目标为每秒 30 帧。这描述的是当时的设计目标。电视显示的刷新率不能直接当作游戏的实测帧率。\n想让转动视角时更舒适，可以在同一街口慢慢转一圈，分别调镜头跟随、晃动和动态模糊。每改一次就回到同一位置比较，便于知道哪一项有效。\nPS5 的 DualSense 反馈可以在辅助功能相关设置里调整。使用其他手柄时，按当前机型的选项核对。画面和控制器设置可能随版本更新。",
+  "map": "",
+  "art": "skyline",
+  "tags": "30 帧 30fps 帧率 画质 性能 模糊 震动 DualSense 手柄反馈 刷新率",
+  "sources": [
+   "preload",
+   "features",
+   "settings"
+  ],
+  "related": [
+   "a05",
+   "a20",
+   "a33"
   ]
  },
  {
@@ -566,37 +1296,10 @@
    "media",
    "rights",
    "launchphotos"
-  ]
- },
- {
-  "id": "a34",
-  "kind": "guide",
-  "group": "版本与资料",
-  "title": "安装失败时先检查什么",
-  "english": "Installation",
-  "body": "先确认当前设备是 PS5 或 Xbox Series X|S。记录屏幕上的错误代码，区分下载停住、安装失败和安装完成后无法启动。\n从下方 Rockstar 支持页选择对应平台。检查下载队列、可用空间和账号里的游戏版本，再按所在平台的提示继续排查。\n遇到问题时保留存档。向官方支持提交截图前，遮住订单号、邮箱与其他私人信息。",
-  "map": "",
-  "art": "skyline",
-  "tags": "下载 安装 平台 错误 支持 PS5 Xbox",
-  "sources": [
-   "install",
-   "edition"
-  ]
- },
- {
-  "id": "a35",
-  "kind": "guide",
-  "group": "版本与资料",
-  "title": "没有来电或自动保存",
-  "english": "Updates & Progress",
-  "body": "先找暂停菜单里的读取记录，确认最近一笔存档的时间。如果能手动保存，另选空栏位。再查看主机是否仍有更新在等待安装。\n11 月 23 日的公告提及自动保存和推进剧情的来电，12 月 8 日的记录涉及若干具体关卡。对照你遇到的现象和版本号，别把旧版问题直接套到当前进度上。\n仍无法推进时，记录平台、关卡英文名、角色和最后一个正常目标。先留住可用存档，再向官方支持反馈。",
-  "map": "",
-  "art": "skyline",
-  "tags": "卡关 电话 不存档 更新 修复 补丁",
-  "sources": [
-   "novfix",
-   "update",
-   "save"
+  ],
+  "related": [
+   "a46",
+   "a57"
   ]
  }
 ]

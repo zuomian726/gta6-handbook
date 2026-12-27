@@ -13,6 +13,11 @@
    "people",
    "trans",
    "output"
+  ],
+  "related": [
+   "p02",
+   "p03",
+   "p04"
   ]
  },
  {
@@ -29,6 +34,10 @@
    "people",
    "trans",
    "output"
+  ],
+  "related": [
+   "p01",
+   "s26"
   ]
  },
  {
@@ -45,6 +54,10 @@
    "people",
    "trans",
    "output"
+  ],
+  "related": [
+   "p01",
+   "s09"
   ]
  },
  {
@@ -61,6 +74,10 @@
    "people",
    "trans",
    "output"
+  ],
+  "related": [
+   "p01",
+   "p08"
   ]
  },
  {
@@ -77,6 +94,10 @@
    "people",
    "trans",
    "output"
+  ],
+  "related": [
+   "p06",
+   "p07"
   ]
  },
  {
@@ -93,6 +114,10 @@
    "people",
    "trans",
    "output"
+  ],
+  "related": [
+   "p05",
+   "p07"
   ]
  },
  {
@@ -109,6 +134,10 @@
    "people",
    "trans",
    "output"
+  ],
+  "related": [
+   "p06",
+   "p05"
   ]
  },
  {
@@ -125,6 +154,10 @@
    "people",
    "trans",
    "output"
+  ],
+  "related": [
+   "p04",
+   "p02"
   ]
  }
 ]

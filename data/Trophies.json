@@ -13,7 +13,11 @@
   ],
   "tags": "剧情",
   "score": 0,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a12",
+   "a29"
+  ]
  },
  {
   "id": "t02",
@@ -29,7 +33,11 @@
   ],
   "tags": "剧情",
   "score": 5,
-  "secret": true
+  "secret": true,
+  "related": [
+   "m02",
+   "a58"
+  ]
  },
  {
   "id": "t03",
@@ -45,7 +53,11 @@
   ],
   "tags": "剧情",
   "score": 20,
-  "secret": true
+  "secret": true,
+  "related": [
+   "a06",
+   "a43"
+  ]
  },
  {
   "id": "t04",
@@ -109,7 +121,11 @@
   ],
   "tags": "剧情",
   "score": 50,
-  "secret": true
+  "secret": true,
+  "related": [
+   "m91",
+   "a07"
+  ]
  },
  {
   "id": "t08",
@@ -238,7 +254,11 @@
   ],
   "tags": "成就",
   "score": 40,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a31",
+   "g30"
+  ]
  },
  {
   "id": "t16",
@@ -255,7 +275,12 @@
   ],
   "tags": "成就",
   "score": 20,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a47",
+   "a48",
+   "a49"
+  ]
  },
  {
   "id": "t17",
@@ -272,7 +297,11 @@
   ],
   "tags": "成就",
   "score": 40,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a32",
+   "g24"
+  ]
  },
  {
   "id": "t18",
@@ -289,7 +318,11 @@
   ],
   "tags": "成就",
   "score": 15,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a50",
+   "g29"
+  ]
  },
  {
   "id": "t19",
@@ -306,7 +339,11 @@
   ],
   "tags": "成就",
   "score": 20,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a30",
+   "g22"
+  ]
  },
  {
   "id": "t20",
@@ -323,24 +360,33 @@
   ],
   "tags": "成就",
   "score": 10,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a26",
+   "a41"
+  ]
  },
  {
   "id": "t21",
   "kind": "trophy",
   "group": "铜杯",
   "title": "街机高手",
-  "body": "完整通关一款街机游戏。只进入一次可以帮助活动计数，这项还要求玩到结尾。",
+  "body": "四款电玩中任选一款，打完全部关卡。开始一次只够登记完成度里的“玩过”。",
   "map": "arcade",
   "english": "Stick Fiddler",
   "sources": [
    "plat",
    "xbox",
-   "xboxguide"
+   "xboxguide",
+   "arcade"
   ],
   "tags": "成就",
   "score": 10,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a49",
+   "g25"
+  ]
  },
  {
   "id": "t22",
@@ -356,7 +402,10 @@
   ],
   "tags": "成就",
   "score": 15,
-  "secret": true
+  "secret": true,
+  "related": [
+   "s26"
+  ]
  },
  {
   "id": "t23",
@@ -373,7 +422,11 @@
   ],
   "tags": "成就",
   "score": 15,
-  "secret": true
+  "secret": true,
+  "related": [
+   "a55",
+   "s10"
+  ]
  },
  {
   "id": "t24",
@@ -390,7 +443,11 @@
   ],
   "tags": "成就",
   "score": 15,
-  "secret": true
+  "secret": true,
+  "related": [
+   "a30",
+   "s21"
+  ]
  },
  {
   "id": "t25",
@@ -407,7 +464,11 @@
   ],
   "tags": "成就",
   "score": 30,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a06",
+   "g02"
+  ]
  },
  {
   "id": "t26",
@@ -424,7 +485,11 @@
   ],
   "tags": "成就",
   "score": 20,
-  "secret": true
+  "secret": true,
+  "related": [
+   "s28",
+   "g12"
+  ]
  },
  {
   "id": "t27",
@@ -441,7 +506,10 @@
   ],
   "tags": "成就",
   "score": 15,
-  "secret": true
+  "secret": true,
+  "related": [
+   "s29"
+  ]
  },
  {
   "id": "t28",
@@ -458,7 +526,11 @@
   ],
   "tags": "成就",
   "score": 10,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a27",
+   "g18"
+  ]
  },
  {
   "id": "t29",
@@ -475,7 +547,11 @@
   ],
   "tags": "成就",
   "score": 15,
-  "secret": true
+  "secret": true,
+  "related": [
+   "a56",
+   "g32"
+  ]
  },
  {
   "id": "t30",
@@ -492,7 +568,11 @@
   ],
   "tags": "成就",
   "score": 30,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a16",
+   "g14"
+  ]
  },
  {
   "id": "t31",
@@ -509,7 +589,11 @@
   ],
   "tags": "成就",
   "score": 30,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a13",
+   "g15"
+  ]
  },
  {
   "id": "t32",
@@ -525,7 +609,11 @@
   ],
   "tags": "成就",
   "score": 5,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a29",
+   "g31"
+  ]
  },
  {
   "id": "t33",
@@ -541,7 +629,11 @@
   ],
   "tags": "成就",
   "score": 20,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a41",
+   "a38"
+  ]
  },
  {
   "id": "t34",
@@ -558,7 +650,10 @@
   ],
   "tags": "成就",
   "score": 20,
-  "secret": false
+  "secret": false,
+  "related": [
+   "g07"
+  ]
  },
  {
   "id": "t35",
@@ -575,7 +670,11 @@
   ],
   "tags": "成就",
   "score": 20,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a13",
+   "g33"
+  ]
  },
  {
   "id": "t36",
@@ -591,7 +690,10 @@
   ],
   "tags": "成就",
   "score": 10,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a42"
+  ]
  },
  {
   "id": "t37",
@@ -642,7 +744,10 @@
   ],
   "tags": "成就",
   "score": 10,
-  "secret": false
+  "secret": false,
+  "related": [
+   "g06"
+  ]
  },
  {
   "id": "t40",
@@ -659,7 +764,10 @@
   ],
   "tags": "成就",
   "score": 40,
-  "secret": false
+  "secret": false,
+  "related": [
+   "g11"
+  ]
  },
  {
   "id": "t41",
@@ -693,7 +801,11 @@
   ],
   "tags": "成就",
   "score": 20,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a19",
+   "a36"
+  ]
  },
  {
   "id": "t43",
@@ -710,7 +822,10 @@
   ],
   "tags": "成就",
   "score": 20,
-  "secret": false
+  "secret": false,
+  "related": [
+   "g03"
+  ]
  },
  {
   "id": "t44",
@@ -761,7 +876,10 @@
   ],
   "tags": "成就",
   "score": 5,
-  "secret": true
+  "secret": true,
+  "related": [
+   "s19"
+  ]
  },
  {
   "id": "t47",
@@ -778,7 +896,11 @@
   ],
   "tags": "成就",
   "score": 5,
-  "secret": true
+  "secret": true,
+  "related": [
+   "a41",
+   "a25"
+  ]
  },
  {
   "id": "t48",
@@ -811,7 +933,10 @@
   ],
   "tags": "成就",
   "score": 5,
-  "secret": true
+  "secret": true,
+  "related": [
+   "g05"
+  ]
  },
  {
   "id": "t50",
@@ -861,7 +986,11 @@
   ],
   "tags": "成就",
   "score": 20,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a24",
+   "g08"
+  ]
  },
  {
   "id": "t53",
@@ -895,7 +1024,11 @@
   ],
   "tags": "成就",
   "score": 15,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a23",
+   "a09"
+  ]
  },
  {
   "id": "t55",
@@ -912,6 +1045,10 @@
   ],
   "tags": "成就",
   "score": 15,
-  "secret": false
+  "secret": false,
+  "related": [
+   "a09",
+   "a23"
+  ]
  }
 ]

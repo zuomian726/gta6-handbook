@@ -4,7 +4,7 @@
 
 按三大类核对 35 个目标。游戏按自身规则计分，目标项数占比仅适合记账。地图的社区候选点位与任务结算条件可能不同。
 
-核对来源 [PowerPyx](https://www.powerpyx.com/gta-6-100-completion-checklist-guide/) · [NeonNav](https://neonnav.com/guides/100-percent-completion/)
+核对来源 [PowerPyx](https://www.powerpyx.com/gta-6-100-completion-checklist-guide/) · [NeonNav](https://neonnav.com/guides/100-percent-completion/) · [PowerPyx](https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites) · [PowerPyx](https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations) · [PowerPyx](https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/) · [TechWiser](https://techwiser.com/all-unique-playlist-locations-gta-6/) · [PowerPyx](https://www.powerpyx.com/gta-6-all-styles-locations) · [PowerPyx](https://www.powerpyx.com/gta-6-all-video-game-locations) · [HowToGTA6](https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100) · [GTA6 Wiki EU](https://gta6wiki.eu/guides/gta-6-pool-mini-golf-arcade-basketball/) · [PowerPyx](https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/) · [GTA6Ops](https://gta6ops.com/collectibles/drone-time-trials/) · [GTABase](https://www.gtabase.com/gta-6/strangers/brets-hunting-decks)
 
 ## 剧情与委托 · 12 项
 
@@ -48,9 +48,9 @@
 
 - [ ] **19  火烈鸟摆件** · Flamingos · 100<br>打破 100 个有效摆件。社区坐标有重复报告或额外候选，核对游戏内的 125 个目标。
 
-- [ ] **20  特殊播放列表** · Unique Playlists · 2<br>做完 2 组。地图上的各个分段只是一组中的步骤，最后再核对整组进度。
+- [ ] **20  特殊播放列表** · Unique Playlists · 2<br>第一组四张海报，第二组一张。确认两组都已解锁，地图上七个候选点仅供查找。
 
-- [ ] **21  发现造型** · Styles · 70<br>完成 79 项中的 70 项。翻过杂志后留意穿搭、纹身和腕表是否也登记到了图鉴。
+- [ ] **21  发现造型** · Styles · 70<br>79 项中收集 70 项，包含 45 项杂志造型和 34 款腕表。按图鉴中的四个分类核对。
 
 - [ ] **22  不同赛事胜场** · Unique Races · 30<br>赢下 40 场不同比赛中的 30 场。已获胜的赛道重复刷成绩不增加种数。
 
@@ -58,7 +58,7 @@
 
 - [ ] **24  靶场金牌** · Shooting Ranges · 42<br>总共 42 枚。建议在地点笔记里按项目记下缺哪一枚，别只记录到访。
 
-- [ ] **25  玩过的电子游戏** · Video Games · 4<br>启动 4 款不同的游戏即可，另有成就要求通关一款。记下玩过的名称。
+- [ ] **25  玩过的电子游戏** · Video Games · 4<br>家用游戏机上的三款和外面街机上的一款，各玩过一次。另有成就要求任选一款通关。
 
 - [ ] **26  台球对手** · Pool · 5<br>7 名对手中赢过 5 人。换店前确认对手姓名，避免重复计数。
 
@@ -66,7 +66,7 @@
 
 - [ ] **28  篮球架** · Basketball · 90<br>在不同球架下完成投篮，100 个中完成 90 个。场地两端的篮架可分别核对。
 
-- [ ] **29  无人机计时** · Drone Time Trials · 42<br>42 场均需完成。这里记录计时赛完成数，奖杯条件另看成就清单。
+- [ ] **29  无人机计时** · Drone Time Trials · 42<br>14 个地点，每处三场。前两场达到目标时间，第三场完赛。逐项核对全部 42 场。
 
 - [ ] **30  各类特技** · Stunts · 300<br>397 项里做 300 项。可以混合利用飞车、穿桥、侧飞和定点跳伞，目标不同于 250 项的奖杯。
 
