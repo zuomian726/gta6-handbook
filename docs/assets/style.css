@@ -119,7 +119,7 @@ main{max-width:940px;margin-inline:auto;padding:32px 0 0;width:100%;min-width:0}
 .in-this-chapter a:hover{color:var(--green);background:var(--soft)}
 .in-this-chapter b{font:italic 600 1.1em/1.2 Georgia,serif;color:var(--red)}
 .inset{padding:20px 26px;margin:20px 0 28px;background:var(--soft);border-left:3px solid var(--green);font-size:.94em}
-.inset h4{font-size:1.08em;color:var(--green);margin-bottom:8px}.inset p{max-width:46em}
+.inset h3,.inset h4{font-size:1.08em;color:var(--green);margin-bottom:8px}.inset p{max-width:46em}
 .group-title{margin:36px 0 14px;align-items:baseline}.group-title h3{font-size:1.32em}.group-title>span{color:var(--sub);font:13px var(--sans)}
 .tablebox{margin:15px 0;overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:.93em;line-height:1.6;text-align:left}

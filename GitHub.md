@@ -64,7 +64,7 @@
 | [MauMit/gta6-map](https://github.com/MauMit/gta6-map) | 未标明 | 2026-11-30 | 仅作索引 |
 | [mirrox1337/leonida-atlas](https://github.com/mirrox1337/leonida-atlas) | 未标明 | 2026-12-04 | 仅作索引 |
 | [StonedModder/openLeonida](https://github.com/StonedModder/openLeonida) | 未标明 | 2026-11-26 | 仅作索引 |
-| [theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker](https://github.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker) | MIT | 2026-12-26 | 仅作索引 |
+| [theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker](https://github.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker) | MIT | 2026-12-27 | 仅作索引 |
 | [uh616/gta6-interactive-map](https://github.com/uh616/gta6-interactive-map) | MIT | 2026-12-26 | 仅作索引 |
 | [1231varun/GTA6InteractiveMap](https://github.com/1231varun/GTA6InteractiveMap) | 未标明 | 2026-12-19 | 仅作索引 |
 | [ahmad-abusaloum/leonida-atlas](https://github.com/ahmad-abusaloum/leonida-atlas) | 未标明 | 2026-11-22 | 仅作索引 |
@@ -181,7 +181,7 @@
 | [0xwhalex/gta6-trophy-guide-01-entry](https://github.com/0xwhalex/gta6-trophy-guide-01-entry) | NOASSERTION | 2026-11-20 | 仅作索引 |
 | [aboybro/gta6-trophy-guide](https://github.com/aboybro/gta6-trophy-guide) | NOASSERTION | 2026-11-19 | 仅作索引 |
 | [andruu21/gta6-trophy-guide](https://github.com/andruu21/gta6-trophy-guide) | NOASSERTION | 2026-11-19 | 仅作索引 |
-| [GAD2412/turnpike-55-gta6-trophy-atlas](https://github.com/GAD2412/turnpike-55-gta6-trophy-atlas) | NOASSERTION | 2026-11-21 | 仅作索引 |
+| [andsfx/gta6-trophy-tracker](https://github.com/andsfx/gta6-trophy-tracker) | NOASSERTION | 2026-11-21 | 奖杯追踪与易漏提示。 |
 | [junobebe2-ux/gta6-trophy-guide](https://github.com/junobebe2-ux/gta6-trophy-guide) | NOASSERTION | 2026-11-20 | 仅作索引 |
 | [overtheraadot/gta6-trophy-guide-01](https://github.com/overtheraadot/gta6-trophy-guide-01) | NOASSERTION | 2026-11-19 | 仅作索引 |
 | [sw897636-web/gta6-trophy-guide-v2](https://github.com/sw897636-web/gta6-trophy-guide-v2) | NOASSERTION | 2026-11-19 | 仅作索引 |

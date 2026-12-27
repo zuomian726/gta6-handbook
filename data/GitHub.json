@@ -291,7 +291,7 @@
   "name": "theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker",
   "url": "https://github.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker",
   "license": "MIT",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "group": "地图体验",
   "note": ""
  },
@@ -1032,12 +1032,12 @@
   "note": ""
  },
  {
-  "name": "GAD2412/turnpike-55-gta6-trophy-atlas",
-  "url": "https://github.com/GAD2412/turnpike-55-gta6-trophy-atlas",
+  "name": "andsfx/gta6-trophy-tracker",
+  "url": "https://github.com/andsfx/gta6-trophy-tracker",
   "license": "NOASSERTION",
   "updated": "2026-11-21",
   "group": "成就参考",
-  "note": ""
+  "note": "奖杯追踪与易漏提示。"
  },
  {
   "name": "junobebe2-ux/gta6-trophy-guide",
