@@ -1,0 +1,104 @@
+[
+ {
+  "id": "r01",
+  "kind": "region",
+  "group": "南部海岛",
+  "title": "雷奥奈达礁岛群",
+  "english": "Leonida Keys",
+  "body": "从伦托岛出发，顺着跨海公路去找杰森的住处。桥梁本身就能当路标，开到海面上方时看一眼桥下有没有特技点。\n想跑一条短线，可以先去船坞，带着潜水装备从码头下水，回来再顺手找一处钓点。",
+  "map": "fishing",
+  "art": "keys",
+  "tags": "群岛 莱昂尼达 伦托岛 Key Lento",
+  "sources": [
+   "people",
+   "trans",
+   "area",
+   "map"
+  ]
+ },
+ {
+  "id": "r02",
+  "kind": "region",
+  "group": "东岸都会",
+  "title": "罪恶城",
+  "english": "Vice City",
+  "body": "大洋海滩的装饰艺术酒店、小古巴的面包店和巨轮停泊的港口，构成三条完全不同的探索路线。\n第一次来先扫沿街地标，再往海滩找球场和楼顶酒吧。街区密集，找卡片时把地图放大，注意同一栋楼内不同楼层。",
+  "map": "waink",
+  "art": "vice",
+  "tags": "罪城 罪恶都市 海滩 VC Vice Beach Ocean Beach",
+  "sources": [
+   "people",
+   "trans",
+   "area",
+   "map"
+  ]
+ },
+ {
+  "id": "r03",
+  "kind": "region",
+  "group": "西海岸",
+  "title": "盖尔霍恩港",
+  "english": "Port Gellhorn",
+  "body": "过了旅游热潮的港城，廉价旅馆和旧娱乐场所依旧醒目。第二章可以把汽车旅馆当起点，先熟悉摩西所在的改车区域。\n准备收集时，把保龄球馆单独记一站，之后再查附近的商店和车辆。",
+  "map": "vehicle",
+  "art": "port",
+  "tags": "盖尔港 汽车旅馆",
+  "sources": [
+   "people",
+   "trans",
+   "area",
+   "map"
+  ]
+ },
+ {
+  "id": "r04",
+  "kind": "region",
+  "group": "南部湿地",
+  "title": "大草泽",
+  "english": "Grassrivers",
+  "body": "水道、锯齿草和林间小屋让沼泽很难直线穿过。把最近的码头当返回点，先从岸上用望远镜观察，再沿水路前行。\n研究动物时，留意水边、树冠和开阔浅滩，三处视角能看到不同物种。",
+  "map": "hunting",
+  "art": "river",
+  "tags": "湿地 沼泽 草河",
+  "sources": [
+   "people",
+   "trans",
+   "area",
+   "map"
+  ]
+ },
+ {
+  "id": "r05",
+  "kind": "region",
+  "group": "中部内陆",
+  "title": "安柏西亚",
+  "english": "Ambrosia",
+  "body": "糖业厂房和公路把内陆小镇连在一起。把赛道当集合点，往不同方向找比赛和特技，比反复横穿城区更方便。\n想补载具图鉴时，经过工厂和车场就停一下，记得检查基础型号。",
+  "map": "race",
+  "art": "mill",
+  "tags": "安布罗西亚 糖厂 赛道",
+  "sources": [
+   "people",
+   "trans",
+   "area",
+   "map"
+  ]
+ },
+ {
+  "id": "r06",
+  "kind": "region",
+  "group": "北部山林",
+  "title": "卡拉加山",
+  "english": "Mount Kalaga",
+  "body": "远离南部海岸，换成了山道、森林和可以俯瞰谷地的高处。带上望远镜，从高点找野生动物，再沿小路回到营地。\n山区两点看着很近，中间可能隔着山脊。路线按直线连接，真正的道路要在游戏地图中确认。",
+  "map": "hunting",
+  "art": "mount",
+  "tags": "卡拉加山国家公园 National Park",
+  "sources": [
+   "people",
+   "trans",
+   "area",
+   "map"
+  ]
+ }
+]

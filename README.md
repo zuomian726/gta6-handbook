@@ -1,0 +1,34 @@
+# GTA VI 中文手册资料库
+
+独立整理，非官方。资料截点为 2026 年 12 月 27 日。适合边玩边查，优先采用发售后资料。仓库只保存手册资料和出处索引。
+
+## 快速查阅
+
+| 想查什么 | 内容 |
+| --- | --- |
+| [开局与常见问题](Guides.md) | 18 篇，手动存档、快速旅行、角色切换、车辆登记、卡关处理 |
+| [手柄按键](Buttons.md) | 54 个操作，PS5 与 Xbox 对照 |
+| [主线](Missions.md) · [支线](Sides.md) | 5 章 91 条主线、38 条可选内容和人物线，可按章展开 |
+| [完成度](Goals.md) · [奖杯与成就](Trophies.md) | 35 项统计目标、55 个成就条件和 Xbox 分值 |
+| [地区](Regions.md) · [人物](People.md) | 6 大地区、8 组人物关系 |
+| [地点数据与许可](Locations.md) | 54 类 11,099 个社区点位、中文分类与附近参照 |
+| [官方高清图源](Media.md) | 39 张发售图集优先，其余 162 张截图与 28 项美术作品 |
+| [参考来源](Sources.md) · [GitHub 项目](GitHub.md) | 49 条官网、支持与攻略链接，146 个相关仓库 |
+
+## 使用说明
+
+第一次游玩建议从按键与六地导览开始。主线、支线与成就按组折叠。原始数据文件、联网资料及收集条件可能涉及剧情。中文标题是速查用的短名，英文名用于回到游戏核对。正常流程存在多种先后顺序。
+
+完成度和奖励门槛分别记录。两关比利分支在故事回顾中可能被列为额外条目。地图候选点不是完成度分母，早期推测也不作为确认事实。社区攻略仍会修订，遇到冲突优先参考当前游戏版本与 Rockstar 支持公告。该目录覆盖检索到的主要来源，并不穷尽互联网。
+
+## 结构化资料
+
+[data](data) 提供 JSON 数据，[GitHub 清单](data/GitHub.csv) 与[图库清单](data/Media.csv) 可直接用表格软件打开。数据中的 sources 对应 [Sources.json](data/Sources.json)。地点与分区采用独立的上游许可。
+
+## 来源与权利
+
+[Rockstar 发售公告](https://www.rockstargames.com/zh/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available) · [官方截图](https://www.rockstargames.com/VI/media/screenshots) · [素材使用说明](https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material)
+
+Map data from [Open GTA 6 Map (fbritoferreira)](https://github.com/fbritoferreira/gta6), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 数据已筛选、改编与补充中文提示，详见[署名与修改说明](Locations.md)。
+
+Grand Theft Auto、Rockstar Games 等名称及相关游戏素材归各自权利人。资料库不代表其官方立场。未镜像游戏画面、音乐、原始地图或第三方代码。

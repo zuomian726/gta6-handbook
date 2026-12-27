@@ -1,0 +1,345 @@
+[
+ {
+  "id": "launch",
+  "group": "官方",
+  "publisher": "Rockstar Games",
+  "title": "全球发售公告（简中）",
+  "url": "https://www.rockstargames.com/zh/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+ },
+ {
+  "id": "people",
+  "group": "官方",
+  "publisher": "Rockstar Games",
+  "title": "人物档案与地区介绍",
+  "url": "https://www.rockstargames.com/VI/only-in-leonida"
+ },
+ {
+  "id": "gallery",
+  "group": "官方",
+  "publisher": "Rockstar Games",
+  "title": "201 张游戏截图，分为三组",
+  "url": "https://www.rockstargames.com/VI/media/screenshots"
+ },
+ {
+  "id": "artwork",
+  "group": "官方",
+  "publisher": "Rockstar Games",
+  "title": "地图、海报与壁纸",
+  "url": "https://www.rockstargames.com/VI/media/artwork-wallpapers"
+ },
+ {
+  "id": "video",
+  "group": "官方",
+  "publisher": "Rockstar Games",
+  "title": "首发影片与历次预告",
+  "url": "https://www.rockstargames.com/VI/out-now"
+ },
+ {
+  "id": "media",
+  "group": "官方",
+  "publisher": "Rockstar Games",
+  "title": "资料下载中心",
+  "url": "https://www.rockstargames.com/VI/media"
+ },
+ {
+  "id": "launchphotos",
+  "group": "官方",
+  "publisher": "Rockstar Games",
+  "title": "发售画廊",
+  "url": "https://www.rockstargames.com/VI/launch-gallery"
+ },
+ {
+  "id": "preload",
+  "group": "官方",
+  "publisher": "Rockstar Games",
+  "title": "性能、平台与手柄特性",
+  "url": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+ },
+ {
+  "id": "settings",
+  "group": "支持",
+  "publisher": "Rockstar Support",
+  "title": "控制器、界面、镜头与辅助设置",
+  "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+ },
+ {
+  "id": "audio",
+  "group": "支持",
+  "publisher": "Rockstar Support",
+  "title": "录像时静音授权音乐",
+  "url": "https://support.rockstargames.com/articles/3imCdEnB8z1bwQ6MNVL8Tr/muting-licensed-music-in-grand-theft-auto-vi"
+ },
+ {
+  "id": "update",
+  "group": "支持",
+  "publisher": "Rockstar Support",
+  "title": "2026 年 12 月 8 日补丁记录",
+  "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+ },
+ {
+  "id": "cash",
+  "group": "支持",
+  "publisher": "Rockstar Support",
+  "title": "BuckMe 的额度与待入账款项",
+  "url": "https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi"
+ },
+ {
+  "id": "edition",
+  "group": "支持",
+  "publisher": "Rockstar Support",
+  "title": "平台与不同版本",
+  "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+ },
+ {
+  "id": "account",
+  "group": "支持",
+  "publisher": "Rockstar Support",
+  "title": "账号关联奖励",
+  "url": "https://support.rockstargames.com/articles/2EGwZiqvvS0XkOyCqOg1LZ/claiming-linked-rockstar-games-account-benefits-in-grand-theft-auto-vi"
+ },
+ {
+  "id": "rights",
+  "group": "支持",
+  "publisher": "Rockstar Support",
+  "title": "游戏素材与非商业分享政策",
+  "url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material"
+ },
+ {
+  "id": "output",
+  "group": "流程",
+  "publisher": "Output Lag",
+  "title": "五章任务计数与分支差异",
+  "url": "https://outputlag.com/guides/gta-6-walkthrough-missions/"
+ },
+ {
+  "id": "games",
+  "group": "流程",
+  "publisher": "Games.gg",
+  "title": "章节回顾交叉核对",
+  "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-missions-list/"
+ },
+ {
+  "id": "ppstory",
+  "group": "流程",
+  "publisher": "PowerPyx",
+  "title": "主线、可选事项与角色线",
+  "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+ },
+ {
+  "id": "miss",
+  "group": "流程",
+  "publisher": "Neon Atlas",
+  "title": "跨章易漏事项",
+  "url": "https://neonatlasguide.com/guides/gta-6-missables/"
+ },
+ {
+  "id": "miss2",
+  "group": "流程",
+  "publisher": "Leonida Daily",
+  "title": "时限与可补做条件",
+  "url": "https://leonidadaily.com/guides/gta-6-missables/"
+ },
+ {
+  "id": "cn",
+  "group": "流程",
+  "publisher": "GTA Guides",
+  "title": "中文任务名与常见别名",
+  "url": "https://gtaguides.org/zh-Hans/gta-6/interactive-map/guides/2252542/"
+ },
+ {
+  "id": "chinese",
+  "group": "流程",
+  "publisher": "18183",
+  "title": "中文章节与支线参考",
+  "url": "https://www.18183.com/gonglue/202611/9198689.html"
+ },
+ {
+  "id": "pc",
+  "group": "流程",
+  "publisher": "PC Gamer",
+  "title": "章节与任务列表",
+  "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+ },
+ {
+  "id": "vgc",
+  "group": "流程",
+  "publisher": "VGC",
+  "title": "分任务攻略入口",
+  "url": "https://www.videogameschronicle.com/news/grand-theft-auto-6-complete-walkthrough-hub/"
+ },
+ {
+  "id": "check",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "完成度统计与分类计数",
+  "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+ },
+ {
+  "id": "neon",
+  "group": "收集",
+  "publisher": "NeonNav",
+  "title": "35 项门槛交叉参考",
+  "url": "https://neonnav.com/guides/100-percent-completion/"
+ },
+ {
+  "id": "plat",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "PS5 奖杯与达成条件",
+  "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+ },
+ {
+  "id": "xbox",
+  "group": "收集",
+  "publisher": "TrueAchievements",
+  "title": "Xbox 成就索引",
+  "url": "https://www.trueachievements.com/game/grand-theft-auto-vi/achievements"
+ },
+ {
+  "id": "wiki",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "专题攻略目录",
+  "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-wiki-strategy-guide/"
+ },
+ {
+  "id": "pad1",
+  "group": "玩法",
+  "publisher": "GTAVI Vice",
+  "title": "默认操作方案",
+  "url": "https://gtavi-vice.com/guides/gta-6-controls"
+ },
+ {
+  "id": "pad2",
+  "group": "玩法",
+  "publisher": "GTASix Tools",
+  "title": "双平台操作对照",
+  "url": "https://gtasix.tools/guides/gta-6-controls/"
+ },
+ {
+  "id": "pad3",
+  "group": "玩法",
+  "publisher": "GTABase",
+  "title": "手柄分场景布局",
+  "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+ },
+ {
+  "id": "save",
+  "group": "玩法",
+  "publisher": "GTA6 Land",
+  "title": "手动存档与自动存档",
+  "url": "https://gta6land.com/en/guides/gta-6-how-to-save"
+ },
+ {
+  "id": "save2",
+  "group": "玩法",
+  "publisher": "Neon Atlas",
+  "title": "存档条件核对",
+  "url": "https://neonatlasguide.com/gameplay/gta-6-how-to-save/"
+ },
+ {
+  "id": "ride",
+  "group": "玩法",
+  "publisher": "PowerPyx",
+  "title": "出租车与跳过行程",
+  "url": "https://www.powerpyx.com/gta-6-how-to-fast-travel/"
+ },
+ {
+  "id": "taxi",
+  "group": "玩法",
+  "publisher": "GamesRadar+",
+  "title": "交通方式与费用",
+  "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-fast-travel/"
+ },
+ {
+  "id": "switch",
+  "group": "玩法",
+  "publisher": "Output Lag",
+  "title": "切换主角与同行",
+  "url": "https://outputlag.com/guides/gta-6-switch-characters-unlock-lucia/"
+ },
+ {
+  "id": "vehicles",
+  "group": "玩法",
+  "publisher": "GTA Scoop",
+  "title": "特殊车辆的出现位置",
+  "url": "https://gtascoop.com/guides/gta-6-rare-car-locations/"
+ },
+ {
+  "id": "cars",
+  "group": "玩法",
+  "publisher": "The Click",
+  "title": "早期可找到的车辆",
+  "url": "https://www.theclick.gg/gta-6-best-free-vehicle-locations/"
+ },
+ {
+  "id": "map",
+  "group": "地图",
+  "publisher": "Open GTA 6 Map",
+  "title": "社区点位和分类数据 · 固定版本",
+  "url": "https://github.com/fbritoferreira/gta6/tree/79416f554b6412a4438cdbde24302a6b7cd28945"
+ },
+ {
+  "id": "cc",
+  "group": "地图",
+  "publisher": "Creative Commons",
+  "title": "署名 4.0 国际许可",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "id": "area",
+  "group": "地图",
+  "publisher": "GTA6 Wiki Guide",
+  "title": "城镇、县与地理方位",
+  "url": "https://gta6wikiguide.com/map/"
+ },
+ {
+  "id": "regions",
+  "group": "地图",
+  "publisher": "AlcastHQ",
+  "title": "地区与地点分布",
+  "url": "https://alcasthq.com/gta-6-map/"
+ },
+ {
+  "id": "local",
+  "group": "地图",
+  "publisher": "Wikily",
+  "title": "中文地点索引",
+  "url": "https://wikily.gg/zh-cn/gta-6/map/places"
+ },
+ {
+  "id": "trans",
+  "group": "地图",
+  "publisher": "叶子猪资讯",
+  "title": "简中译名与地名对照",
+  "url": "https://news.yzz.cn/domestic/202505-1744149.shtml"
+ },
+ {
+  "id": "gps",
+  "group": "地图",
+  "publisher": "GTA6 GPS",
+  "title": "中文收集品索引",
+  "url": "https://gta6gps.com/zh"
+ },
+ {
+  "id": "base",
+  "group": "地图",
+  "publisher": "Open GTA 6 Map",
+  "title": "在线地图与社区勘误",
+  "url": "https://gta6.fbritoferreira.com/"
+ },
+ {
+  "id": "xboxguide",
+  "group": "收集",
+  "publisher": "Xboxygen",
+  "title": "55 项 Xbox 成就分值与隐藏标记",
+  "url": "https://www.xboxygen.com/en/News-en/377210-gta-6-achievements-trophies-list"
+ },
+ {
+  "id": "launchdate",
+  "group": "官方",
+  "publisher": "Rockstar Games",
+  "title": "发售图集公告（简中）",
+  "url": "https://www.rockstargames.com/zh/newswire/article/39ak81277255o9/explore-the-grand-theft-auto-vi-launch-gallery"
+ }
+]

@@ -1,0 +1,1170 @@
+[
+ {
+  "name": "fbritoferreira/gta6",
+  "url": "https://github.com/fbritoferreira/gta6",
+  "license": "CC BY 4.0（原创数据）",
+  "updated": "2026-12-27",
+  "group": "实际数据来源",
+  "note": "固定 79416f5 版。摘录地点、坐标和分类，重新绘制示意图。"
+ },
+ {
+  "name": "jerryhubrit/gta-6-map-guide",
+  "url": "https://github.com/jerryhubrit/gta-6-map-guide",
+  "license": "未标明",
+  "updated": "2026-11-24",
+  "group": "中文手册",
+  "note": "中文地理指南。"
+ },
+ {
+  "name": "maybee90/gta6-guide",
+  "url": "https://github.com/maybee90/gta6-guide",
+  "license": "未标明",
+  "updated": "2026-11-30",
+  "group": "中文手册",
+  "note": "中文图文攻略。"
+ },
+ {
+  "name": "q451906590/GTA6",
+  "url": "https://github.com/q451906590/GTA6",
+  "license": "未标明",
+  "updated": "2026-12-12",
+  "group": "中文手册",
+  "note": ""
+ },
+ {
+  "name": "vw2k3/gta6-chapter1-guide",
+  "url": "https://github.com/vw2k3/gta6-chapter1-guide",
+  "license": "未标明",
+  "updated": "2026-12-15",
+  "group": "中文手册",
+  "note": "繁体中文首章流程。"
+ },
+ {
+  "name": "zemingcx/gta6-leonida-guide",
+  "url": "https://github.com/zemingcx/gta6-leonida-guide",
+  "license": "未标明",
+  "updated": "2026-12-21",
+  "group": "中文手册",
+  "note": ""
+ },
+ {
+  "name": "AnitaHailey0306/gta6-map",
+  "url": "https://github.com/AnitaHailey0306/gta6-map",
+  "license": "NOASSERTION",
+  "updated": "2026-12-26",
+  "group": "中文手册",
+  "note": ""
+ },
+ {
+  "name": "liuqiangz999-blip/gta6wiki",
+  "url": "https://github.com/liuqiangz999-blip/gta6wiki",
+  "license": "未标明",
+  "updated": "2026-05-09",
+  "group": "中文手册",
+  "note": "中文任务与资料库。"
+ },
+ {
+  "name": "liuqiangz999-blip/gtavi-guide",
+  "url": "https://github.com/liuqiangz999-blip/gtavi-guide",
+  "license": "未标明",
+  "updated": "2026-05-07",
+  "group": "中文手册",
+  "note": ""
+ },
+ {
+  "name": "LiXiaoyaoAAA/GTA-6",
+  "url": "https://github.com/LiXiaoyaoAAA/GTA-6",
+  "license": "未标明",
+  "updated": "2026-07-29",
+  "group": "中文手册",
+  "note": ""
+ },
+ {
+  "name": "neilchen20/gta6-ch1-guide",
+  "url": "https://github.com/neilchen20/gta6-ch1-guide",
+  "license": "未标明",
+  "updated": "2026-12-03",
+  "group": "中文手册",
+  "note": "首章结束前检查项目。"
+ },
+ {
+  "name": "Rlin1027/gta6-guidebook",
+  "url": "https://github.com/Rlin1027/gta6-guidebook",
+  "license": "未标明",
+  "updated": "2026-12-25",
+  "group": "中文手册",
+  "note": "繁体中文主机版指南。"
+ },
+ {
+  "name": "tanghaitian04-debug/gta6-chinese-companion",
+  "url": "https://github.com/tanghaitian04-debug/gta6-chinese-companion",
+  "license": "未标明",
+  "updated": "2026-11-29",
+  "group": "中文手册",
+  "note": "简中地图及本地进度。"
+ },
+ {
+  "name": "zbhe2008-source/gta6-guide",
+  "url": "https://github.com/zbhe2008-source/gta6-guide",
+  "license": "NOASSERTION",
+  "updated": "2026-11-18",
+  "group": "中文手册",
+  "note": "安卓离线参考。93 条任务与主线计数口径不同。"
+ },
+ {
+  "name": "clientswebynite-blip/gta6-leonida-data",
+  "url": "https://github.com/clientswebynite-blip/gta6-leonida-data",
+  "license": "CC-BY-4.0",
+  "updated": "2026-12-25",
+  "group": "地点数据",
+  "note": "社区地点数据集，点位统计口径单独核实。"
+ },
+ {
+  "name": "lociAI/gta6-leonida-community-map",
+  "url": "https://github.com/lociAI/gta6-leonida-community-map",
+  "license": "未标明",
+  "updated": "2026-11-23",
+  "group": "地点数据",
+  "note": ""
+ },
+ {
+  "name": "MussadiqKhan10/gta6-map-data",
+  "url": "https://github.com/MussadiqKhan10/gta6-map-data",
+  "license": "未标明",
+  "updated": "2026-11-25",
+  "group": "地点数据",
+  "note": ""
+ },
+ {
+  "name": "lmpquan/trovepin-gta6-map-resources",
+  "url": "https://github.com/lmpquan/trovepin-gta6-map-resources",
+  "license": "未标明",
+  "updated": "2026-12-23",
+  "group": "地点数据",
+  "note": ""
+ },
+ {
+  "name": "NoManPlay/gta6-map",
+  "url": "https://github.com/NoManPlay/gta6-map",
+  "license": "NOASSERTION",
+  "updated": "2026-12-22",
+  "group": "地点数据",
+  "note": "多语言图层与筛选，游戏底图授权需另核。"
+ },
+ {
+  "name": "gta6map/gta6map.github.io",
+  "url": "https://github.com/gta6map/gta6map.github.io",
+  "license": "未标明",
+  "updated": "2025-07-18",
+  "group": "地点数据",
+  "note": "早期地图，发售前地标推测不作坐标依据。"
+ },
+ {
+  "name": "jyounggsts/GTAVIMap",
+  "url": "https://github.com/jyounggsts/GTAVIMap",
+  "license": "未标明",
+  "updated": "2026-07-03",
+  "group": "地点数据",
+  "note": "早期概念站，含发售前倒计时。"
+ },
+ {
+  "name": "Kash517/GTA6-Interior-Map",
+  "url": "https://github.com/Kash517/GTA6-Interior-Map",
+  "license": "未标明",
+  "updated": "2026-11-22",
+  "group": "地点数据",
+  "note": "室内地点专项。"
+ },
+ {
+  "name": "waggy44-jpg/leonida-encounters-map",
+  "url": "https://github.com/waggy44-jpg/leonida-encounters-map",
+  "license": "未标明",
+  "updated": "2026-12-07",
+  "group": "地点数据",
+  "note": "随机事件入口。"
+ },
+ {
+  "name": "WartBan/interactive-maps-for-gta-6",
+  "url": "https://github.com/WartBan/interactive-maps-for-gta-6",
+  "license": "NOASSERTION",
+  "updated": "2026-12-08",
+  "group": "地点数据",
+  "note": ""
+ },
+ {
+  "name": "JSerFeng/gta6-leonida-map",
+  "url": "https://github.com/JSerFeng/gta6-leonida-map",
+  "license": "未标明",
+  "updated": "2026-11-23",
+  "group": "地点数据",
+  "note": ""
+ },
+ {
+  "name": "meetox80/6stars",
+  "url": "https://github.com/meetox80/6stars",
+  "license": "未标明",
+  "updated": "2026-11-22",
+  "group": "地图体验",
+  "note": "Metal 地图展示实验。"
+ },
+ {
+  "name": "lmdatech/gta6-leonida-atlas",
+  "url": "https://github.com/lmdatech/gta6-leonida-atlas",
+  "license": "AGPL-3.0",
+  "updated": "2026-12-25",
+  "group": "地图体验",
+  "note": "社区维护的地图项目。"
+ },
+ {
+  "name": "ShikoMT/leonida-map-gtavi",
+  "url": "https://github.com/ShikoMT/leonida-map-gtavi",
+  "license": "未标明",
+  "updated": "2026-12-27",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "Moy339339/miami-popup-game-map",
+  "url": "https://github.com/Moy339339/miami-popup-game-map",
+  "license": "MIT",
+  "updated": "2026-11-24",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "Berserk-hub150/gta6-leonida-atlas",
+  "url": "https://github.com/Berserk-hub150/gta6-leonida-atlas",
+  "license": "未标明",
+  "updated": "2026-11-22",
+  "group": "地图体验",
+  "note": "多站地点规划。"
+ },
+ {
+  "name": "extazyah-debug/Leonidamap",
+  "url": "https://github.com/extazyah-debug/Leonidamap",
+  "license": "MIT",
+  "updated": "2026-12-23",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "Jay1023CN/gta6-map",
+  "url": "https://github.com/Jay1023CN/gta6-map",
+  "license": "AGPL-3.0",
+  "updated": "2026-12-14",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "Lawlietr/gta6-leonida-map",
+  "url": "https://github.com/Lawlietr/gta6-leonida-map",
+  "license": "NOASSERTION",
+  "updated": "2026-12-27",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "MauMit/gta6-map",
+  "url": "https://github.com/MauMit/gta6-map",
+  "license": "未标明",
+  "updated": "2026-11-30",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "mirrox1337/leonida-atlas",
+  "url": "https://github.com/mirrox1337/leonida-atlas",
+  "license": "未标明",
+  "updated": "2026-12-04",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "StonedModder/openLeonida",
+  "url": "https://github.com/StonedModder/openLeonida",
+  "license": "未标明",
+  "updated": "2026-11-26",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker",
+  "url": "https://github.com/theihtishaam/GTA-6-Interactive-Map-and-Loot-Tracker",
+  "license": "MIT",
+  "updated": "2026-12-26",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "uh616/gta6-interactive-map",
+  "url": "https://github.com/uh616/gta6-interactive-map",
+  "license": "MIT",
+  "updated": "2026-12-26",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "1231varun/GTA6InteractiveMap",
+  "url": "https://github.com/1231varun/GTA6InteractiveMap",
+  "license": "未标明",
+  "updated": "2026-12-19",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "ahmad-abusaloum/leonida-atlas",
+  "url": "https://github.com/ahmad-abusaloum/leonida-atlas",
+  "license": "未标明",
+  "updated": "2026-11-22",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "BattyDev/gta6-map",
+  "url": "https://github.com/BattyDev/gta6-map",
+  "license": "未标明",
+  "updated": "2026-12-14",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "bluexp/gta8.cc",
+  "url": "https://github.com/bluexp/gta8.cc",
+  "license": "MIT",
+  "updated": "2026-11-26",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "BragaTy/mapa-leonida-gta6",
+  "url": "https://github.com/BragaTy/mapa-leonida-gta6",
+  "license": "MIT",
+  "updated": "2026-12-07",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "deepdotspace/leonida-map",
+  "url": "https://github.com/deepdotspace/leonida-map",
+  "license": "MIT",
+  "updated": "2026-11-27",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "Delta-43/here-in-leonida",
+  "url": "https://github.com/Delta-43/here-in-leonida",
+  "license": "AGPL-3.0",
+  "updated": "2026-11-26",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "djdevMoo/leonida-map",
+  "url": "https://github.com/djdevMoo/leonida-map",
+  "license": "未标明",
+  "updated": "2026-12-17",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "dommyrock/VI-map",
+  "url": "https://github.com/dommyrock/VI-map",
+  "license": "MIT",
+  "updated": "2026-12-20",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "earzalien/gta-map",
+  "url": "https://github.com/earzalien/gta-map",
+  "license": "未标明",
+  "updated": "2026-12-10",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "franchiseleaguehq/leonida-explorer",
+  "url": "https://github.com/franchiseleaguehq/leonida-explorer",
+  "license": "未标明",
+  "updated": "2026-12-01",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "gabrieldmonteiro/my-gta6-map",
+  "url": "https://github.com/gabrieldmonteiro/my-gta6-map",
+  "license": "未标明",
+  "updated": "2026-12-07",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "getfocas/gta6gps",
+  "url": "https://github.com/getfocas/gta6gps",
+  "license": "未标明",
+  "updated": "2026-11-30",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "gta6mapx/gta6mapx",
+  "url": "https://github.com/gta6mapx/gta6mapx",
+  "license": "未标明",
+  "updated": "2026-10-16",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "industryai/leonida-explorer",
+  "url": "https://github.com/industryai/leonida-explorer",
+  "license": "未标明",
+  "updated": "2026-11-24",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "javilobo8/leonida-map-marker",
+  "url": "https://github.com/javilobo8/leonida-map-marker",
+  "license": "NOASSERTION",
+  "updated": "2026-12-02",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "Justinyang597/leonida-map",
+  "url": "https://github.com/Justinyang597/leonida-map",
+  "license": "未标明",
+  "updated": "2026-11-25",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "KablHamm/leonida-atlas",
+  "url": "https://github.com/KablHamm/leonida-atlas",
+  "license": "未标明",
+  "updated": "2026-11-29",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "KaisGalpin/Atlas_GTA6",
+  "url": "https://github.com/KaisGalpin/Atlas_GTA6",
+  "license": "未标明",
+  "updated": "2026-07-28",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "karlakenath/mapa-gta6",
+  "url": "https://github.com/karlakenath/mapa-gta6",
+  "license": "未标明",
+  "updated": "2026-11-29",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "Knifur/Gta6-karta",
+  "url": "https://github.com/Knifur/Gta6-karta",
+  "license": "MIT",
+  "updated": "2026-12-27",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "kuukuackah/leonida-map",
+  "url": "https://github.com/kuukuackah/leonida-map",
+  "license": "未标明",
+  "updated": "2026-12-18",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "Lameraleche94/mapa-gta6-leonida",
+  "url": "https://github.com/Lameraleche94/mapa-gta6-leonida",
+  "license": "未标明",
+  "updated": "2026-11-22",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "lofghi87/leonida-atlas",
+  "url": "https://github.com/lofghi87/leonida-atlas",
+  "license": "未标明",
+  "updated": "2026-11-22",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "Maine2387/leonida-explorer",
+  "url": "https://github.com/Maine2387/leonida-explorer",
+  "license": "未标明",
+  "updated": "2026-12-25",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "Map-GTA6/Map-GTA6",
+  "url": "https://github.com/Map-GTA6/Map-GTA6",
+  "license": "NOASSERTION",
+  "updated": "2026-12-27",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "MauMit/gta6-interactive-map",
+  "url": "https://github.com/MauMit/gta6-interactive-map",
+  "license": "未标明",
+  "updated": "2026-11-20",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "mrtkrcm/leonida-atlas",
+  "url": "https://github.com/mrtkrcm/leonida-atlas",
+  "license": "未标明",
+  "updated": "2026-12-17",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "muxin-4/gta6-leonida-map-guide",
+  "url": "https://github.com/muxin-4/gta6-leonida-map-guide",
+  "license": "未标明",
+  "updated": "2026-11-29",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "nulljosh/flamingo",
+  "url": "https://github.com/nulljosh/flamingo",
+  "license": "Apache-2.0",
+  "updated": "2026-12-25",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "OussamaERrafif/leonida-guide",
+  "url": "https://github.com/OussamaERrafif/leonida-guide",
+  "license": "未标明",
+  "updated": "2026-12-08",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "rpx666/gta6-map",
+  "url": "https://github.com/rpx666/gta6-map",
+  "license": "未标明",
+  "updated": "2026-11-28",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "ruchira-edirisinghe/leonida-secrets",
+  "url": "https://github.com/ruchira-edirisinghe/leonida-secrets",
+  "license": "MIT",
+  "updated": "2026-12-05",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "Steveallan11/gta6-leonida-map",
+  "url": "https://github.com/Steveallan11/gta6-leonida-map",
+  "license": "未标明",
+  "updated": "2026-12-03",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "thebiggestmatrix/Leonida-Companion",
+  "url": "https://github.com/thebiggestmatrix/Leonida-Companion",
+  "license": "MIT",
+  "updated": "2026-12-26",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "urisala1996/leonida-spotter",
+  "url": "https://github.com/urisala1996/leonida-spotter",
+  "license": "未标明",
+  "updated": "2026-11-27",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "VictorDeglon/gta6map",
+  "url": "https://github.com/VictorDeglon/gta6map",
+  "license": "未标明",
+  "updated": "2026-12-20",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "xiaoxiaodea/gta6-leonida-companion",
+  "url": "https://github.com/xiaoxiaodea/gta6-leonida-companion",
+  "license": "未标明",
+  "updated": "2026-12-13",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "xuehongdaaaaa-a11y/gta6-hidden-map",
+  "url": "https://github.com/xuehongdaaaaa-a11y/gta6-hidden-map",
+  "license": "未标明",
+  "updated": "2026-12-27",
+  "group": "地图体验",
+  "note": ""
+ },
+ {
+  "name": "Marve10s/gta6-secrets-guide",
+  "url": "https://github.com/Marve10s/gta6-secrets-guide",
+  "license": "MIT",
+  "updated": "2026-11-30",
+  "group": "任务与防剧透",
+  "note": "按剧透程度显示探索提示。"
+ },
+ {
+  "name": "ThEPaSh87/GTA6-Missables-Tracker",
+  "url": "https://github.com/ThEPaSh87/GTA6-Missables-Tracker",
+  "license": "MIT",
+  "updated": "2026-12-25",
+  "group": "任务与防剧透",
+  "note": "按时间先后梳理易错过事项。"
+ },
+ {
+  "name": "adolphchengd2021/gta6-missables-carryover-checklist",
+  "url": "https://github.com/adolphchengd2021/gta6-missables-carryover-checklist",
+  "license": "未标明",
+  "updated": "2026-12-06",
+  "group": "任务与防剧透",
+  "note": "前两章跨章保留与易漏事项。"
+ },
+ {
+  "name": "alanhu1024/gta6aid",
+  "url": "https://github.com/alanhu1024/gta6aid",
+  "license": "NOASSERTION",
+  "updated": "2026-12-08",
+  "group": "任务与防剧透",
+  "note": "无剧透进度管理。"
+ },
+ {
+  "name": "alireza12t/gta6-runsheet",
+  "url": "https://github.com/alireza12t/gta6-runsheet",
+  "license": "未标明",
+  "updated": "2026-11-23",
+  "group": "任务与防剧透",
+  "note": ""
+ },
+ {
+  "name": "brickisred91/gta6-mission-tracker",
+  "url": "https://github.com/brickisred91/gta6-mission-tracker",
+  "license": "MIT",
+  "updated": "2026-12-15",
+  "group": "任务与防剧透",
+  "note": "关注任务剧透保护。"
+ },
+ {
+  "name": "cryptsou/gta6-checklists",
+  "url": "https://github.com/cryptsou/gta6-checklists",
+  "license": "未标明",
+  "updated": "2026-12-09",
+  "group": "任务与防剧透",
+  "note": "章节清单的打印示例。"
+ },
+ {
+  "name": "Daykeras/GTAVI-Guide-Tracker",
+  "url": "https://github.com/Daykeras/GTAVI-Guide-Tracker",
+  "license": "未标明",
+  "updated": "2026-12-11",
+  "group": "任务与防剧透",
+  "note": ""
+ },
+ {
+  "name": "dotf202/leonida-chapter1-map",
+  "url": "https://github.com/dotf202/leonida-chapter1-map",
+  "license": "未标明",
+  "updated": "2026-11-22",
+  "group": "任务与防剧透",
+  "note": ""
+ },
+ {
+  "name": "Fahad-BA/gta6-mission-tracker",
+  "url": "https://github.com/Fahad-BA/gta6-mission-tracker",
+  "license": "未标明",
+  "updated": "2026-12-12",
+  "group": "任务与防剧透",
+  "note": ""
+ },
+ {
+  "name": "GADoubleFToTheL/gta6-checklist",
+  "url": "https://github.com/GADoubleFToTheL/gta6-checklist",
+  "license": "未标明",
+  "updated": "2026-12-10",
+  "group": "任务与防剧透",
+  "note": ""
+ },
+ {
+  "name": "Grayekk/gta6-tracker",
+  "url": "https://github.com/Grayekk/gta6-tracker",
+  "license": "未标明",
+  "updated": "2026-12-03",
+  "group": "任务与防剧透",
+  "note": ""
+ },
+ {
+  "name": "gta6-dataset/gta6-missions-data",
+  "url": "https://github.com/gta6-dataset/gta6-missions-data",
+  "license": "CC-BY-4.0",
+  "updated": "2026-12-23",
+  "group": "任务与防剧透",
+  "note": "结构化任务数据，需核对任务口径。"
+ },
+ {
+  "name": "LuisGabriel102/gta6-missoes",
+  "url": "https://github.com/LuisGabriel102/gta6-missoes",
+  "license": "未标明",
+  "updated": "2026-12-06",
+  "group": "任务与防剧透",
+  "note": ""
+ },
+ {
+  "name": "mixedgoods/gta6-heist-guide",
+  "url": "https://github.com/mixedgoods/gta6-heist-guide",
+  "license": "未标明",
+  "updated": "2026-12-27",
+  "group": "任务与防剧透",
+  "note": ""
+ },
+ {
+  "name": "teobot/gta6-unspoiled",
+  "url": "https://github.com/teobot/gta6-unspoiled",
+  "license": "未标明",
+  "updated": "2026-12-24",
+  "group": "任务与防剧透",
+  "note": ""
+ },
+ {
+  "name": "WdCP/gta6-checklist",
+  "url": "https://github.com/WdCP/gta6-checklist",
+  "license": "未标明",
+  "updated": "2026-12-19",
+  "group": "任务与防剧透",
+  "note": ""
+ },
+ {
+  "name": "zorodyashu/gta6-missables",
+  "url": "https://github.com/zorodyashu/gta6-missables",
+  "license": "未标明",
+  "updated": "2026-12-21",
+  "group": "任务与防剧透",
+  "note": ""
+ },
+ {
+  "name": "cherryyan1987/gta6cars",
+  "url": "https://github.com/cherryyan1987/gta6cars",
+  "license": "未标明",
+  "updated": "2026-12-03",
+  "group": "载具与收集",
+  "note": "车辆库，需区分车型与不同变体。"
+ },
+ {
+  "name": "magical-messi10/GTA6-Vehicles",
+  "url": "https://github.com/magical-messi10/GTA6-Vehicles",
+  "license": "未标明",
+  "updated": "2026-12-26",
+  "group": "载具与收集",
+  "note": ""
+ },
+ {
+  "name": "5UPR3M4CY/GTA6-WATCH-CHECKLIST",
+  "url": "https://github.com/5UPR3M4CY/GTA6-WATCH-CHECKLIST",
+  "license": "未标明",
+  "updated": "2026-12-14",
+  "group": "载具与收集",
+  "note": "手表专项收集记录。"
+ },
+ {
+  "name": "Bigo47025/gta6-collectibles-tracker",
+  "url": "https://github.com/Bigo47025/gta6-collectibles-tracker",
+  "license": "MIT",
+  "updated": "2026-12-08",
+  "group": "载具与收集",
+  "note": "收集品单独追踪。"
+ },
+ {
+  "name": "DavidGoRi/gta6-wanted",
+  "url": "https://github.com/DavidGoRi/gta6-wanted",
+  "license": "未标明",
+  "updated": "2026-12-01",
+  "group": "载具与收集",
+  "note": ""
+ },
+ {
+  "name": "leonida-labs/leonida-tracker",
+  "url": "https://github.com/leonida-labs/leonida-tracker",
+  "license": "NOASSERTION",
+  "updated": "2026-11-19",
+  "group": "载具与收集",
+  "note": ""
+ },
+ {
+  "name": "Nearbyboys/gta6-cardex",
+  "url": "https://github.com/Nearbyboys/gta6-cardex",
+  "license": "未标明",
+  "updated": "2026-12-12",
+  "group": "载具与收集",
+  "note": ""
+ },
+ {
+  "name": "peyton78hockey-rgb/gta6-vehicles-master",
+  "url": "https://github.com/peyton78hockey-rgb/gta6-vehicles-master",
+  "license": "未标明",
+  "updated": "2026-11-28",
+  "group": "载具与收集",
+  "note": ""
+ },
+ {
+  "name": "richardkonstantinovs-creator/gta6-tattoo-map",
+  "url": "https://github.com/richardkonstantinovs-creator/gta6-tattoo-map",
+  "license": "未标明",
+  "updated": "2026-12-17",
+  "group": "载具与收集",
+  "note": "纹身店的位置索引。"
+ },
+ {
+  "name": "silver115/gta6-routes",
+  "url": "https://github.com/silver115/gta6-routes",
+  "license": "未标明",
+  "updated": "2026-12-13",
+  "group": "载具与收集",
+  "note": ""
+ },
+ {
+  "name": "lironcoomo1979/vicecompass",
+  "url": "https://github.com/lironcoomo1979/vicecompass",
+  "license": "MIT",
+  "updated": "2026-12-16",
+  "group": "进度管理",
+  "note": "互动地图及完成度记录，可研究如何组合清单与点位。"
+ },
+ {
+  "name": "adamstark1/Vice-Companion",
+  "url": "https://github.com/adamstark1/Vice-Companion",
+  "license": "未标明",
+  "updated": "2026-12-25",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "ai0n-ff/leonida-intel",
+  "url": "https://github.com/ai0n-ff/leonida-intel",
+  "license": "未标明",
+  "updated": "2026-12-11",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "BasilMelepat/GTA6-Guide",
+  "url": "https://github.com/BasilMelepat/GTA6-Guide",
+  "license": "MIT",
+  "updated": "2026-12-26",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "BiccKnowlocc/Leonida-Field-Guide",
+  "url": "https://github.com/BiccKnowlocc/Leonida-Field-Guide",
+  "license": "未标明",
+  "updated": "2026-12-06",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "Bigo47025/gta6-completion-planner",
+  "url": "https://github.com/Bigo47025/gta6-completion-planner",
+  "license": "MIT",
+  "updated": "2026-12-08",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "bruno-fb/leonida-100",
+  "url": "https://github.com/bruno-fb/leonida-100",
+  "license": "MIT",
+  "updated": "2026-12-24",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "donisgtr/gta6-100",
+  "url": "https://github.com/donisgtr/gta6-100",
+  "license": "未标明",
+  "updated": "2026-12-13",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "DreamerTone/gta6-checklist",
+  "url": "https://github.com/DreamerTone/gta6-checklist",
+  "license": "未标明",
+  "updated": "2026-12-10",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "MiguelJimenez/starky-gta6",
+  "url": "https://github.com/MiguelJimenez/starky-gta6",
+  "license": "未标明",
+  "updated": "2026-12-21",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "Pescovisck/ALongRoad",
+  "url": "https://github.com/Pescovisck/ALongRoad",
+  "license": "未标明",
+  "updated": "2026-12-27",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "rexbar-jpg/gta6-guide",
+  "url": "https://github.com/rexbar-jpg/gta6-guide",
+  "license": "未标明",
+  "updated": "2026-12-09",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "runebalstad/GTAVI",
+  "url": "https://github.com/runebalstad/GTAVI",
+  "license": "MIT",
+  "updated": "2026-12-23",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "SuryaVamsiKK/gta6-progress-tracker",
+  "url": "https://github.com/SuryaVamsiKK/gta6-progress-tracker",
+  "license": "未标明",
+  "updated": "2026-11-21",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "temppone/gta6-exploracao",
+  "url": "https://github.com/temppone/gta6-exploracao",
+  "license": "未标明",
+  "updated": "2026-12-06",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "Thedaiin/gta6completion",
+  "url": "https://github.com/Thedaiin/gta6completion",
+  "license": "未标明",
+  "updated": "2026-11-26",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "vic711liz-stack/leonida100",
+  "url": "https://github.com/vic711liz-stack/leonida100",
+  "license": "未标明",
+  "updated": "2026-12-03",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "walkingtall7/walkingtall-vice",
+  "url": "https://github.com/walkingtall7/walkingtall-vice",
+  "license": "未标明",
+  "updated": "2026-12-18",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "xXxStronicxXx/gta6-companion",
+  "url": "https://github.com/xXxStronicxXx/gta6-companion",
+  "license": "未标明",
+  "updated": "2026-12-27",
+  "group": "进度管理",
+  "note": ""
+ },
+ {
+  "name": "darpanarora82/gta6-tracker",
+  "url": "https://github.com/darpanarora82/gta6-tracker",
+  "license": "未标明",
+  "updated": "2026-12-17",
+  "group": "进度管理",
+  "note": "网页端完成度清单。"
+ },
+ {
+  "name": "atiince/gtavi-platinumguide",
+  "url": "https://github.com/atiince/gtavi-platinumguide",
+  "license": "MIT",
+  "updated": "2026-12-07",
+  "group": "成就参考",
+  "note": ""
+ },
+ {
+  "name": "0xwhalex/gta6-trophy-guide-01-entry",
+  "url": "https://github.com/0xwhalex/gta6-trophy-guide-01-entry",
+  "license": "NOASSERTION",
+  "updated": "2026-11-20",
+  "group": "成就参考",
+  "note": ""
+ },
+ {
+  "name": "aboybro/gta6-trophy-guide",
+  "url": "https://github.com/aboybro/gta6-trophy-guide",
+  "license": "NOASSERTION",
+  "updated": "2026-11-19",
+  "group": "成就参考",
+  "note": ""
+ },
+ {
+  "name": "andruu21/gta6-trophy-guide",
+  "url": "https://github.com/andruu21/gta6-trophy-guide",
+  "license": "NOASSERTION",
+  "updated": "2026-11-19",
+  "group": "成就参考",
+  "note": ""
+ },
+ {
+  "name": "GAD2412/turnpike-55-gta6-trophy-atlas",
+  "url": "https://github.com/GAD2412/turnpike-55-gta6-trophy-atlas",
+  "license": "NOASSERTION",
+  "updated": "2026-11-21",
+  "group": "成就参考",
+  "note": ""
+ },
+ {
+  "name": "junobebe2-ux/gta6-trophy-guide",
+  "url": "https://github.com/junobebe2-ux/gta6-trophy-guide",
+  "license": "NOASSERTION",
+  "updated": "2026-11-20",
+  "group": "成就参考",
+  "note": ""
+ },
+ {
+  "name": "overtheraadot/gta6-trophy-guide-01",
+  "url": "https://github.com/overtheraadot/gta6-trophy-guide-01",
+  "license": "NOASSERTION",
+  "updated": "2026-11-19",
+  "group": "成就参考",
+  "note": ""
+ },
+ {
+  "name": "sw897636-web/gta6-trophy-guide-v2",
+  "url": "https://github.com/sw897636-web/gta6-trophy-guide-v2",
+  "license": "NOASSERTION",
+  "updated": "2026-11-19",
+  "group": "成就参考",
+  "note": ""
+ },
+ {
+  "name": "Vincent030306/gta6-trophy-guide",
+  "url": "https://github.com/Vincent030306/gta6-trophy-guide",
+  "license": "MIT",
+  "updated": "2026-11-19",
+  "group": "成就参考",
+  "note": ""
+ },
+ {
+  "name": "sholaah/gta6-trophy-guide",
+  "url": "https://github.com/sholaah/gta6-trophy-guide",
+  "license": "NOASSERTION",
+  "updated": "2026-11-19",
+  "group": "成就参考",
+  "note": ""
+ },
+ {
+  "name": "SunsetNya/vicelink",
+  "url": "https://github.com/SunsetNya/vicelink",
+  "license": "MIT",
+  "updated": "2026-12-27",
+  "group": "移动端参考",
+  "note": "手机地图及收集体验。"
+ },
+ {
+  "name": "benfion703-a11y/GTA6-ULTIMATE-GUIDE-2",
+  "url": "https://github.com/benfion703-a11y/GTA6-ULTIMATE-GUIDE-2",
+  "license": "未标明",
+  "updated": "2026-12-25",
+  "group": "移动端参考",
+  "note": ""
+ },
+ {
+  "name": "GUZZLER13/leonida-companion",
+  "url": "https://github.com/GUZZLER13/leonida-companion",
+  "license": "MIT",
+  "updated": "2026-12-02",
+  "group": "移动端参考",
+  "note": ""
+ },
+ {
+  "name": "Sliverotakou/Leonida",
+  "url": "https://github.com/Sliverotakou/Leonida",
+  "license": "未标明",
+  "updated": "2026-11-06",
+  "group": "移动端参考",
+  "note": ""
+ },
+ {
+  "name": "dpalcic-create/gta6-guide",
+  "url": "https://github.com/dpalcic-create/gta6-guide",
+  "license": "未标明",
+  "updated": "2026-12-06",
+  "group": "综合索引",
+  "note": ""
+ },
+ {
+  "name": "gtavispot-ops/gta6-static-guides-render",
+  "url": "https://github.com/gtavispot-ops/gta6-static-guides-render",
+  "license": "未标明",
+  "updated": "2026-10-17",
+  "group": "综合索引",
+  "note": ""
+ },
+ {
+  "name": "IIllIFOGGYIIllI/Vice-City-Hub",
+  "url": "https://github.com/IIllIFOGGYIIllI/Vice-City-Hub",
+  "license": "MIT",
+  "updated": "2026-12-26",
+  "group": "综合索引",
+  "note": ""
+ },
+ {
+  "name": "PandG19991/gta6-guide-wiki",
+  "url": "https://github.com/PandG19991/gta6-guide-wiki",
+  "license": "未标明",
+  "updated": "2026-07-12",
+  "group": "综合索引",
+  "note": ""
+ },
+ {
+  "name": "TianMingAI/gta6-map-tools-guide",
+  "url": "https://github.com/TianMingAI/gta6-map-tools-guide",
+  "license": "MIT",
+  "updated": "2026-11-25",
+  "group": "综合索引",
+  "note": ""
+ },
+ {
+  "name": "Viraltbh/LeonidaHQ",
+  "url": "https://github.com/Viraltbh/LeonidaHQ",
+  "license": "未标明",
+  "updated": "2026-07-07",
+  "group": "综合索引",
+  "note": ""
+ },
+ {
+  "name": "jerrysf/gta6-atlas",
+  "url": "https://github.com/jerrysf/gta6-atlas",
+  "license": "未标明",
+  "updated": "2026-11-01",
+  "group": "综合索引",
+  "note": "早期资料站模板，示例数据仍需核对。"
+ }
+]

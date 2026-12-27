@@ -1,0 +1,489 @@
+[
+ {
+  "kind": "goal",
+  "id": "g01",
+  "group": "剧情与委托",
+  "title": "完成故事",
+  "english": "Story",
+  "body": "走完第五章，在游戏内核对通关记录。开启统计清单前做过的活动也可能已经计入。",
+  "target": 1,
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g02",
+  "group": "剧情与委托",
+  "title": "可选任务",
+  "english": "Optional Tasks",
+  "body": "累计完成 100 件。地图上的限时委托、车辆交付和部分人物活动都值得顺路处理。",
+  "target": 100,
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g03",
+  "group": "剧情与委托",
+  "title": "帮派据点",
+  "english": "Gang Operations",
+  "body": "核对每个组织的完成数，清点 39 处。仅到场经过不算完成。",
+  "target": 39,
+  "map": "gang",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g04",
+  "group": "剧情与委托",
+  "title": "银行委托",
+  "english": "Bank Jobs",
+  "body": "22 处都要在游戏统计里显示完整完成。漏掉的分目标可以回到地图面板检查。",
+  "target": 22,
+  "map": "bank",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g05",
+  "group": "剧情与委托",
+  "title": "短期贷款门店",
+  "english": "Payday Loans",
+  "body": "逐一核对 7 处的完成状态，留意同名连锁店所在的不同街区。",
+  "target": 7,
+  "map": "payday",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g06",
+  "group": "剧情与委托",
+  "title": "橱窗行动",
+  "english": "Smash ’n’ Grabs",
+  "body": "35 处里完成任意 34 处即可。遇到任务暂时锁住，可以换另一家。",
+  "target": 34,
+  "map": "smash",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g07",
+  "group": "剧情与委托",
+  "title": "小店行动",
+  "english": "Stick Ups",
+  "body": "91 处中完成 50 处。回看图标的完成提示，以完整结算的门店数计。",
+  "target": 50,
+  "map": "store",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g08",
+  "group": "剧情与委托",
+  "title": "特殊货物收入",
+  "english": "Narcotics",
+  "body": "记录游戏内这类货物交给收货人的累计金额，单位为美元。",
+  "target": 100000,
+  "map": "fence",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g09",
+  "group": "剧情与委托",
+  "title": "珠宝收入",
+  "english": "Jewelry",
+  "body": "按游戏统计页累计金额填写。身上尚未交付的物品不计入。",
+  "target": 100000,
+  "map": "fence",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g10",
+  "group": "剧情与委托",
+  "title": "标记钞票",
+  "english": "Marked Bills",
+  "body": "查看专门的结算累计额。钱包余额还包括其他收益，不能直接换算。",
+  "target": 250000,
+  "map": "fence",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g11",
+  "group": "剧情与委托",
+  "title": "金库",
+  "english": "Vaults",
+  "body": "查看 8 个金库是否都完成。银行外部业务和地下金库有各自的计数。",
+  "target": 8,
+  "map": "bank",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g12",
+  "group": "剧情与委托",
+  "title": "车辆交付额",
+  "english": "Vehicles Fenced",
+  "body": "按车辆交付的累计收入填写。自用车的购买价格不在此列。",
+  "target": 200000,
+  "map": "vehicle",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g13",
+  "group": "探索与活动",
+  "title": "肯顿的宝藏套组",
+  "english": "Kenton Sets",
+  "body": "7 套中完成 5 套。选择同一片沉船区，确认整套入册之后再换地点。",
+  "target": 5,
+  "map": "treasure",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g14",
+  "group": "探索与活动",
+  "title": "收藏卡整套",
+  "english": "Card Sets",
+  "body": "18 套中集齐 15 套。先看缺口最小的几套，按卡名搜索地点。重复卡不增加套数。",
+  "target": 15,
+  "map": "card",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g15",
+  "group": "探索与活动",
+  "title": "扫描地标",
+  "english": "WAiNK",
+  "body": "把镜头对准地标、雕塑或特殊涂鸦，等扫描完成提示。累计 100 个不同地点。",
+  "target": 100,
+  "map": "waink",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g16",
+  "group": "探索与活动",
+  "title": "水下发现",
+  "english": "Underwater",
+  "body": "33 处全部计入。先找潜水装备，水面有浮标时从正下方开始找。",
+  "target": 33,
+  "map": "underwater",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g17",
+  "group": "探索与活动",
+  "title": "杂志与读物",
+  "english": "Reading",
+  "body": "计数按不同读物，34 个目标中完成 30 个。地图可能给出同一本书的多个位置，也可查看换书点。",
+  "target": 30,
+  "map": "magazine",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g18",
+  "group": "探索与活动",
+  "title": "冥想记录",
+  "english": "Meditation",
+  "body": "18 条中记录 15 条。不同角色在同一处可能分别计数，记下是谁已经坐过。",
+  "target": 15,
+  "map": "meditation",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g19",
+  "group": "探索与活动",
+  "title": "火烈鸟摆件",
+  "english": "Flamingos",
+  "body": "打破 100 个有效摆件。社区坐标有重复报告或额外候选，核对游戏内的 125 个目标。",
+  "target": 100,
+  "map": "flamingo",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g20",
+  "group": "探索与活动",
+  "title": "特殊播放列表",
+  "english": "Unique Playlists",
+  "body": "做完 2 组。地图上的各个分段只是一组中的步骤，最后再核对整组进度。",
+  "target": 2,
+  "map": "playlist",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g21",
+  "group": "探索与活动",
+  "title": "发现造型",
+  "english": "Styles",
+  "body": "完成 79 项中的 70 项。翻过杂志后留意穿搭、纹身和腕表是否也登记到了图鉴。",
+  "target": 70,
+  "map": "watch",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g22",
+  "group": "探索与活动",
+  "title": "不同赛事胜场",
+  "english": "Unique Races",
+  "body": "赢下 40 场不同比赛中的 30 场。已获胜的赛道重复刷成绩不增加种数。",
+  "target": 30,
+  "map": "race",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g23",
+  "group": "探索与活动",
+  "title": "赛事挑战金牌",
+  "english": "Race Challenges",
+  "body": "13 项挑战中拿到 10 金。跑赢一场比赛并不一定满足指定目标。",
+  "target": 10,
+  "map": "race",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g24",
+  "group": "探索与活动",
+  "title": "靶场金牌",
+  "english": "Shooting Ranges",
+  "body": "总共 42 枚。建议在地点笔记里按项目记下缺哪一枚，别只记录到访。",
+  "target": 42,
+  "map": "range",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g25",
+  "group": "探索与活动",
+  "title": "玩过的电子游戏",
+  "english": "Video Games",
+  "body": "启动 4 款不同的游戏即可，另有成就要求通关一款。记下玩过的名称。",
+  "target": 4,
+  "map": "arcade",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g26",
+  "group": "探索与活动",
+  "title": "台球对手",
+  "english": "Pool",
+  "body": "7 名对手中赢过 5 人。换店前确认对手姓名，避免重复计数。",
+  "target": 5,
+  "map": "arcade",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g27",
+  "group": "探索与活动",
+  "title": "迷你高尔夫",
+  "english": "Mini Golf",
+  "body": "在 3 处球场中选 2 处游玩。以场地为单位记录。",
+  "target": 2,
+  "map": "arcade",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g28",
+  "group": "探索与活动",
+  "title": "篮球架",
+  "english": "Basketball",
+  "body": "在不同球架下完成投篮，100 个中完成 90 个。场地两端的篮架可分别核对。",
+  "target": 90,
+  "map": "hoop",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g29",
+  "group": "探索与活动",
+  "title": "无人机计时",
+  "english": "Drone Time Trials",
+  "body": "42 场均需完成。这里记录计时赛完成数，奖杯条件另看成就清单。",
+  "target": 42,
+  "map": "drone",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g30",
+  "group": "探索与活动",
+  "title": "各类特技",
+  "english": "Stunts",
+  "body": "397 项里做 300 项。可以混合利用飞车、穿桥、侧飞和定点跳伞，目标不同于 250 项的奖杯。",
+  "target": 300,
+  "map": "stunt",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g31",
+  "group": "探索与活动",
+  "title": "挑战项目",
+  "english": "Challenges",
+  "body": "从 80 项中挑 70 项。先看还差一步的，再决定要不要攻克耗时项目。",
+  "target": 70,
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g32",
+  "group": "探索与活动",
+  "title": "布雷特的目标卡",
+  "english": "Bret’s Target Decks",
+  "body": "完成全部 15 组。前期多为搜索范围，优先按布雷特传来的目标区域寻找。",
+  "target": 15,
+  "map": "bret",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g33",
+  "group": "发现与图鉴",
+  "title": "基础载具",
+  "english": "Base Vehicles",
+  "body": "登记 200 种基础型号。换了涂装的同车型可能重复，试试船、飞机和自行车。",
+  "target": 200,
+  "map": "vehicle",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g34",
+  "group": "发现与图鉴",
+  "title": "标准武器",
+  "english": "Standard Weapons",
+  "body": "66 类中发现 50 类。版本皮肤和独特外观可能不会增加标准型号数。",
+  "target": 50,
+  "map": "weapon",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ },
+ {
+  "kind": "goal",
+  "id": "g35",
+  "group": "发现与图鉴",
+  "title": "观察动物",
+  "english": "Animals",
+  "body": "用望远镜研究 100 种动物。城市宠物、湿地鸟类、海边和山区的动物都能帮助补齐。",
+  "target": 100,
+  "map": "hunting",
+  "sources": [
+   "check",
+   "neon"
+  ]
+ }
+]

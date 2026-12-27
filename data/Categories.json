@@ -1,0 +1,434 @@
+[
+ {
+  "id": "flamingo",
+  "title": "火烈鸟",
+  "symbol": "bird.fill",
+  "tags": "火烈鸟摆件",
+  "group": "收集",
+  "count": 132
+ },
+ {
+  "id": "card",
+  "title": "收藏卡",
+  "symbol": "rectangle.stack.fill",
+  "tags": "集卡",
+  "group": "收集",
+  "count": 596
+ },
+ {
+  "id": "scoop",
+  "title": "储物箱",
+  "symbol": "shippingbox.fill",
+  "tags": "SCOOP",
+  "group": "收集",
+  "count": 419
+ },
+ {
+  "id": "waink",
+  "title": "扫描点",
+  "symbol": "viewfinder",
+  "tags": "WAiNK地标雕塑",
+  "group": "收集",
+  "count": 127
+ },
+ {
+  "id": "magazine",
+  "title": "杂志与书刊",
+  "symbol": "books.vertical.fill",
+  "tags": "读物造型漫画",
+  "group": "收集",
+  "count": 202
+ },
+ {
+  "id": "meditation",
+  "title": "冥想点",
+  "symbol": "leaf.fill",
+  "tags": "打坐",
+  "group": "活动",
+  "count": 11
+ },
+ {
+  "id": "underwater",
+  "title": "水下发现",
+  "symbol": "water.waves",
+  "tags": "潜水",
+  "group": "收集",
+  "count": 33
+ },
+ {
+  "id": "playlist",
+  "title": "播放列表",
+  "symbol": "music.note.list",
+  "tags": "清单",
+  "group": "收集",
+  "count": 7
+ },
+ {
+  "id": "hoop",
+  "title": "篮球架",
+  "symbol": "basketball.fill",
+  "tags": "投篮",
+  "group": "活动",
+  "count": 100
+ },
+ {
+  "id": "bret",
+  "title": "布雷特目标",
+  "symbol": "scope",
+  "tags": "目标卡",
+  "group": "活动",
+  "count": 15
+ },
+ {
+  "id": "stunt",
+  "title": "特技飞跃",
+  "symbol": "car.fill",
+  "tags": "飞车跳跃",
+  "group": "活动",
+  "count": 130
+ },
+ {
+  "id": "race",
+  "title": "比赛",
+  "symbol": "flag.checkered",
+  "tags": "竞速赛车",
+  "group": "活动",
+  "count": 56
+ },
+ {
+  "id": "drone",
+  "title": "无人机计时",
+  "symbol": "timer",
+  "tags": "无人机比赛",
+  "group": "活动",
+  "count": 42
+ },
+ {
+  "id": "range",
+  "title": "靶场",
+  "symbol": "target",
+  "tags": "射击",
+  "group": "活动",
+  "count": 15
+ },
+ {
+  "id": "arcade",
+  "title": "电玩与球室",
+  "symbol": "gamecontroller.fill",
+  "tags": "台球迷你高尔夫",
+  "group": "活动",
+  "count": 51
+ },
+ {
+  "id": "gang",
+  "title": "帮派据点",
+  "symbol": "flag.2.crossed.fill",
+  "tags": "帮派行动",
+  "group": "行动",
+  "count": 41
+ },
+ {
+  "id": "bank",
+  "title": "银行与金库",
+  "symbol": "building.columns.fill",
+  "tags": "金库",
+  "group": "行动",
+  "count": 22
+ },
+ {
+  "id": "smash",
+  "title": "橱窗行动",
+  "symbol": "diamond.fill",
+  "tags": "珠宝店",
+  "group": "行动",
+  "count": 35
+ },
+ {
+  "id": "store",
+  "title": "小店",
+  "symbol": "basket.fill",
+  "tags": "商店便利店",
+  "group": "行动",
+  "count": 87
+ },
+ {
+  "id": "fence",
+  "title": "收货与喷漆",
+  "symbol": "wrench.and.screwdriver.fill",
+  "tags": "销赃改色",
+  "group": "行动",
+  "count": 36
+ },
+ {
+  "id": "kittylab",
+  "title": "泰隆委托",
+  "symbol": "testtube.2",
+  "tags": "实验室",
+  "group": "行动",
+  "count": 20
+ },
+ {
+  "id": "loot",
+  "title": "黄色补给箱",
+  "symbol": "shippingbox.fill",
+  "tags": "宝箱",
+  "group": "收集",
+  "count": 1154
+ },
+ {
+  "id": "doubloon",
+  "title": "金币",
+  "symbol": "circle.hexagongrid.fill",
+  "tags": "双币",
+  "group": "收集",
+  "count": 90
+ },
+ {
+  "id": "watch",
+  "title": "奢华腕表",
+  "symbol": "watch.analog",
+  "tags": "手表",
+  "group": "收集",
+  "count": 45
+ },
+ {
+  "id": "clothing",
+  "title": "服饰与装备",
+  "symbol": "tshirt.fill",
+  "tags": "衣服衣物潜水服",
+  "group": "收集",
+  "count": 123
+ },
+ {
+  "id": "easteregg",
+  "title": "彩蛋",
+  "symbol": "sparkles",
+  "tags": "秘密",
+  "group": "其他",
+  "count": 332
+ },
+ {
+  "id": "other",
+  "title": "其他地点",
+  "symbol": "mappin.and.ellipse",
+  "tags": "特殊",
+  "group": "其他",
+  "count": 87
+ },
+ {
+  "id": "package",
+  "title": "隐藏包裹",
+  "symbol": "cube.fill",
+  "tags": "隐藏物品",
+  "group": "收集",
+  "count": 441
+ },
+ {
+  "id": "meteorite",
+  "title": "陨石碎片",
+  "symbol": "moon.stars.fill",
+  "tags": "陨石",
+  "group": "收集",
+  "count": 327
+ },
+ {
+  "id": "treasure",
+  "title": "宝藏套组",
+  "symbol": "key.fill",
+  "tags": "肯顿宝物寻宝",
+  "group": "收集",
+  "count": 44
+ },
+ {
+  "id": "bottle",
+  "title": "漂流瓶",
+  "symbol": "waterbottle.fill",
+  "tags": "信件",
+  "group": "收集",
+  "count": 6
+ },
+ {
+  "id": "bookswap",
+  "title": "换书点",
+  "symbol": "book.fill",
+  "tags": "交换书籍",
+  "group": "收集",
+  "count": 8
+ },
+ {
+  "id": "mural",
+  "title": "壁画",
+  "symbol": "paintpalette.fill",
+  "tags": "绘画",
+  "group": "收集",
+  "count": 5
+ },
+ {
+  "id": "streetart",
+  "title": "街头艺术",
+  "symbol": "paintbrush.fill",
+  "tags": "涂鸦",
+  "group": "收集",
+  "count": 112
+ },
+ {
+  "id": "vehicle",
+  "title": "特殊载具",
+  "symbol": "car.side.fill",
+  "tags": "汽车车辆跑车",
+  "group": "收集",
+  "count": 1008
+ },
+ {
+  "id": "bridge",
+  "title": "穿桥特技",
+  "symbol": "arrow.down.forward.and.arrow.up.backward",
+  "tags": "桥下",
+  "group": "活动",
+  "count": 202
+ },
+ {
+  "id": "knife",
+  "title": "侧飞特技",
+  "symbol": "airplane",
+  "tags": "飞行",
+  "group": "活动",
+  "count": 40
+ },
+ {
+  "id": "basejump",
+  "title": "定点跳伞",
+  "symbol": "figure.fall",
+  "tags": "跳伞",
+  "group": "活动",
+  "count": 86
+ },
+ {
+  "id": "fishing",
+  "title": "钓鱼点",
+  "symbol": "fish.fill",
+  "tags": "渔场",
+  "group": "活动",
+  "count": 39
+ },
+ {
+  "id": "hunting",
+  "title": "动物与狩猎",
+  "symbol": "pawprint.fill",
+  "tags": "猎物",
+  "group": "活动",
+  "count": 110
+ },
+ {
+  "id": "event",
+  "title": "随机事件",
+  "symbol": "bolt.fill",
+  "tags": "偶遇奇遇",
+  "group": "活动",
+  "count": 1219
+ },
+ {
+  "id": "safe",
+  "title": "保险箱",
+  "symbol": "lock.fill",
+  "tags": "密码箱",
+  "group": "行动",
+  "count": 341
+ },
+ {
+  "id": "towatm",
+  "title": "可拖动提款机",
+  "symbol": "banknote.fill",
+  "tags": "ATM",
+  "group": "行动",
+  "count": 121
+ },
+ {
+  "id": "payday",
+  "title": "贷款门店",
+  "symbol": "dollarsign.circle.fill",
+  "tags": "贷款",
+  "group": "行动",
+  "count": 7
+ },
+ {
+  "id": "weapon",
+  "title": "武器拾取点",
+  "symbol": "scope",
+  "tags": "装备",
+  "group": "行动",
+  "count": 387
+ },
+ {
+  "id": "safehouse",
+  "title": "住所与车库",
+  "symbol": "house.fill",
+  "tags": "安全屋车库",
+  "group": "地点",
+  "count": 28
+ },
+ {
+  "id": "shop",
+  "title": "商店与服务",
+  "symbol": "storefront.fill",
+  "tags": "店铺",
+  "group": "地点",
+  "count": 635
+ },
+ {
+  "id": "food",
+  "title": "餐饮与夜生活",
+  "symbol": "fork.knife",
+  "tags": "酒吧",
+  "group": "地点",
+  "count": 521
+ },
+ {
+  "id": "hotel",
+  "title": "旅馆",
+  "symbol": "bed.double.fill",
+  "tags": "酒店",
+  "group": "地点",
+  "count": 28
+ },
+ {
+  "id": "transport",
+  "title": "交通设施",
+  "symbol": "bus.fill",
+  "tags": "公交",
+  "group": "地点",
+  "count": 586
+ },
+ {
+  "id": "civic",
+  "title": "公共机构",
+  "symbol": "cross.case.fill",
+  "tags": "医院",
+  "group": "地点",
+  "count": 129
+ },
+ {
+  "id": "leisure",
+  "title": "休闲运动",
+  "symbol": "figure.run",
+  "tags": "运动",
+  "group": "地点",
+  "count": 75
+ },
+ {
+  "id": "nature",
+  "title": "自然风光",
+  "symbol": "mountain.2.fill",
+  "tags": "自然",
+  "group": "地点",
+  "count": 51
+ },
+ {
+  "id": "building",
+  "title": "城镇与地标",
+  "symbol": "building.2.fill",
+  "tags": "建筑",
+  "group": "地点",
+  "count": 535
+ }
+]

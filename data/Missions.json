@@ -1,0 +1,1340 @@
+[
+ {
+  "id": "m01",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "序幕 · 九个月前",
+  "english": "Prologue",
+  "body": "先认准露西娅的回忆段。到哈姆雷特的谈话结束再对照进度，别把开场跳转当成漏关。",
+  "map": "",
+  "tags": "序章 序幕",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m02",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "出海垂钓",
+  "english": "Gone Fishing",
+  "body": "开船时先看飞机的航向，把落点留在船侧让卡尔捡包。进沼泽后先找唐尼，再考虑怎么离开。",
+  "map": "fishing",
+  "tags": "钓鱼 垂钓",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m03",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "整装待发",
+  "english": "Gear Up",
+  "body": "商店的目标是长枪。出门前先看一眼装备轮盘，确认购入的东西已经能切出来。",
+  "map": "weapon",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m04",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "小小刮痕",
+  "english": "Just a Scratch",
+  "body": "把杰森的 Ganado 开到乔伊的店。喷漆和修发动机是两项服务，给原厂发动机预留 100 美元。",
+  "map": "fence",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m05",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "实验室租金",
+  "english": "Lab Fees",
+  "body": "在月长石礼品店和店员聊完，留意后场的新目标。只看柜台容易错过更新。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m06",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "避人耳目",
+  "english": "Unwanted Attention",
+  "body": "先对车型和颜色。扣车场里要找的是拖车上的红色 Imponte Phoenix，送回后留意换装提示。",
+  "map": "vehicle",
+  "tags": "凤凰",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m07",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "疏通管道",
+  "english": "Pipework",
+  "body": "厨房的水槽需要两件工具。先去浴室拿皮搋子，再回到水槽下方与水管互动。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m08",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "嘿，阿诺德！",
+  "english": "Hey Arnold!",
+  "body": "从泳池酒吧出发，追逐中会从驾车切到步行。想比较两种选择，可以在接任务前另存一格。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m09",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "海岛寻宝",
+  "english": "Island Dreams",
+  "body": "到沉船附近用探测器寻找三件宝物。别只盯着宝物计数，水下的格栅也有后续目标。",
+  "map": "treasure",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m10",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "调整风水",
+  "english": "Feng Shui",
+  "body": "迟迟没接到电话时，复核长枪、屋内维修和修车。搬好家具后，电视柜下的游戏机才是下一处互动点。",
+  "map": "arcade",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m11",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "接她回家",
+  "english": "Coming Home",
+  "body": "出发前先去安迪那里拿装衣服的袋子。想完成花束、项链等准备事项，最好在接人前处理完。",
+  "map": "clothing",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m12",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "替唐尼收尾",
+  "english": "Clean Up After Donnie",
+  "body": "在大草泽的码头先问渔夫，再顺水路找棚屋。与开户任务的顺序可以不同。",
+  "map": "fishing",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m13",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "开通账户",
+  "english": "Buck Me",
+  "body": "去 Fleeca 开 BuckMe 账户。开户和把现金存进去是两步，离开前核对身上与账户里的余额。",
+  "map": "bank",
+  "tags": "银行 存钱",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m14",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "降落水面",
+  "english": "Down to Earth",
+  "body": "先完成船厂的冲洗，再登上 Dodo 水上飞机。海面取件时提前对准航线，少做大幅转向。",
+  "map": "vehicle",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m15",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "晴空飞行",
+  "english": "Clear Skies",
+  "body": "控制好与皮特座机的垂直距离。先追上，再平稳地飞到它的正上方，横向并排不会满足提示。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m16",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "短暂放风",
+  "english": "Day Release",
+  "body": "上游艇后到下层中间的房间找马蒂亚。随后有水上竞速，入弯前先看下一个检查点。",
+  "map": "race",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m17",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "深陷泥潭",
+  "english": "Swamped",
+  "body": "与布莱恩同乘卡车抵达屠宰场，留意同伴位置。离开时交通工具会变，先确认新的目标图标。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m18",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "唐尼的行李",
+  "english": "Don Gone",
+  "body": "先在拖车屋收拾好行李，再确认目标车为 Blista。还没准备好推进剧情时，先处理手头的小委托。",
+  "map": "vehicle",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m19",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "找回节奏",
+  "english": "Recalibration",
+  "body": "卡尔家对面先买饮品，钓鱼回来还要把鱼烤好。最后步行段要给同伴留出跟上的时间。",
+  "map": "fishing",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m20",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "游客陷阱",
+  "english": "Tourist Trap",
+  "body": "这里是第一章适合留档的节点。清点带沙漏的事、家里的冥想邀请和想留的物品，完成后再接马蒂亚的提议。",
+  "map": "meditation",
+  "tags": "易错过 截止 存档",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m21",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "重返旧宅",
+  "english": "Home Sweet Home",
+  "body": "这段由露西娅独自行动。进屋后先找存放物品的地方，环境变化时及时看新的撤离标记。",
+  "map": "safehouse",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m22",
+  "kind": "mission",
+  "group": "第 1 章",
+  "title": "出院时间",
+  "english": "Discharge Time",
+  "body": "本章收尾。进入医院后把病房当成第一目标，带人离开时注意同伴移动速度，过章后另开存档。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "keys"
+ },
+ {
+  "id": "m23",
+  "kind": "mission",
+  "group": "第 2 章",
+  "title": "包里有什么？",
+  "english": "What's in the Bag?",
+  "body": "来到盖尔霍恩港汽车旅馆。检查客房内的互动提示，再与旅馆经理核对房租。",
+  "map": "hotel",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "port"
+ },
+ {
+  "id": "m24",
+  "kind": "mission",
+  "group": "第 2 章",
+  "title": "追上救护车",
+  "english": "Ambulance Chaser",
+  "body": "从谷仓开始追车，任务还包括后续处置。拦停车后不要直接离开目标区域。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "port"
+ },
+ {
+  "id": "m25",
+  "kind": "mission",
+  "group": "第 2 章",
+  "title": "刚刚搬来",
+  "english": "Just Moved In",
+  "body": "去找旅馆经理琳达谈房租。这段和同一时期开出的几条委托可能交叉，先按地图头像核对。",
+  "map": "hotel",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "port"
+ },
+ {
+  "id": "m26",
+  "kind": "mission",
+  "group": "第 2 章",
+  "title": "姑娘们出门",
+  "english": "Girls' Trip",
+  "body": "在旅馆找到邻居维姬，接下来要送她前往 Delights。普通药物并不会直接结束这条线。",
+  "map": "food",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "port"
+ },
+ {
+  "id": "m27",
+  "kind": "mission",
+  "group": "第 2 章",
+  "title": "拜访摩西",
+  "english": "Moses",
+  "body": "用手机观察车上的追踪器和警报。完成后在手机找 Scooter Bros，后续车辆登记会用到它。",
+  "map": "vehicle",
+  "tags": "摩西 扫描 登记",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "port"
+ },
+ {
+  "id": "m28",
+  "kind": "mission",
+  "group": "第 2 章",
+  "title": "日常座驾",
+  "english": "Daily Driver",
+  "body": "留意目标年份与车型，找 1982 款 Canis Crawler。回程尽量少碰撞，交车后再看车库购买选项。",
+  "map": "vehicle",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "port"
+ },
+ {
+  "id": "m29",
+  "kind": "mission",
+  "group": "第 2 章",
+  "title": "找到邓克",
+  "english": "Slam Dunk",
+  "body": "几条前置线完成后若没新提示，试着主动拨给邓克。见到比尔医生后，留意他给出的下一个地址。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "port"
+ },
+ {
+  "id": "m30",
+  "kind": "mission",
+  "group": "第 2 章",
+  "title": "早餐时分",
+  "english": "Breakfast Run",
+  "body": "与搭档配合时看清当前控制的人物。早餐之后别错过旅馆咖啡的互动，它和自由切换角色有关。",
+  "map": "food",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "port"
+ },
+ {
+  "id": "m31",
+  "kind": "mission",
+  "group": "第 2 章",
+  "title": "咖啡休息",
+  "english": "Coffee Break",
+  "body": "在旅馆厨房买咖啡，再听怀曼的建议。想体验比利的两条可选任务，先留档并选择泥地俱乐部。",
+  "map": "",
+  "tags": "Mud Club 泥地俱乐部",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "port"
+ },
+ {
+  "id": "m32",
+  "kind": "mission",
+  "group": "第 2 章",
+  "title": "午后时光",
+  "english": "Afternoon Delight",
+  "body": "等演出开始再经厨房去经理办公室。需要的组合数字在手机消息里，进门前先查一遍。",
+  "map": "safe",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "port"
+ },
+ {
+  "id": "m33",
+  "kind": "mission",
+  "group": "第 2 章",
+  "title": "退房上路",
+  "english": "Checking Out",
+  "body": "离开旅馆前把港口的可选任务过一遍，单独留一份存档。出发途中留意换车提示。",
+  "map": "hotel",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "port"
+ },
+ {
+  "id": "m34",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "欢迎来到罪恶城",
+  "english": "Welcome to Vice City",
+  "body": "跟德雷奎恩逛完红心杰克，再去海湾公寓。车停侧面，房间在二层。",
+  "map": "safehouse",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m35",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "由你选择",
+  "english": "Dealer's Choice",
+  "body": "到 La Perle 的广场与泰隆碰面，留意对话分支。抵达社区中心附近后，最后一段路要步行。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m36",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "来历不明",
+  "english": "Dubious Provenance",
+  "body": "两人把铜像送到卡普里的古董店。先记下鉴定人和抵押物，后半段需要等其他任务推进。",
+  "map": "watch",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m37",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "妈妈最懂",
+  "english": "Mami Knows Best",
+  "body": "用露西娅帮米娅整理待售的房子。从前院开始，随后处理泳池，逐项确认勾选。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m38",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "南部房产",
+  "english": "South Leonida Real Estate",
+  "body": "延续上一处房源的故事。追踪目标后别急着离开，先确认米娅已经跟上。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m39",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "波比的时间",
+  "english": "Boobie Time",
+  "body": "这条线会穿过几个不同街区。跟着波比跑完行程，留意新出现的收货人图标。",
+  "map": "fence",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m40",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "泰隆的委托",
+  "english": "Tyrone",
+  "body": "找出查尔斯的线索。前面如果已经接了别的联系人任务，可以回到杰森的地图核对头像。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m41",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "小猫在哪里",
+  "english": "Here, Kitty Kitty",
+  "body": "屋里没人时仔细看收据。它会把你引向 La Perle 的二手店，后面还有泰隆的可选委托。",
+  "map": "kittylab",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m42",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "赫德家的晚餐",
+  "english": "Meet the Heders",
+  "body": "先参加布莱恩和洛丽的晚餐。任务切到港口后，核对当前控制的角色和目标车辆。",
+  "map": "vehicle",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m43",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "车辆服务",
+  "english": "Car Service",
+  "body": "拉乌尔要的是 Schafter V12。送到兰迪处后留意手机联系人和他的车辆清单。",
+  "map": "vehicle",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m44",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "头牌登场",
+  "english": "Top Billing",
+  "body": "在红心杰克留意洛克西的去向。追到派对后观察环境中的互动点，别在门口一直等。",
+  "map": "food",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m45",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "第一印象",
+  "english": "First Impressions",
+  "body": "两位主角承担诱饵角色。先记住 Redwood Suites 的车库入口，抵达后按提示换乘。",
+  "map": "transport",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m46",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "穿城而过",
+  "english": "Crosstown Traffic",
+  "body": "两条行动并行推进。地铁段要找的紧急装置位于车厢尽头，视角转向端门更容易发现。",
+  "map": "transport",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m47",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "信用核查",
+  "english": "Credit Check",
+  "body": "与拉乌尔团队见面后有连续三个地点。每离开一处都看一下地图是否更新，结束后检查新开放的支线。",
+  "map": "bank",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m48",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "兰迪的跑车",
+  "english": "Steal the Zorrusso for Randy",
+  "body": "等收到新工具的消息，再前往大洋海滩的 Hathaway 公寓停车场核对 Zorrusso。",
+  "map": "vehicle",
+  "tags": "钥匙克隆器",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m49",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "措手不及",
+  "english": "Caught Slipping",
+  "body": "公寓事件之后要转移硬盘。目的地是 Big House Storage，留意储物柜编号 A726。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m50",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "辛弗龙特拉国家银行",
+  "english": "Sinfrontera National Bank",
+  "body": "跟拉乌尔查看任务场地。观察点分布在不同区域，等同伴说完再前往下一个标记。",
+  "map": "bank",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m51",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "安保专家",
+  "english": "Security Expert",
+  "body": "这段有夜间条件。白天到达却没触发时，检查时间和地图上的会面提示。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m52",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "公司财产",
+  "english": "Company Property",
+  "body": "去小型机场找飞行员皮特。留意场景变化后刷新出来的离场目标，别一直回原来的飞机旁。",
+  "map": "transport",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m53",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "安全暗号",
+  "english": "Safe Word",
+  "body": "先按任务指定的身份到达庄园。和妮可练习时根据手柄反馈和屏幕提示调整节奏。",
+  "map": "safe",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m54",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "缺失的一环",
+  "english": "The Missing Link",
+  "body": "露西娅和安德里娅同行。派对中注意目标人物蒙蒂，等待对话完整触发后再移动。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m55",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "一路同行",
+  "english": "Ride or Die",
+  "body": "这条杰森的任务可能提前出现。与德雷奎恩碰面后记得先完成球鞋签名互动。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m56",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "拍摄日",
+  "english": "Cooties",
+  "body": "开指定车辆接美金多姿拍片。留意镜头和乘客的要求，结束后还有一段驾驶。",
+  "map": "vehicle",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m57",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "隐藏费用",
+  "english": "Hidden Charges",
+  "body": "先和拉乌尔谈硬盘。市区有三个任务标记，完成一个就用小地图核对剩余数量。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m58",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "公寓取货",
+  "english": "Bricked Up",
+  "body": "去 Venture 公寓取回四件物品。留意屏幕计数，搜完再随队离开。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m59",
+  "kind": "mission",
+  "group": "第 3 章",
+  "title": "第三章收尾",
+  "english": "The Cartel Heist",
+  "body": "出发前做一个独立存档。核对装备和仍带沙漏的委托，想继续亚戈的故事可先查看他的消息。",
+  "map": "bank",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "vice"
+ },
+ {
+  "id": "m60",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "大洋海滩",
+  "english": "Ocean Beach",
+  "body": "离开海湾公寓前检查打包提示。到大洋海滩后跟着瓦伦蒂娜的安排办理入住。",
+  "map": "hotel",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m61",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "另一种生活",
+  "english": "Another Life",
+  "body": "这一小段在回忆与酒店之间切换。前后人物不同，等第二天的提示出现后再核对进度。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m62",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "找律师",
+  "english": "Lawyer Up",
+  "body": "见亚伯拉罕后，要回到存放硬盘的地方。第三章记录的储藏室可以作为参照。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m63",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "举重若轻",
+  "english": "Heavy Lifting",
+  "body": "海滩会面之后前往 Ajax 健身房，先辨认内特再看手机上的任务提示。",
+  "map": "leisure",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m64",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "公务座驾",
+  "english": "Company Cars",
+  "body": "两位主角都能选车。去 Bayside 的车行前留档，分别选完再开始返回酒店的竞速。",
+  "map": "vehicle",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m65",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "派对保镖",
+  "english": "Party Hard",
+  "body": "扮演护卫的这段要盯紧安德烈斯。新目标是到达活动现场的演讲位置，别先跑出队伍。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m66",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "高空摄影",
+  "english": "Photo/Shoot",
+  "body": "杰森负责飞行，露西娅负责拍摄。直升机稳定后再找构图，完成照片看系统是否认定。",
+  "map": "vehicle",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m67",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "健身计划",
+  "english": "Making Gainz",
+  "body": "这一段换到露西娅。到健身房后先看训练提示，再找内特接续谈话。",
+  "map": "leisure",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m68",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "行李超重",
+  "english": "Too Much Baggage",
+  "body": "在 VCIA 值班，先练习对齐牵引车与行李拖车。确认挂接成功后再开往下一处。",
+  "map": "transport",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m69",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "手表风波",
+  "english": "Watch It",
+  "body": "跟德雷奎恩处理手表的事。途中还有换装和会面，注意服装店里的目标提示。",
+  "map": "watch",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m70",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "注入资金",
+  "english": "Cash Injections",
+  "body": "露西娅陪 Juice 见外地来的健身客。留意联系人和会合点的变化，之后再回健身房。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m71",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "业余表演",
+  "english": "Amateur Hour",
+  "body": "这条线从思科的拍摄经历展开，换露西娅参与。对话里先听清试镜相关提示。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m72",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "镜头之外",
+  "english": "Dirty Work",
+  "body": "在 Velvet Palm 旅馆会面。杰森负责现场，露西娅在另一端，留意切到镜头时的取景要求。",
+  "map": "hotel",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m73",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "临时看护",
+  "english": "Adventures in Babysitting",
+  "body": "回到杰森的护卫工作。先找到安德烈斯，注意不要与保护对象走散。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m74",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "新证据",
+  "english": "Fresh Evidence",
+  "body": "跟德雷奎恩到海星岛。先把观察步骤做完，进场后才会收到下一组目标。",
+  "map": "building",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m75",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "孩子的事",
+  "english": "Child's Play",
+  "body": "水泥厂的剧情需要配合另一位主角。注意计时提示和当前视角，别过早离开指定区域。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m76",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "权力游戏",
+  "english": "Power Play",
+  "body": "驾车和查找照片线索分属两个角色。每次切换都先看右侧的目标说明。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m77",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "配送服务",
+  "english": "Delivery Method",
+  "body": "以外送员身份开始。留意投递目标更新后的办公室互动，确认设备提示完成。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m78",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "密切观察",
+  "english": "Close Surveillance",
+  "body": "杰森需要跟住思科与内特。把注意力放在对话进度上，漏听时查看任务目标。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m79",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "团队建设",
+  "english": "Team Building",
+  "body": "露西娅要载科德尔去仓库。途中有关于城里熟人的问话，对话期间控制车速。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m80",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "餐车准备",
+  "english": "Fully Catered",
+  "body": "先核对旅行袋的装填进度，还有证件要领取。转到餐车目标前留意任务清单。",
+  "map": "transport",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m81",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "压轴登台",
+  "english": "Headliners",
+  "body": "夜店里先跟德雷奎恩看演出安排。主角会中途切换，回到可操作状态后再核对目标。",
+  "map": "food",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m82",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "机场行动",
+  "english": "VCIA Takedown",
+  "body": "这里会集中用到前面的机场准备工作。出发前做独立存档，按当前角色的分工跟随队伍。",
+  "map": "transport",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m83",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "日落时刻",
+  "english": "Sunset",
+  "body": "回酒店前台找便条。它指向大洋海滩的游艇码头，下一步换成水路。",
+  "map": "hotel",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m84",
+  "kind": "mission",
+  "group": "第 4 章",
+  "title": "从零开始",
+  "english": "Starting From Zero",
+  "body": "本章最后一段由水路离开。账户状态会变化，想补买物品可以预先留个存档。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "mill"
+ },
+ {
+  "id": "m85",
+  "kind": "mission",
+  "group": "第 5 章",
+  "title": "手中之鸟",
+  "english": "Bird in the Hand",
+  "body": "先认识加洛的教官，接下来是运输直升机。起飞前复习航空按键，注意高度提示。",
+  "map": "vehicle",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "coast"
+ },
+ {
+  "id": "m86",
+  "kind": "mission",
+  "group": "第 5 章",
+  "title": "自由的代价",
+  "english": "Taking Liberties",
+  "body": "跟加洛谈硬盘和失踪的货物。会面后的几条任务顺序可能不同，按英文名核对即可。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "coast"
+ },
+ {
+  "id": "m87",
+  "kind": "mission",
+  "group": "第 5 章",
+  "title": "带上洛可",
+  "english": "Doggie Bag",
+  "body": "切到露西娅后在船上寻找工作犬洛可。杰森和文尼会负责另一部分，别把集合点当成搜索区。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "coast"
+ },
+ {
+  "id": "m88",
+  "kind": "mission",
+  "group": "第 5 章",
+  "title": "奔向医院",
+  "english": "VC Baby",
+  "body": "从加洛的住处出发，突发状况要求尽快到医院。上车后先看导航是否已改道。",
+  "map": "civic",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "coast"
+ },
+ {
+  "id": "m89",
+  "kind": "mission",
+  "group": "第 5 章",
+  "title": "联合行动",
+  "english": "Operation Savage Glory",
+  "body": "与文尼的队伍完成基地行动后，留意律师的过场步骤 Honest Abe。手册不为这个过场另计一关。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "coast"
+ },
+ {
+  "id": "m90",
+  "kind": "mission",
+  "group": "第 5 章",
+  "title": "保护性拘留",
+  "english": "Protective Custody",
+  "body": "前往律师办公室之前留一份独立存档。想保留选择空间，别让后续进度覆盖它。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "coast"
+ },
+ {
+  "id": "m91",
+  "kind": "mission",
+  "group": "第 5 章",
+  "title": "旅途尽头",
+  "english": "The End of the Road",
+  "body": "从卡尔在礁岛群的住处开始。出门前查看桌上的补给，保留最终选择前的存档。手册不预先揭示结局。",
+  "sources": [
+   "output",
+   "games",
+   "ppstory"
+  ],
+  "art": "coast"
+ }
+]
