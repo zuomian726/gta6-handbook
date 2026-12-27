@@ -341,5 +341,145 @@
   "publisher": "Rockstar Games",
   "title": "发售图集公告（简中）",
   "url": "https://www.rockstargames.com/zh/newswire/article/39ak81277255o9/explore-the-grand-theft-auto-vi-launch-gallery"
+ },
+ {
+  "id": "features",
+  "group": "支持",
+  "publisher": "Rockstar Support",
+  "title": "辅助操作、显示、音频与镜头选项",
+  "url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+ },
+ {
+  "id": "install",
+  "group": "支持",
+  "publisher": "Rockstar Support",
+  "title": "主机安装问题排查入口",
+  "url": "https://support.rockstargames.com/articles/3t8W3cKfObijZuwZuqT2eM/issues-installing-grand-theft-auto-vi"
+ },
+ {
+  "id": "novfix",
+  "group": "支持",
+  "publisher": "Rockstar Support",
+  "title": "11 月 23 日存档与来电修复",
+  "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+ },
+ {
+  "id": "tips",
+  "group": "玩法",
+  "publisher": "PowerPyx",
+  "title": "任务标记、交通与日常活动",
+  "url": "https://www.powerpyx.com/gta-6-tips-tricks/"
+ },
+ {
+  "id": "basics",
+  "group": "玩法",
+  "publisher": "Xboxygen",
+  "title": "界面、经济和车辆的入门技巧",
+  "url": "https://www.xboxygen.com/en/news-en/377211-gta-6-tips-and-tricks"
+ },
+ {
+  "id": "drive",
+  "group": "玩法",
+  "publisher": "VGC",
+  "title": "电影镜头与自动驾驶操作",
+  "url": "https://www.videogameschronicle.com/guide/how-to-auto-drive-in-gta-6/"
+ },
+ {
+  "id": "garage",
+  "group": "玩法",
+  "publisher": "Mobalytics",
+  "title": "车辆登记、车库、送车与取回",
+  "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-vehicle-guide"
+ },
+ {
+  "id": "fuel",
+  "group": "玩法",
+  "publisher": "GTA6 Japan",
+  "title": "加油站与补给提示",
+  "url": "https://gta6-japan.com/en/tips/fuel-refuel/"
+ },
+ {
+  "id": "workout",
+  "group": "玩法",
+  "publisher": "PowerPyx",
+  "title": "两名角色的体能与专注成长",
+  "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
+ },
+ {
+  "id": "fish",
+  "group": "玩法",
+  "publisher": "Red Bull",
+  "title": "渔具、饵料与钓鱼操作",
+  "url": "https://www.redbull.com/int-en/gta-6-fishing-guide"
+ },
+ {
+  "id": "species",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "鱼类图鉴的登记条件",
+  "url": "https://www.powerpyx.com/gta-6-all-fish-fishing/"
+ },
+ {
+  "id": "meditate",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "冥想地点和双主角记录",
+  "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
+ },
+ {
+  "id": "db",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "Progress 图鉴的分类与口径",
+  "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+ },
+ {
+  "id": "challenge",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "挑战分类、奖杯与完成度的区别",
+  "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+ },
+ {
+  "id": "gold",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "赛事挑战金牌条件",
+  "url": "https://www.powerpyx.com/gta-6-all-race-challenge-locations-gold-medals/"
+ },
+ {
+  "id": "jumps",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "四类特技统计与飞跃",
+  "url": "https://www.powerpyx.com/gta-6-all-stunt-jump-locations/"
+ },
+ {
+  "id": "parachute",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "定点跳伞与降落伞的区别",
+  "url": "https://www.powerpyx.com/gta-6-all-base-jump-locations/"
+ },
+ {
+  "id": "range",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "靶场与金牌分组",
+  "url": "https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/"
+ },
+ {
+  "id": "books",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "书刊、漫画与换书点的计数",
+  "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+ },
+ {
+  "id": "diving",
+  "group": "收集",
+  "publisher": "PowerPyx",
+  "title": "水下发现的名称与统计页",
+  "url": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
  }
 ]

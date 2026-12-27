@@ -113,9 +113,9 @@
  },
  {
   "id": "arcade",
-  "title": "电玩与球室",
+  "title": "电玩与球类",
   "symbol": "gamecontroller.fill",
-  "tags": "台球迷你高尔夫",
+  "tags": "娱乐场",
   "group": "活动",
   "count": 51
  },
@@ -297,9 +297,9 @@
  },
  {
   "id": "basejump",
-  "title": "定点跳伞",
+  "title": "跳伞与伞具",
   "symbol": "figure.fall",
-  "tags": "跳伞",
+  "tags": "高空",
   "group": "活动",
   "count": 86
  },
@@ -363,7 +363,7 @@
   "id": "safehouse",
   "title": "住所与车库",
   "symbol": "house.fill",
-  "tags": "安全屋车库",
+  "tags": "房产",
   "group": "地点",
   "count": 28
  },

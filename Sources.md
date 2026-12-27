@@ -25,6 +25,9 @@
 - Rockstar Support · [平台与不同版本](https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions)
 - Rockstar Support · [账号关联奖励](https://support.rockstargames.com/articles/2EGwZiqvvS0XkOyCqOg1LZ/claiming-linked-rockstar-games-account-benefits-in-grand-theft-auto-vi)
 - Rockstar Support · [游戏素材与非商业分享政策](https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material)
+- Rockstar Support · [辅助操作、显示、音频与镜头选项](https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features)
+- Rockstar Support · [主机安装问题排查入口](https://support.rockstargames.com/articles/3t8W3cKfObijZuwZuqT2eM/issues-installing-grand-theft-auto-vi)
+- Rockstar Support · [11 月 23 日存档与来电修复](https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s)
 
 ## 流程
 
@@ -46,6 +49,16 @@
 - TrueAchievements · [Xbox 成就索引](https://www.trueachievements.com/game/grand-theft-auto-vi/achievements)
 - PowerPyx · [专题攻略目录](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-wiki-strategy-guide/)
 - Xboxygen · [55 项 Xbox 成就分值与隐藏标记](https://www.xboxygen.com/en/News-en/377210-gta-6-achievements-trophies-list)
+- PowerPyx · [鱼类图鉴的登记条件](https://www.powerpyx.com/gta-6-all-fish-fishing/)
+- PowerPyx · [冥想地点和双主角记录](https://www.powerpyx.com/gta-6-all-meditation-spot-locations/)
+- PowerPyx · [Progress 图鉴的分类与口径](https://www.powerpyx.com/gta-6-collectible-guide-progress-database/)
+- PowerPyx · [挑战分类、奖杯与完成度的区别](https://www.powerpyx.com/gta-6-all-challenges-guide/)
+- PowerPyx · [赛事挑战金牌条件](https://www.powerpyx.com/gta-6-all-race-challenge-locations-gold-medals/)
+- PowerPyx · [四类特技统计与飞跃](https://www.powerpyx.com/gta-6-all-stunt-jump-locations/)
+- PowerPyx · [定点跳伞与降落伞的区别](https://www.powerpyx.com/gta-6-all-base-jump-locations/)
+- PowerPyx · [靶场与金牌分组](https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/)
+- PowerPyx · [书刊、漫画与换书点的计数](https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/)
+- PowerPyx · [水下发现的名称与统计页](https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/)
 
 ## 玩法
 
@@ -59,6 +72,13 @@
 - Output Lag · [切换主角与同行](https://outputlag.com/guides/gta-6-switch-characters-unlock-lucia/)
 - GTA Scoop · [特殊车辆的出现位置](https://gtascoop.com/guides/gta-6-rare-car-locations/)
 - The Click · [早期可找到的车辆](https://www.theclick.gg/gta-6-best-free-vehicle-locations/)
+- PowerPyx · [任务标记、交通与日常活动](https://www.powerpyx.com/gta-6-tips-tricks/)
+- Xboxygen · [界面、经济和车辆的入门技巧](https://www.xboxygen.com/en/news-en/377211-gta-6-tips-and-tricks)
+- VGC · [电影镜头与自动驾驶操作](https://www.videogameschronicle.com/guide/how-to-auto-drive-in-gta-6/)
+- Mobalytics · [车辆登记、车库、送车与取回](https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-vehicle-guide)
+- GTA6 Japan · [加油站与补给提示](https://gta6-japan.com/en/tips/fuel-refuel/)
+- PowerPyx · [两名角色的体能与专注成长](https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/)
+- Red Bull · [渔具、饵料与钓鱼操作](https://www.redbull.com/int-en/gta-6-fishing-guide)
 
 ## 地图
 

@@ -1,0 +1,264 @@
+[
+ {
+  "id": "walk01",
+  "title": "伦托岛初探",
+  "english": "Key Lento",
+  "region": "r01",
+  "art": "keys",
+  "intro": "从船厂出发，沿路试一次地标扫描、找一张卡片，再到球架和杂志处练习对照收集进度。",
+  "stops": [
+   {
+    "id": "pin-marina-004",
+    "caption": "在布莱恩船厂记住回程的码头。"
+   },
+   {
+    "id": "pin-waink-landmark-028",
+    "caption": "让研发塔完整进入扫描取景框。"
+   },
+   {
+    "id": "pin-card-delights-004",
+    "caption": "绕到建筑后方，留意黄色箱子中的 Thelma 卡。"
+   },
+   {
+    "id": "pin-basketball-096",
+    "caption": "在这个篮架下完成投篮，记下自己的统计数。"
+   },
+   {
+    "id": "pin-magazine-028",
+    "caption": "翻阅 Off the Hook 第 2 期，先核对是不是已经读过。"
+   }
+  ],
+  "sources": [
+   "map",
+   "db",
+   "books",
+   "check"
+  ]
+ },
+ {
+  "id": "walk02",
+  "title": "罪恶城湾畔散步",
+  "english": "Bayside",
+  "region": "r02",
+  "art": "vice",
+  "intro": "从街角雕塑一路走到港湾。把街头艺术和可扫描的地标分开核对，最后在酒店停一站。",
+  "stops": [
+   {
+    "id": "pin-waink-sculpture-014",
+    "caption": "先用手机试着扫描 Flam Gummies。"
+   },
+   {
+    "id": "pin-L486",
+    "caption": "把广场记作折返点，穿街时留意高低差。"
+   },
+   {
+    "id": "pin-ahol-street-art-065",
+    "caption": "找带扶手椅图案的街头作品，和雕塑分开记。"
+   },
+   {
+    "id": "pin-pool-007",
+    "caption": "进入酒店后找台球桌，想补进度先核对对手。"
+   },
+   {
+    "id": "pin-marina-007",
+    "caption": "在湾畔码头找水上载具，补一次基础型号扫描。"
+   }
+  ],
+  "sources": [
+   "map",
+   "check",
+   "db"
+  ]
+ },
+ {
+  "id": "walk03",
+  "title": "海滩的墙面与赛道",
+  "english": "Vice Beach",
+  "region": "r02",
+  "art": "night",
+  "intro": "从路面标记向北，比较小型街头作品和大型壁画。竞速起点与终点壁画相近，适合一次探路。",
+  "stops": [
+   {
+    "id": "pin-waink-curiosity-054",
+    "caption": "看路面上的图案，用手机扫描，别只找真的井盖。"
+   },
+   {
+    "id": "pin-basketball-046",
+    "caption": "停在球架旁投一次篮。"
+   },
+   {
+    "id": "pin-ahol-street-art-062",
+    "caption": "辨认 Chair 145 街头画，记下这面墙。"
+   },
+   {
+    "id": "pin-race-041",
+    "caption": "查看 Beach Blast 起点，先确认参赛条件。"
+   },
+   {
+    "id": "pin-mural-001",
+    "caption": "从起点附近看向建筑立面，寻找 1010 壁画。"
+   }
+  ],
+  "sources": [
+   "map",
+   "gold",
+   "check"
+  ]
+ },
+ {
+  "id": "walk04",
+  "title": "盖尔霍恩港慢游",
+  "english": "Port Gellhorn",
+  "region": "r03",
+  "art": "port",
+  "intro": "带上鱼竿，从港湾钓点向南走。沿途能找球场、书刊和街机，遇到室内地点先确认是否开放。",
+  "stops": [
+   {
+    "id": "pin-fishing-006",
+    "caption": "试试鼓鱼钓点，没遇到目标鱼可以记下时段再来。"
+   },
+   {
+    "id": "pin-L943",
+    "caption": "认准虾餐馆招牌，回到镇上。"
+   },
+   {
+    "id": "pin-basketball-014",
+    "caption": "找到第 91 号候选球架，投篮后核对统计。"
+   },
+   {
+    "id": "pin-hidden-package-094",
+    "caption": "满院摆件里只有特定目标，靠近后再辨认。"
+   },
+   {
+    "id": "pin-magazine-005",
+    "caption": "留意客厅里的 Off the Hook 第 3 期。"
+   },
+   {
+    "id": "pin-arcade-007",
+    "caption": "到街机前核对游戏名，重复机台不会增加游戏种数。"
+   }
+  ],
+  "sources": [
+   "map",
+   "fish",
+   "books",
+   "check"
+  ]
+ },
+ {
+  "id": "walk05",
+  "title": "大草泽观测日",
+  "english": "Grassrivers",
+  "region": "r04",
+  "art": "river",
+  "intro": "留出绕行水道的时间。先在游客中心认路，带着望远镜去找湿地动物，最后沿水岸记录两处线索。",
+  "stops": [
+   {
+    "id": "pin-L625",
+    "caption": "用游客中心确定出发方向。"
+   },
+   {
+    "id": "pin-L2891",
+    "caption": "到码头确认水路，先想好返程方式。"
+   },
+   {
+    "id": "pin-collectible-card-094",
+    "caption": "找木棚里的 J.D. Wild 卡，确认是否已经入册。"
+   },
+   {
+    "id": "pin-hunting-046",
+    "caption": "用望远镜观察白化美洲短吻鳄。这里是候选范围，动物可能移动。"
+   },
+   {
+    "id": "pin-fishing-027",
+    "caption": "根据游戏里的鱼种提示选择饵料。"
+   },
+   {
+    "id": "pin-waink-curiosity-028",
+    "caption": "把 Vibrant Pond 留到最后，切换到手机扫描。"
+   }
+  ],
+  "sources": [
+   "map",
+   "fish",
+   "tips",
+   "db"
+  ]
+ },
+ {
+  "id": "walk06",
+  "title": "安柏西亚小镇环游",
+  "english": "Ambrosia",
+  "region": "r05",
+  "art": "mill",
+  "intro": "补完燃料去找一座特别的房子，再往东北找换书点与街机，收尾时去看看赛道成绩。",
+  "stops": [
+   {
+    "id": "pin-gas-station-051",
+    "caption": "在综合商店旁确认油量。"
+   },
+   {
+    "id": "pin-waink-curiosity-012",
+    "caption": "抬头找外形像飞船的房屋，打开扫描界面。"
+   },
+   {
+    "id": "pin-basketball-018",
+    "caption": "附近就是一处候选球架，投篮后再走。"
+   },
+   {
+    "id": "pin-book-swap-001",
+    "caption": "在换书点核对读物，记录新读过的标题。"
+   },
+   {
+    "id": "pin-arcade-004",
+    "caption": "启动 Street Trash 3，通关成就另计。"
+   },
+   {
+    "id": "pin-race-024",
+    "caption": "打开赛道界面，查看计时挑战的金牌要求。"
+   }
+  ],
+  "sources": [
+   "map",
+   "fuel",
+   "books",
+   "gold"
+  ]
+ },
+ {
+  "id": "walk07",
+  "title": "卡拉加山顶短线",
+  "english": "Mount Kalaga",
+  "region": "r06",
+  "art": "mount",
+  "intro": "沿高处找卡片、骑行起点和瀑布。山路落差大，把离开高处的跳伞挑战留在最后。",
+  "stops": [
+   {
+    "id": "pin-landmark-008",
+    "caption": "先在国家公园地标附近辨别方向。"
+   },
+   {
+    "id": "pin-hidden-package-007",
+    "caption": "留意梯子与黄色箱子，核对足球俱乐部卡。"
+   },
+   {
+    "id": "pin-race-001",
+    "caption": "查看山顶附近的自行车计时赛，想留在高处可以稍后再跑。"
+   },
+   {
+    "id": "pin-cocaine-flamingo-025",
+    "caption": "沿木桥观察瀑布后方左侧突出的岩台。"
+   },
+   {
+    "id": "pin-base-jump-002",
+    "caption": "核对挑战名称和降落伞，完成后看特技进度。"
+   }
+  ],
+  "sources": [
+   "map",
+   "jumps",
+   "parachute",
+   "gold"
+  ]
+ }
+]
