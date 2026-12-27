@@ -26,7 +26,7 @@ try{
  if(prior && typeof prior==='object'){
     saved.theme=['light','dark','system'].includes(prior.theme)?prior.theme:'system';
     saved.type=['sm','md','lg'].includes(prior.type)?prior.type:'md';
-    saved.read=Object.hasOwn(listNames,prior.read)?prior.read:'cover';
+    saved.read=typeof prior.read==='string'&&Object.hasOwn(listNames,prior.read)?prior.read:'cover';
     if(typeof prior.spot==='string' && prior.spot.length<=120)saved.spot=prior.spot;
     for(const [field,selector] of [['marks','[data-star]'],['done','[data-check]']]){
         const valid=new Set($$(selector).map(b=>b.dataset.star||b.dataset.check));
@@ -341,7 +341,7 @@ function buildCatalog(){
         if(!table?.classList.contains('tablebox'))continue;
         for(const row of $$('tbody tr',table)){
             const [action,ps,xbox]=$$('td',row).map(td=>td.textContent);
-            make(action,h.id,ps+'　/　'+xbox,'guide',h.textContent);
+            make(action,row.id||h.id,ps+'　/　'+xbox,'guide',h.textContent+' '+h.id);
         }
     }
  }
@@ -351,18 +351,20 @@ async function runSearch(){
  buildCatalog();
  const query=search.value.trim(),words=tokens(query);
  host.replaceChildren();
+ const number=pageNumber(query);
+ if(number!==null){browsePaper(number,host,counter);return}
  if(!words.length){
-    counter.textContent='试试这些常用条目';
+    counter.textContent='常用条目　·　也可输入「第 35 页」按 PDF 页码查找';
     const preset={all:['a02','a21','a23','a14','g19'],guide:['a02','a21','a23','a14','a29'],jobs:['g19','g30','g18','g24'],reference:['media','projects','rights']};
     if(scope==='pin'){
         for(const k of ['火烈鸟','定点跳伞','潜水装备','Vice City'])host.append(hit(k,'打开地点索引','atlas?q='+encodeURIComponent(k)));
     }else for(const key of preset[scope]){
-        const item=catalog.find(e=>e.id===key);if(item)host.append(hit(item.title,item.chapter,key));
+        const item=catalog.find(e=>e.id===key);if(item)host.append(withFolio(item.title,item.chapter,key));
     }
     return;
  }
  let found=catalog.filter(e=>(scope==='all'||e.kind===scope)&&words.every(w=>e.hay.includes(w)));
- const rank=x=>x.pure===fold(query)?0:words.every(w=>x.pure.includes(w))?1:2;
+ const rank=x=>fold(x.id)===fold(query)?-1:x.pure===fold(query)?0:words.every(w=>x.pure.includes(w))?1:2;
  found.sort((a,b)=>rank(a)-rank(b));
  let pins=[];
  if(scope==='all'||scope==='pin'){
@@ -382,12 +384,12 @@ async function runSearch(){
     let caption=item.chapter;
     if(item.kind!=='jobs' && item.caption)caption+='　·　'+item.caption;
     else if(item.kind==='jobs')caption+='　·　'+item.id.toUpperCase();
-    host.append(hit(item.title,caption,item.id));
+    host.append(withFolio(item.title,caption,item.id));
  }
  const addPins=pins.slice(0,Math.min(18,cap-main.length));
  for(const n of addPins){
     const [p,k,area,name,x,y,cell,,,,special]=data[n];
-    host.append(hit(name,'地点　·　'+areaOptions[area]+'　·　'+pinOptions[k].label+'　·　'+cell+(special?'　·　终极版':''),p));
+    host.append(withFolio(name,'地点　·　'+areaOptions[area]+'　·　'+pinOptions[k].label+'　·　'+cell+(special?'　·　终极版':''),p));
  }
  if(found.length>main.length){
     const b=node('button','更多文字结果','small');
@@ -482,7 +484,11 @@ search.addEventListener('input',()=>{
 search.addEventListener('keydown',e=>{
  if(e.key==='Enter' && !e.isComposing){
     clearTimeout(typingTimer);
-    runSearch().then(()=>{if(panel.open)$('#results .hit')?.click()});
+    runSearch().then(()=>{
+        if(!panel.open)return;
+        if(pageNumber(search.value.trim())!==null)$('#results .hit')?.focus();
+        else $('#results .hit')?.click();
+    });
  }
  if(e.key==='ArrowDown'){$('#results .hit')?.focus();e.preventDefault()}
 });
@@ -509,15 +515,109 @@ window.addEventListener('afterprint',()=>{
  for(const el of stateForPrint)el.tagName==='DETAILS'?el.open=false:el.hidden=true;
  stateForPrint=[];
 });
+const paperIndex={"total":93,"chapters":{"cover":1,"first":3,"controls":7,"land":11,"cast":13,"story":17,"optional":28,"travel":33,"pastimes":37,"collecting":42,"walks":47,"progress":54,"achievements":60,"support":68,"atlas":72,"media":73,"references":82,"projects":87,"rights":93},"pages":{"a01":3,"a02":3,"a19":4,"a37":4,"a38":4,"a39":5,"a40":5,"a05":5,"a20":6,"a33":6,"b1":7,"b2":7,"b3":7,"b4":7,"b5":7,"b6":7,"b7":7,"b8":7,"b9":8,"b10":8,"b11":8,"b12":8,"b13":8,"b14":8,"b15":8,"b16":8,"b17":8,"b18":8,"b19":8,"b20":8,"b21":8,"b22":8,"b23":8,"b24":8,"b25":8,"b26":8,"b27":8,"b28":8,"b29":9,"b30":9,"b31":9,"b32":9,"b33":9,"b34":9,"b35":9,"b36":9,"b37":9,"b38":9,"b39":9,"b40":9,"b41":9,"b42":9,"b43":10,"b44":10,"b45":10,"b46":10,"b47":10,"b48":10,"b49":10,"b50":10,"b51":10,"b52":10,"b53":10,"b54":10,"r01":11,"r02":11,"r03":12,"r04":12,"r05":12,"r06":12,"a04":13,"a41":13,"a42":14,"p01":14,"p02":14,"p03":15,"p04":15,"p05":15,"p06":15,"p07":16,"p08":16,"a07":17,"a43":17,"m01":18,"m02":18,"m03":18,"m04":18,"m05":18,"m06":18,"m07":18,"m08":18,"m09":18,"m10":19,"m11":19,"m12":19,"m13":19,"m14":19,"m15":19,"m16":19,"m17":19,"m18":19,"m19":20,"m20":20,"m21":20,"m22":20,"m23":20,"m24":20,"m25":20,"m26":20,"m27":21,"m28":21,"m29":21,"m30":21,"m31":21,"m32":21,"m33":21,"m34":21,"m35":21,"m36":22,"m37":22,"m38":22,"m39":22,"m40":22,"m41":22,"m42":22,"m43":22,"m44":22,"m45":22,"m46":23,"m47":23,"m48":23,"m49":23,"m50":23,"m51":23,"m52":23,"m53":23,"m54":23,"m55":24,"m56":24,"m57":24,"m58":24,"m59":24,"m60":24,"m61":24,"m62":24,"m63":24,"m64":25,"m65":25,"m66":25,"m67":25,"m68":25,"m69":25,"m70":25,"m71":25,"m72":25,"m73":25,"m74":26,"m75":26,"m76":26,"m77":26,"m78":26,"m79":26,"m80":26,"m81":26,"m82":26,"m83":26,"m84":27,"m85":27,"m86":27,"m87":27,"m88":27,"m89":27,"m90":27,"m91":27,"a06":28,"s01":28,"s02":28,"s03":28,"s04":28,"s05":29,"s06":29,"s07":29,"s08":29,"s09":29,"s10":29,"s11":29,"s12":29,"s13":29,"s14":30,"s15":30,"s16":30,"s17":30,"s18":30,"s19":30,"s20":30,"s21":30,"s22":31,"s23":31,"s24":31,"s25":31,"s26":31,"s27":31,"s28":31,"s29":31,"s30":31,"s31":32,"s32":32,"s33":32,"s34":32,"s35":32,"s36":32,"s37":32,"s38":32,"a03":33,"a21":34,"a22":34,"a09":34,"a23":35,"a44":35,"a45":35,"a10":36,"a11":36,"a24":36,"a25":37,"a26":37,"a27":38,"a46":38,"a47":39,"a48":39,"a49":39,"a50":40,"a30":40,"a31":40,"a51":41,"a32":41,"a12":42,"a28":42,"a13":43,"a14":43,"a55":43,"a15":44,"a56":44,"a16":44,"a52":45,"a53":45,"a54":45,"a29":46,"a36":46,"walk01":47,"pin-marina-004":47,"pin-waink-landmark-028":47,"pin-card-delights-004":47,"pin-basketball-096":47,"pin-magazine-028":47,"walk02":48,"pin-waink-sculpture-014":48,"pin-L486":48,"pin-ahol-street-art-065":48,"pin-pool-007":48,"pin-marina-007":48,"walk03":49,"pin-waink-curiosity-054":49,"pin-basketball-046":49,"pin-ahol-street-art-062":49,"pin-race-041":49,"pin-mural-001":49,"walk04":50,"pin-fishing-006":50,"pin-L943":50,"pin-basketball-014":50,"pin-hidden-package-094":50,"pin-magazine-005":50,"pin-arcade-007":50,"walk05":51,"pin-L625":51,"pin-L2891":51,"pin-collectible-card-094":51,"pin-hunting-046":51,"pin-fishing-027":51,"pin-waink-curiosity-028":51,"walk06":52,"pin-gas-station-051":52,"pin-waink-curiosity-012":52,"pin-basketball-018":52,"pin-book-swap-001":52,"pin-arcade-004":52,"pin-race-024":52,"walk07":53,"pin-landmark-008":53,"pin-hidden-package-007":53,"pin-race-001":53,"pin-cocaine-flamingo-025":53,"pin-base-jump-002":53,"g01":54,"g02":55,"g03":55,"g04":55,"g05":55,"g06":55,"g07":55,"g08":55,"g09":56,"g10":56,"g11":56,"g12":56,"g13":56,"g14":56,"g15":56,"g16":57,"g17":57,"g18":57,"g19":57,"g20":57,"g21":57,"g22":57,"g23":58,"g24":58,"g25":58,"g26":58,"g27":58,"g28":58,"g29":58,"g30":59,"g31":59,"g32":59,"g33":59,"g34":59,"g35":59,"t01":60,"t02":60,"t03":60,"t04":60,"t05":61,"t06":61,"t08":61,"t09":61,"t10":61,"t11":61,"t12":61,"t13":61,"t16":62,"t18":62,"t19":62,"t20":62,"t21":62,"t22":62,"t23":62,"t24":63,"t26":63,"t27":63,"t28":63,"t29":63,"t32":63,"t33":63,"t34":64,"t35":64,"t36":64,"t37":64,"t38":64,"t39":64,"t41":64,"t42":64,"t43":65,"t44":65,"t45":65,"t46":65,"t47":65,"t48":65,"t49":65,"t50":65,"t51":66,"t52":66,"t53":66,"t54":66,"t55":66,"t07":66,"t14":66,"t15":67,"t17":67,"t25":67,"t30":67,"t31":67,"t40":67,"a17":68,"a57":68,"a34":69,"a60":69,"a08":69,"a35":70,"a58":70,"a59":71,"a18":71,"photo-1":73,"photo-2":73,"photo-3":73,"photo-4":73,"photo-5":73,"photo-6":73,"photo-7":73,"photo-8":73,"photo-9":73,"photo-10":73,"photo-11":73,"photo-12":73,"photo-13":73,"photo-14":73,"photo-15":73,"photo-16":73,"photo-17":74,"photo-18":74,"photo-19":74,"photo-20":74,"photo-21":74,"photo-22":74,"photo-23":74,"photo-24":74,"photo-25":74,"photo-26":74,"photo-27":74,"photo-28":74,"photo-29":74,"photo-30":74,"photo-31":74,"photo-32":74,"photo-33":74,"photo-34":74,"photo-35":74,"photo-36":74,"photo-37":74,"photo-38":74,"photo-39":74,"photo-40":74,"photo-41":74,"photo-42":74,"photo-43":75,"photo-44":75,"photo-45":75,"photo-46":75,"photo-47":75,"photo-48":75,"photo-49":75,"photo-50":75,"photo-51":75,"photo-52":75,"photo-53":75,"photo-54":75,"photo-55":75,"photo-56":75,"photo-57":75,"photo-58":75,"photo-59":75,"photo-60":75,"photo-61":75,"photo-62":75,"photo-63":75,"photo-64":75,"photo-65":75,"photo-66":75,"photo-67":75,"photo-68":75,"photo-69":75,"photo-70":75,"photo-71":76,"photo-72":76,"photo-73":76,"photo-74":76,"photo-75":76,"photo-76":76,"photo-77":76,"photo-78":76,"photo-79":76,"photo-80":76,"photo-81":76,"photo-82":76,"photo-83":76,"photo-84":76,"photo-85":76,"photo-86":76,"photo-87":76,"photo-88":76,"photo-89":76,"photo-90":76,"photo-91":76,"photo-92":76,"photo-93":76,"photo-94":76,"photo-95":76,"photo-96":76,"photo-97":76,"photo-98":76,"photo-99":77,"photo-100":77,"photo-101":77,"photo-102":77,"photo-103":77,"photo-104":77,"photo-105":77,"photo-106":77,"photo-107":77,"photo-108":77,"photo-109":77,"photo-110":77,"photo-111":77,"photo-112":77,"photo-113":77,"photo-114":77,"photo-115":77,"photo-116":77,"photo-117":77,"photo-118":77,"photo-119":77,"photo-120":77,"photo-121":77,"photo-122":77,"photo-123":77,"photo-124":77,"photo-125":77,"photo-126":77,"photo-127":78,"photo-128":78,"photo-129":78,"photo-130":78,"photo-131":78,"photo-132":78,"photo-133":78,"photo-134":78,"photo-135":78,"photo-136":78,"photo-137":78,"photo-138":78,"photo-139":78,"photo-140":78,"photo-141":78,"photo-142":78,"photo-143":78,"photo-144":78,"photo-145":78,"photo-146":78,"photo-147":78,"photo-148":78,"photo-149":78,"photo-150":78,"photo-151":78,"photo-152":78,"photo-153":79,"photo-154":79,"photo-155":79,"photo-156":79,"photo-157":79,"photo-158":79,"photo-159":79,"photo-160":79,"photo-161":79,"photo-162":79,"photo-163":79,"photo-164":79,"photo-165":79,"photo-166":79,"photo-167":79,"photo-168":79,"photo-169":79,"photo-170":79,"photo-171":79,"photo-172":79,"photo-173":79,"photo-174":79,"photo-175":79,"photo-176":79,"photo-177":79,"photo-178":79,"photo-179":79,"photo-180":79,"photo-181":80,"photo-182":80,"photo-183":80,"photo-184":80,"photo-185":80,"photo-186":80,"photo-187":80,"photo-188":80,"photo-189":80,"photo-190":80,"photo-191":80,"photo-192":80,"photo-193":80,"photo-194":80,"photo-195":80,"photo-196":80,"photo-197":80,"photo-198":80,"photo-199":80,"photo-200":80,"photo-201":80,"photo-202":80,"photo-203":80,"photo-204":80,"photo-205":81,"photo-206":81,"photo-207":81,"photo-208":81,"photo-209":81,"photo-210":81,"photo-211":81,"photo-212":81,"photo-213":81,"photo-214":81,"photo-215":81,"photo-216":81,"photo-217":81,"photo-218":81,"photo-219":81,"photo-220":81,"photo-221":81,"photo-222":81,"photo-223":81,"photo-224":81,"photo-225":81,"photo-226":81,"photo-227":81,"photo-228":81,"photo-229":81,"ref-launch":82,"ref-people":82,"ref-gallery":82,"ref-artwork":82,"ref-video":82,"ref-media":82,"ref-launchphotos":82,"ref-preload":82,"ref-settings":82,"ref-audio":82,"ref-update":82,"ref-cash":82,"ref-edition":82,"ref-account":82,"ref-rights":82,"ref-output":83,"ref-games":83,"ref-ppstory":83,"ref-miss":83,"ref-miss2":83,"ref-cn":83,"ref-chinese":83,"ref-pc":83,"ref-vgc":83,"ref-check":83,"ref-neon":83,"ref-plat":83,"ref-xbox":84,"ref-wiki":84,"ref-pad1":84,"ref-pad2":85,"ref-pad3":85,"ref-save":85,"ref-save2":85,"ref-ride":85,"ref-taxi":85,"ref-switch":85,"ref-vehicles":85,"ref-cars":85,"ref-map":86,"ref-cc":86,"ref-area":86,"ref-regions":86,"ref-local":86,"ref-trans":83,"ref-gps":86,"ref-base":86,"ref-xboxguide":84,"ref-launchdate":82,"ref-features":82,"ref-install":83,"ref-novfix":83,"ref-tips":85,"ref-basics":85,"ref-drive":85,"ref-garage":85,"ref-fuel":85,"ref-workout":85,"ref-fish":85,"ref-species":84,"ref-meditate":84,"ref-db":84,"ref-challenge":84,"ref-gold":84,"ref-jumps":84,"ref-parachute":84,"ref-range":84,"ref-books":84,"ref-diving":84,"ref-phone":85,"ref-call":85,"ref-status":85,"ref-stars":85,"ref-health":85,"ref-armor":85,"ref-sleep":85,"ref-clock":85,"ref-partner":85,"ref-together":85,"ref-focus":86,"ref-retry":83,"ref-retry2":83,"ref-dresser":86,"ref-outfit":86,"ref-trunk":86,"ref-loadout":86,"ref-photo":86,"ref-studio":86,"ref-album":86,"ref-sport":86,"ref-ball":86,"ref-arcade":86,"ref-arcade2":86,"ref-drone":86,"ref-topfun":86,"ref-flamingo":84,"ref-playlist":84,"ref-styles":84,"ref-watch":84,"ref-treasure":84,"ref-divesites":84,"ref-target":84,"ref-bret":84,"ref-ultimate":83,"ref-preorder":83,"ref-radio":83,"ref-key":83,"ref-console":83,"ref-poster":84,"ref-clippings":84,"repo-0-1":87,"repo-1-1":87,"repo-1-2":87,"repo-1-3":87,"repo-1-4":87,"repo-1-5":87,"repo-1-6":87,"repo-1-7":87,"repo-1-8":87,"repo-1-9":87,"repo-1-10":87,"repo-1-11":87,"repo-1-12":87,"repo-1-13":87,"repo-2-1":88,"repo-2-2":88,"repo-2-3":88,"repo-2-4":88,"repo-2-5":88,"repo-2-6":88,"repo-2-7":88,"repo-2-8":88,"repo-2-9":88,"repo-2-10":88,"repo-2-11":88,"repo-3-1":88,"repo-3-2":88,"repo-3-3":88,"repo-3-4":88,"repo-3-5":88,"repo-3-6":88,"repo-3-7":88,"repo-3-8":88,"repo-3-9":88,"repo-3-10":88,"repo-3-11":88,"repo-3-12":88,"repo-3-13":88,"repo-3-14":88,"repo-3-15":88,"repo-3-16":89,"repo-3-17":89,"repo-3-18":89,"repo-3-19":89,"repo-3-20":89,"repo-3-21":89,"repo-3-22":89,"repo-3-23":89,"repo-3-24":89,"repo-3-25":89,"repo-3-26":89,"repo-3-27":89,"repo-3-28":89,"repo-3-29":89,"repo-3-30":89,"repo-3-31":89,"repo-3-32":89,"repo-3-33":89,"repo-3-34":89,"repo-3-35":89,"repo-3-36":89,"repo-3-37":89,"repo-3-38":89,"repo-3-39":89,"repo-3-40":89,"repo-3-41":89,"repo-3-42":89,"repo-3-43":89,"repo-3-44":89,"repo-3-45":89,"repo-3-46":89,"repo-3-47":90,"repo-3-48":90,"repo-3-49":90,"repo-3-50":90,"repo-3-51":90,"repo-3-52":90,"repo-4-1":90,"repo-4-2":90,"repo-4-3":90,"repo-4-4":90,"repo-4-5":90,"repo-4-6":90,"repo-4-7":90,"repo-4-8":90,"repo-4-9":90,"repo-4-10":90,"repo-4-11":90,"repo-4-12":90,"repo-4-13":90,"repo-4-14":90,"repo-4-15":90,"repo-4-16":90,"repo-4-17":90,"repo-4-18":90,"repo-5-1":90,"repo-5-2":91,"repo-5-3":91,"repo-5-4":91,"repo-5-5":91,"repo-5-6":91,"repo-5-7":91,"repo-5-8":91,"repo-5-9":91,"repo-5-10":91,"repo-6-1":91,"repo-6-2":91,"repo-6-3":91,"repo-6-4":91,"repo-6-5":91,"repo-6-6":91,"repo-6-7":91,"repo-6-8":91,"repo-6-9":91,"repo-6-10":91,"repo-6-11":91,"repo-6-12":91,"repo-6-13":91,"repo-6-14":91,"repo-6-15":91,"repo-6-16":91,"repo-6-17":91,"repo-6-18":91,"repo-6-19":91,"repo-6-20":92,"repo-7-1":92,"repo-7-2":92,"repo-7-3":92,"repo-7-4":92,"repo-7-5":92,"repo-7-6":92,"repo-7-7":92,"repo-7-8":92,"repo-7-9":92,"repo-7-10":92,"repo-8-1":92,"repo-8-2":92,"repo-8-3":92,"repo-8-4":92,"repo-9-1":92,"repo-9-2":92,"repo-9-3":92,"repo-9-4":92,"repo-9-5":92,"repo-9-6":92,"repo-9-7":92}};
+/* The same item IDs also locate the printed page. Only this edition's page numbers are embedded. */
+function pageNumber(query){
+ const m=fold(query).match(/^(?:(?:pdf\s*|p\.\s*)(\d+)(?:\s*页)?|第\s*(\d+)\s*页|(\d+)\s*页)$/);
+ return m?Number(m[1]||m[2]||m[3]):null;
+}
+function printLink(number,label='PDF'){
+ const link=node('a',label+' 第 '+number+' 页','page-jump');
+ link.href=$('.mast .download').href.split('#')[0]+'#page='+number;
+ link.target='_blank';link.rel='noopener noreferrer';
+ link.setAttribute('aria-label','新窗口打开'+label+'第 '+number+' 页');
+ return link;
+}
+function withFolio(title,subtitle,code){
+ const main=hit(title,subtitle,code);
+ const page=paperIndex.pages[code]||paperIndex.chapters[code];
+ if(!Number.isInteger(page))return main;
+ const row=node('div','','paper-hit'),side=node('div','','paper-numbers');
+ row.append(main,side);
+ side.append(printLink(page));
+ if(paperIndex.album?.[code])side.append(printLink(paperIndex.album[code],'图册'));
+ return row;
+}
+function turnTo(number){
+ const max=paperIndex.total;
+ number=Math.max(1,Math.min(max,number));
+ search.value='第 '+number+' 页';
+ extraHits=0;
+ if(!panel.open)askSearch();
+ else{
+    panel.scrollTop=0;runSearch();search.focus({preventScroll:true});search.select();
+ }
+}
+function allScopes(){
+ scope='all';
+ $$('[data-scope]').forEach(e=>e.setAttribute('aria-pressed',String(e.dataset.scope===scope)));
+}
+function browsePaper(number,host,counter){
+ const max=paperIndex.total;
+ if(!Number.isInteger(number)||number<1||number>max){
+    counter.textContent='这份 PDF 共 '+max+' 页。输入「第 7 页」或「PDF 7」试试。';
+    return;
+ }
+ const short=page=>node('button',page,'small');
+ const bar=node('div','','turn-pages');
+ const change=(label,step)=>{
+    const b=short(label);
+    b.disabled=number+step<1||number+step>max;
+    b.addEventListener('click',()=>turnTo(number+step));
+    return b;
+ };
+ bar.append(change('上一页',-1),printLink(number),change('下一页',1));
+ const map=new Map(catalog.map(s=>[s.id,s]));
+ const picks=[];
+ const chapters=Object.entries(paperIndex.chapters);
+ const chapter=chapters.filter(([,start])=>start<=number).at(-1)[0];
+ const chapterName=chapter==='localgallery'?'本机图册':number===2?'全书目录':listNames[chapter];
+ for(const [key,page] of Object.entries(paperIndex.pages)){
+   if(page!==number)continue;
+   if(key.startsWith('pin-')){
+     const link=$('#walks [data-pin="'+key+'"]');
+     if(!link)continue;
+     const trip=link.closest('.trip');
+     picks.push({id:key,title:$('strong',link.parentElement).textContent,sub:(trip?.dataset.title||'路线站点')+'　·　'+link.textContent+'　·　在地图上打开',kind:'pin'});
+     continue;
+   }
+   const row=map.get(key);
+   if(!row)continue;
+   const target=id(key),spoiler=target.closest('details.spoiler');
+   let sub=row.chapter+'　·　'+key.toUpperCase();
+   if(target.matches('tr'))sub=row.caption;
+   if(spoiler)sub=row.chapter+'　·　点击展开条目';
+   picks.push({id:key,title:spoiler?passageName(target):row.title,sub,kind:row.kind});
+ }
+ if(paperIndex.album)for(const [key,page] of Object.entries(paperIndex.album)){
+    if(page===number&&map.has(key))picks.push({id:key,title:map.get(key).title,sub:'图册　·　打开图源后可点「本机看图」',kind:'reference'});
+ }
+ if(!picks.length){
+    picks.push({id:chapter,title:chapterName,sub:number===2?'返回封面与导读':'在单页中打开',kind:['atlas','rights'].includes(chapter)?'reference':'guide'});
+ }
+ const shown=picks.filter(item=>scope==='all'||item.kind===scope);
+ counter.textContent=chapterName+'　·　'+number+' / '+max+' 页　·　'+shown.length+' 项';
+ host.append(bar);
+ if(!shown.length){
+    const reset=short('查看本页全部 '+picks.length+' 项');
+    reset.addEventListener('click',()=>{allScopes();turnTo(number)});
+    host.append(reset);
+ }
+ for(const item of shown)host.append(hit(item.title,item.sub,item.id));
+ host.append(node('p','本版共 '+max+' 页。输入「第 35 页」或「PDF 35」反查条目。若阅读器忽略页码链接，请手动跳至对应页。PDF 中会显示任务标题。','smallnote paper-tip'));
+}
+id('open-pages')?.addEventListener('click',()=>{allScopes();turnTo(paperIndex.chapters.controls)});
+
 /* The optional local cursor is a stable section ID, never search text or a pixel offset.
    Keep exported chapter IDs compatible with native and older file readers. */
-const passageSelector='.topic[id],.step[id],.trip[id],.group-title[id],.record[id]';
+const passageSelector='.topic[id],.step[id],.trip[id],.group-title[id],.record[id],table.buttons tbody tr[id]';
 function safePassage(chapter,key){
  if(!chapter||typeof key!=='string'||!key||key.length>120)return;
  const el=id(key);
  return el?.matches(passageSelector) && el.closest('.chapter')===chapter ? el : undefined;
 }
 function passageName(el){
+ if(el.matches('table.buttons tbody tr'))return $('td',el)?.textContent||'';
  if(el.closest('details.spoiler')){
     const labels={m:'主线',s:'支线',t:'成就'};
     return (labels[el.id[0]]||'项目')+' '+el.id.slice(1)+'（含剧透）';
@@ -629,7 +729,7 @@ id('read-file').addEventListener('change',async ev=>{
     const input=JSON.parse(await file.text());
     if(!input||input.format!=='leonida.reading'||input.schema!==1)throw Error();
     const {type,theme,read,marks,done,visited:places}=input;
-    if(!['sm','md','lg'].includes(type)||!['system','light','dark'].includes(theme)||!Object.hasOwn(listNames,read))throw Error();
+    if(!['sm','md','lg'].includes(type)||!['system','light','dark'].includes(theme)||typeof read!=='string'||!Object.hasOwn(listNames,read))throw Error();
     const allMarks=new Set($$('[data-star]').map(b=>b.dataset.star)),allTasks=new Set($$('[data-check]').map(b=>b.dataset.check));
     const valid=(array,known)=>Array.isArray(array)&&array.length<=known.size&&array.every(k=>typeof k==='string' && known.has(k));
     if(!valid(marks,allMarks)||!valid(done,allTasks)||!Array.isArray(places))throw Error();

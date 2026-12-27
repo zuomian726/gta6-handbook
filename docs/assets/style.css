@@ -323,3 +323,23 @@ html:not(.enhanced) :where(.tools,.checkbar,.actions button,#menu,#closemenu,#lo
 #location-plot .smallnote{margin-top:10px}
 #file-help{margin-top:6px}#import-preview .prefs{margin-top:18px}
 @media(max-width:560px){.pin-tools{padding-left:0;gap:6px}.pin-tools button{padding:8px 10px;font-size:13px}.sheet-tools{gap:7px}#visited-total{margin-left:0}.map-keys{right:7px;top:7px}.map-keys button{width:39px;height:41px}.downloads{flex-wrap:wrap}}
+
+/* Keep the book itself quiet. Page links appear only when a reader searches. */
+.paper-intro{display:none}
+.enhanced .paper-intro{display:inline}
+#open-pages{font-weight:650;min-height:32px;text-decoration:underline;text-underline-offset:.24em;color:var(--green)}
+#open-pages:hover{color:var(--red)}
+.paper-hit{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;border-bottom:1px solid var(--line)}
+.paper-hit:last-child{border-bottom:0}
+.paper-hit .hit{border-bottom:0;overflow-wrap:anywhere;word-break:normal;min-width:0}
+.paper-numbers{display:flex;flex-direction:column;align-items:flex-end;gap:3px}
+.page-jump{display:inline-flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;font:650 13px/1.3 var(--sans);color:var(--green);padding:8px;min-height:36px;border-radius:6px;background:var(--soft);text-decoration:none;font-variant-numeric:tabular-nums}
+.page-jump::after{content:"↗";font-size:12px}
+.page-jump:hover{background:var(--ink);color:var(--back)}
+.turn-pages{display:flex;align-items:center;justify-content:space-between;gap:6px;background:var(--soft);padding:7px;border-radius:10px;margin:8px 0 10px}
+.turn-pages button,.turn-pages a{min-height:40px}
+.turn-pages button{background:var(--paper);padding:6px 12px}
+.turn-pages a{font-size:15px}
+.paper-tip{margin:14px 0 4px}
+@media(max-width:430px){.paper-hit{gap:8px}.page-jump{padding:7px;font-size:12px}.paper-hit .hit{font-size:15px}.turn-pages button{padding:6px 8px;font-size:13px}.turn-pages a{font-size:13px}}
+@media(max-width:355px){.turn-pages{gap:3px;padding:5px}.turn-pages button{padding-inline:7px}.turn-pages a{font-size:12px}.paper-hit{gap:5px}.paper-numbers .page-jump{padding:7px 5px}}
