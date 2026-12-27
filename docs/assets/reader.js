@@ -264,13 +264,39 @@ function resetPlaceInput(){
  id('place-query').value='';id('kind').value='';id('area').value='';id('show-special').checked=false;id('visits').value='';
 }
 let moveToken=0;
+// In WebKit a closing modal can restore the OLD scroll position a frame after
+// .close(). Finish restoring focus before jumping. A newer gesture wins.
+async function leaveDialog(){
+ const events=new AbortController();
+ let interrupted=false;
+ for(const type of ['pointerdown','touchstart','wheel','keydown']){
+    window.addEventListener(type,()=>{interrupted=true},{capture:true,passive:true,signal:events.signal});
+ }
+ cancelReveal();
+ const closed=new Promise(ready=>panel.addEventListener('close',ready,{once:true}));
+ closePanel();
+ await closed;
+ await new Promise(ready=>requestAnimationFrame(()=>requestAnimationFrame(ready)));
+ events.abort();
+ return !interrupted && !panel.open;
+}
+function focusPassage(el){
+ if(!el?.isConnected)return;
+ if(!el.hasAttribute('tabindex')){
+    el.setAttribute('tabindex','-1');
+    el.addEventListener('blur',()=>el.removeAttribute('tabindex'),{once:true});
+ }
+ el.focus({preventScroll:true});
+}
 async function follow(target,update=true){
  const token=++moveToken;
  let name=unpack(target.slice(1)),point=name.startsWith('pin-'),filteredAtlas=name.startsWith('atlas?');
  const entry=id(name);
  if(!point && !filteredAtlas && !entry)return;
  if(entry && !point && !entry.closest('main'))return;
- closePanel();toggleToc(false);
+ const fromPanel=panel.open;
+ if(fromPanel && (!(await leaveDialog()) || token!==moveToken))return;
+ toggleToc(false);
  if(update && location.hash!==target){try{history.pushState(null,'',target)}catch{location.hash=target}}
  if(point || filteredAtlas){
     reveal(id('atlas'));
@@ -287,10 +313,12 @@ async function follow(target,update=true){
     }
     updatePlaces();
     if(point && id(name)){id(name).open=true;reveal(id(name),true)}else reveal(id('atlas'));
+    if(fromPanel)focusPassage(point && id(name) || id('atlas'));
  }else if(name==='cover'){cancelReveal();scrollTo(0,0);track()}
  else {
     if(name==='atlas'){resetPlaceInput();updatePlaces()}
     reveal(entry,!Object.hasOwn(listNames,name));
+    if(fromPanel)focusPassage(entry);
  }
 }
 function buildCatalog(){
