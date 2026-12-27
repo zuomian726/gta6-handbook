@@ -4,7 +4,7 @@
 
 PS5 共 55 杯。Xbox 共 55 项、1,000 G，其中收官一项为 0 G。涉及结局的条件可能剧透。
 
-核对来源 [PowerPyx](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/) · [TrueAchievements](https://www.trueachievements.com/game/grand-theft-auto-vi/achievements) · [Xboxygen](https://www.xboxygen.com/en/News-en/377210-gta-6-achievements-trophies-list)
+核对来源 [PowerPyx](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/) · [Exophase](https://www.exophase.com/game/grand-theft-auto-vi-xbox/achievements/) · [Xboxygen](https://www.xboxygen.com/en/News-en/377210-gta-6-achievements-trophies-list)
 
 ## 白金 · 1 项
 

@@ -10,9 +10,9 @@
 
 杰森年轻时身边不乏骗子和小混混，曾尝试通过参军换个环境。回到南部礁岛后，他又开始替布莱恩跑腿。
 
-人物线索：卡尔是他的老朋友，布莱恩提供住所，露西娅的归来改变了他的计划。
+卡尔是他的老朋友，布莱恩提供住所，露西娅的归来改变了他的计划。
 
-参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [叶子猪资讯](https://news.yzz.cn/domestic/202505-1744149.shtml) · [Output Lag](https://outputlag.com/guides/gta-6-walkthrough-missions/)
+参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [游民星空](https://www.gamersky.com/handbook/202612/2260225_4.shtml) · [Output Lag](https://outputlag.com/guides/gta-6-walkthrough-missions/)
 
 ### 露西娅·卡米诺斯 · Lucia Caminos
 
@@ -20,7 +20,7 @@
 
 她与杰森是故事的两位主角。接到安迪的消息时，试试切到露西娅查看地图。
 
-参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [叶子猪资讯](https://news.yzz.cn/domestic/202505-1744149.shtml) · [Output Lag](https://outputlag.com/guides/gta-6-walkthrough-missions/)
+参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [游民星空](https://www.gamersky.com/handbook/202612/2260225_4.shtml) · [Output Lag](https://outputlag.com/guides/gta-6-walkthrough-missions/)
 
 ## 礁岛人脉
 
@@ -30,7 +30,7 @@
 
 除了早期的出海任务，也别忘了他是可以一起参加钓鱼挑战的朋友。
 
-参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [叶子猪资讯](https://news.yzz.cn/domestic/202505-1744149.shtml) · [Output Lag](https://outputlag.com/guides/gta-6-walkthrough-missions/)
+参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [游民星空](https://www.gamersky.com/handbook/202612/2260225_4.shtml) · [Output Lag](https://outputlag.com/guides/gta-6-walkthrough-missions/)
 
 ### 布莱恩·赫德 · Brian Heder
 
@@ -38,7 +38,7 @@
 
 杰森可以住在他的房子里，条件是偶尔替他办事。第一章找不到新方向时，可以先看他发来的消息。
 
-参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [叶子猪资讯](https://news.yzz.cn/domestic/202505-1744149.shtml) · [Output Lag](https://outputlag.com/guides/gta-6-walkthrough-missions/)
+参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [游民星空](https://www.gamersky.com/handbook/202612/2260225_4.shtml) · [Output Lag](https://outputlag.com/guides/gta-6-walkthrough-missions/)
 
 ## 音乐圈
 
@@ -48,7 +48,7 @@
 
 主角进城后，红心杰克和 Bayside 公寓都与他有关。
 
-参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [叶子猪资讯](https://news.yzz.cn/domestic/202505-1744149.shtml) · [Output Lag](https://outputlag.com/guides/gta-6-walkthrough-missions/)
+参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [游民星空](https://www.gamersky.com/handbook/202612/2260225_4.shtml) · [Output Lag](https://outputlag.com/guides/gta-6-walkthrough-missions/)
 
 ### 德雷奎恩·普里斯特 · Dre'Quan Priest
 
@@ -56,7 +56,7 @@
 
 追这条线时留意红心杰克的演出日程，以及和美金多姿有关的拍摄任务。
 
-参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [叶子猪资讯](https://news.yzz.cn/domestic/202505-1744149.shtml) · [Output Lag](https://outputlag.com/guides/gta-6-walkthrough-missions/)
+参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [游民星空](https://www.gamersky.com/handbook/202612/2260225_4.shtml) · [Output Lag](https://outputlag.com/guides/gta-6-walkthrough-missions/)
 
 ### 美金多姿 · Real Dimez
 
@@ -64,7 +64,7 @@ Bae-Luxe 与 Roxy 从学生时代就互相认识，靠歌曲和短视频建立�
 
 想把人物关系串起来，可以接着看德雷奎恩、波比和 Only Raw Records。
 
-参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [叶子猪资讯](https://news.yzz.cn/domestic/202505-1744149.shtml) · [Output Lag](https://outputlag.com/guides/gta-6-walkthrough-missions/)
+参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [游民星空](https://www.gamersky.com/handbook/202612/2260225_4.shtml) · [Output Lag](https://outputlag.com/guides/gta-6-walkthrough-missions/)
 
 ## 行动伙伴
 
@@ -74,4 +74,4 @@ Bae-Luxe 与 Roxy 从学生时代就互相认识，靠歌曲和短视频建立�
 
 他经由赫德夫妇与两位主角相识。第三章涉及银行和团队分工的任务多与他相连。
 
-参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [叶子猪资讯](https://news.yzz.cn/domestic/202505-1744149.shtml) · [Output Lag](https://outputlag.com/guides/gta-6-walkthrough-missions/)
+参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [游民星空](https://www.gamersky.com/handbook/202612/2260225_4.shtml) · [Output Lag](https://outputlag.com/guides/gta-6-walkthrough-missions/)

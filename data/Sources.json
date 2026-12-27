@@ -191,9 +191,9 @@
  {
   "id": "xbox",
   "group": "收集",
-  "publisher": "TrueAchievements",
-  "title": "Xbox 成就索引",
-  "url": "https://www.trueachievements.com/game/grand-theft-auto-vi/achievements"
+  "publisher": "Exophase",
+  "title": "Xbox 成就数量与计分",
+  "url": "https://www.exophase.com/game/grand-theft-auto-vi-xbox/achievements/"
  },
  {
   "id": "wiki",
@@ -309,10 +309,10 @@
  },
  {
   "id": "trans",
-  "group": "地图",
-  "publisher": "叶子猪资讯",
-  "title": "简中译名与地名对照",
-  "url": "https://news.yzz.cn/domestic/202505-1744149.shtml"
+  "group": "流程",
+  "publisher": "游民星空",
+  "title": "简中人物与地名对照（含剧情）",
+  "url": "https://www.gamersky.com/handbook/202612/2260225_4.shtml"
  },
  {
   "id": "gps",

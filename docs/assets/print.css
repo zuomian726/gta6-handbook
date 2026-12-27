@@ -1,0 +1,20 @@
+@page{size:A4;margin:19mm 18mm 18mm;@top-left{content:"LEONIDA    /    GTA VI 玩家手册";font:9pt "PingFang SC",sans-serif;color:#476260}@bottom-right{content:counter(page);font:10pt Georgia;color:#123335}}
+@page:first{@top-left{content:none}}
+:root,:root[data-palette=dark]{--back:white;--ink:#123335;--text:#183234;--sub:#39504f;--line:#bbc9c2;--quiet:#405959;--green:#00584c;--soft:#ecf1e9;--red:#a53622;--read:10pt;--paper:white;color-scheme:light}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.screen,#shelf,.tools,#panel,#totop,.turn,.downloads,.tick,.where,.outlinks{display:none!important}
+main,.layout{display:block;width:auto;max-width:none;margin:0;padding:0}
+body{font-size:10pt;line-height:1.65;background:white}
+.chapter{padding:0;break-before:page}.chapter:first-child{break-before:auto}
+.chapterhead,.topic,.trip li,.step,tr,.record,.inset,.landscape,.front,.coverpic{break-inside:avoid}
+.chapterhead,.group-title,h2,h3,h4,summary,.grouplead,thead{break-after:avoid}
+details,details::details-content{display:block!important;content-visibility:visible!important}
+summary i{display:none}.tablebox{overflow:visible}p{orphans:3;widows:3}
+.topic,.step,.trip{padding-block:14px}.copy{margin-top:12px;line-height:1.7}
+.record{padding:6px 0}.topic footer,.step footer{margin-top:8px}
+.step h4,.step h4 b{font-size:10.5pt}.step h4 b{color:var(--red)}
+.refs,.pre,.chapterindex span,.stats{font-size:8pt}
+.chapterhead h2{font-size:26pt}.chapterhead{margin-bottom:16px}
+.chapterindex{margin-bottom:6px}.chapterindex b{font-size:30pt}
+a{color:var(--green);text-decoration:none}td,th{padding:7px 9px}.cover-title h1{font-size:42px}
+.kindlist{grid-template-columns:repeat(3,1fr)}.kindlist a{font-size:10pt;padding-block:6px}

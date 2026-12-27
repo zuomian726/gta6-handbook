@@ -12,7 +12,7 @@
 
 想跑一条短线，可以先去船坞，带着潜水装备从码头下水，回来再顺手找一处钓点。
 
-参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [叶子猪资讯](https://news.yzz.cn/domestic/202505-1744149.shtml) · [GTA6 Wiki Guide](https://gta6wikiguide.com/map/) · [Open GTA 6 Map](https://github.com/fbritoferreira/gta6/tree/79416f554b6412a4438cdbde24302a6b7cd28945)
+参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [Wikily](https://wikily.gg/zh-cn/gta-6/map/places) · [GTA6 Wiki Guide](https://gta6wikiguide.com/map/) · [Open GTA 6 Map](https://github.com/fbritoferreira/gta6/tree/79416f554b6412a4438cdbde24302a6b7cd28945)
 
 ## 东岸都会
 
@@ -22,7 +22,7 @@
 
 第一次来先扫沿街地标，再往海滩找球场和楼顶酒吧。街区密集，找卡片时把地图放大，注意同一栋楼内不同楼层。
 
-参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [叶子猪资讯](https://news.yzz.cn/domestic/202505-1744149.shtml) · [GTA6 Wiki Guide](https://gta6wikiguide.com/map/) · [Open GTA 6 Map](https://github.com/fbritoferreira/gta6/tree/79416f554b6412a4438cdbde24302a6b7cd28945)
+参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [Wikily](https://wikily.gg/zh-cn/gta-6/map/places) · [GTA6 Wiki Guide](https://gta6wikiguide.com/map/) · [Open GTA 6 Map](https://github.com/fbritoferreira/gta6/tree/79416f554b6412a4438cdbde24302a6b7cd28945)
 
 ## 西海岸
 
@@ -32,7 +32,7 @@
 
 准备收集时，把保龄球馆单独记一站，之后再查附近的商店和车辆。
 
-参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [叶子猪资讯](https://news.yzz.cn/domestic/202505-1744149.shtml) · [GTA6 Wiki Guide](https://gta6wikiguide.com/map/) · [Open GTA 6 Map](https://github.com/fbritoferreira/gta6/tree/79416f554b6412a4438cdbde24302a6b7cd28945)
+参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [Wikily](https://wikily.gg/zh-cn/gta-6/map/places) · [GTA6 Wiki Guide](https://gta6wikiguide.com/map/) · [Open GTA 6 Map](https://github.com/fbritoferreira/gta6/tree/79416f554b6412a4438cdbde24302a6b7cd28945)
 
 ## 南部湿地
 
@@ -42,7 +42,7 @@
 
 研究动物时，留意水边、树冠和开阔浅滩，三处视角能看到不同物种。
 
-参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [叶子猪资讯](https://news.yzz.cn/domestic/202505-1744149.shtml) · [GTA6 Wiki Guide](https://gta6wikiguide.com/map/) · [Open GTA 6 Map](https://github.com/fbritoferreira/gta6/tree/79416f554b6412a4438cdbde24302a6b7cd28945)
+参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [Wikily](https://wikily.gg/zh-cn/gta-6/map/places) · [GTA6 Wiki Guide](https://gta6wikiguide.com/map/) · [Open GTA 6 Map](https://github.com/fbritoferreira/gta6/tree/79416f554b6412a4438cdbde24302a6b7cd28945)
 
 ## 中部内陆
 
@@ -52,7 +52,7 @@
 
 想补载具图鉴时，经过工厂和车场就停一下，记得检查基础型号。
 
-参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [叶子猪资讯](https://news.yzz.cn/domestic/202505-1744149.shtml) · [GTA6 Wiki Guide](https://gta6wikiguide.com/map/) · [Open GTA 6 Map](https://github.com/fbritoferreira/gta6/tree/79416f554b6412a4438cdbde24302a6b7cd28945)
+参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [Wikily](https://wikily.gg/zh-cn/gta-6/map/places) · [GTA6 Wiki Guide](https://gta6wikiguide.com/map/) · [Open GTA 6 Map](https://github.com/fbritoferreira/gta6/tree/79416f554b6412a4438cdbde24302a6b7cd28945)
 
 ## 北部山林
 
@@ -62,4 +62,4 @@
 
 山区两点看着很近，中间可能隔着山脊。路线按直线连接，真正的道路要在游戏地图中确认。
 
-参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [叶子猪资讯](https://news.yzz.cn/domestic/202505-1744149.shtml) · [GTA6 Wiki Guide](https://gta6wikiguide.com/map/) · [Open GTA 6 Map](https://github.com/fbritoferreira/gta6/tree/79416f554b6412a4438cdbde24302a6b7cd28945)
+参考 [Rockstar Games](https://www.rockstargames.com/VI/only-in-leonida) · [Wikily](https://wikily.gg/zh-cn/gta-6/map/places) · [GTA6 Wiki Guide](https://gta6wikiguide.com/map/) · [Open GTA 6 Map](https://github.com/fbritoferreira/gta6/tree/79416f554b6412a4438cdbde24302a6b7cd28945)

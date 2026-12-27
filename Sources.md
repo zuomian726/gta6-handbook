@@ -40,13 +40,14 @@
 - 18183 · [中文章节与支线参考](https://www.18183.com/gonglue/202611/9198689.html)
 - PC Gamer · [章节与任务列表](https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/)
 - VGC · [分任务攻略入口](https://www.videogameschronicle.com/news/grand-theft-auto-6-complete-walkthrough-hub/)
+- 游民星空 · [简中人物与地名对照（含剧情）](https://www.gamersky.com/handbook/202612/2260225_4.shtml)
 
 ## 收集
 
 - PowerPyx · [完成度统计与分类计数](https://www.powerpyx.com/gta-6-100-completion-checklist-guide/)
 - NeonNav · [35 项门槛交叉参考](https://neonnav.com/guides/100-percent-completion/)
 - PowerPyx · [PS5 奖杯与达成条件](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/)
-- TrueAchievements · [Xbox 成就索引](https://www.trueachievements.com/game/grand-theft-auto-vi/achievements)
+- Exophase · [Xbox 成就数量与计分](https://www.exophase.com/game/grand-theft-auto-vi-xbox/achievements/)
 - PowerPyx · [专题攻略目录](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-wiki-strategy-guide/)
 - Xboxygen · [55 项 Xbox 成就分值与隐藏标记](https://www.xboxygen.com/en/News-en/377210-gta-6-achievements-trophies-list)
 - PowerPyx · [鱼类图鉴的登记条件](https://www.powerpyx.com/gta-6-all-fish-fishing/)
@@ -87,6 +88,5 @@
 - GTA6 Wiki Guide · [城镇、县与地理方位](https://gta6wikiguide.com/map/)
 - AlcastHQ · [地区与地点分布](https://alcasthq.com/gta-6-map/)
 - Wikily · [中文地点索引](https://wikily.gg/zh-cn/gta-6/map/places)
-- 叶子猪资讯 · [简中译名与地名对照](https://news.yzz.cn/domestic/202505-1744149.shtml)
 - GTA6 GPS · [中文收集品索引](https://gta6gps.com/zh)
 - Open GTA 6 Map · [在线地图与社区勘误](https://gta6.fbritoferreira.com/)

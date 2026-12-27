@@ -1,6 +1,10 @@
 # GTA VI 中文手册资料库
 
-独立整理，非官方。资料截点为 2026 年 12 月 27 日。适合边玩边查，优先采用发售后资料。仓库只保存手册资料和出处索引。
+### [打开单页手册，在线阅读 →](https://zuomian726.github.io/gta6-handbook/)
+
+[下载 PDF 书稿](https://zuomian726.github.io/gta6-handbook/handbook.pdf)　·　[下载 EPUB 电子书](https://zuomian726.github.io/gta6-handbook/handbook.epub)　·　[跳至地点检索](https://zuomian726.github.io/gta6-handbook/#atlas)
+
+独立整理，非官方。资料截点为 2026 年 12 月 27 日。适合边玩边查，优先采用发售后资料。网页版有目录、全文搜索、防剧透折叠、书签与进度记录，阅读记录保存在本机浏览器。PDF 与电子书展开所有条目，含剧情信息。
 
 > 本手册所用的游戏资料均收集自公开网络，相关权利归原作者及各权利人所有。如有侵权，请[联系我删除](https://github.com/zuomian726/gta6-handbook/issues/new?template=rights.md)，我会尽快核实处理。详见[资料来源与权利声明](NOTICE.md)。
 

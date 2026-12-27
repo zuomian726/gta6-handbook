@@ -11,7 +11,7 @@
   "tags": "群岛 莱昂尼达 伦托岛 Key Lento",
   "sources": [
    "people",
-   "trans",
+   "local",
    "area",
    "map"
   ]
@@ -28,7 +28,7 @@
   "tags": "罪城 罪恶都市 海滩 VC Vice Beach Ocean Beach",
   "sources": [
    "people",
-   "trans",
+   "local",
    "area",
    "map"
   ]
@@ -45,7 +45,7 @@
   "tags": "盖尔港 汽车旅馆",
   "sources": [
    "people",
-   "trans",
+   "local",
    "area",
    "map"
   ]
@@ -62,7 +62,7 @@
   "tags": "湿地 沼泽 草河",
   "sources": [
    "people",
-   "trans",
+   "local",
    "area",
    "map"
   ]
@@ -79,7 +79,7 @@
   "tags": "安布罗西亚 糖厂 赛道",
   "sources": [
    "people",
-   "trans",
+   "local",
    "area",
    "map"
   ]
@@ -96,7 +96,7 @@
   "tags": "卡拉加山国家公园 National Park",
   "sources": [
    "people",
-   "trans",
+   "local",
    "area",
    "map"
   ]
