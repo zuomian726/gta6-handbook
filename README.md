@@ -2,9 +2,11 @@
 
 ### [打开单页手册，在线阅读 →](https://zuomian726.github.io/gta6-handbook/)
 
-[下载 PDF 书稿](https://zuomian726.github.io/gta6-handbook/handbook.pdf)　·　[下载 EPUB 电子书](https://zuomian726.github.io/gta6-handbook/handbook.epub)　·　[跳至地点检索](https://zuomian726.github.io/gta6-handbook/#atlas)
+[下载 PDF 书稿](https://zuomian726.github.io/gta6-handbook/handbook.pdf)　·　[下载 EPUB 电子书](https://zuomian726.github.io/gta6-handbook/handbook.epub)　·　[离线网页 ZIP](https://zuomian726.github.io/gta6-handbook/reader-offline.zip)　·　[跳至地点检索](https://zuomian726.github.io/gta6-handbook/#atlas)
 
 独立整理，非官方。资料截点为 2026 年 12 月 27 日。适合边玩边查，优先采用发售后资料。网页版有目录、全文搜索、防剧透折叠、书签与进度记录，阅读记录保存在本机浏览器。PDF 与电子书展开所有条目，含剧情信息。
+
+解压离线网页后，用浏览器打开其中唯一的 HTML 文件即可。点位分布、路线、书签和搜索均可断网使用，外部来源与官方原图需要联网。在阅读设置中可导出或合并 JSON 备份，便于换设备。浏览器可能限制本地网页的持久存储。
 
 > 本手册所用的游戏资料均收集自公开网络，相关权利归原作者及各权利人所有。如有侵权，请[联系我删除](https://github.com/zuomian726/gta6-handbook/issues/new?template=rights.md)，我会尽快核实处理。详见[资料来源与权利声明](NOTICE.md)。
 

@@ -264,3 +264,26 @@ fieldset{border:0;padding:0;margin:0 0 24px}legend{padding:0;margin:0 0 8px;font
 html:not(.enhanced) :where(.tools,.checkbar,.actions button,#menu,#closemenu,#lookup,#purge){display:none}
 .tripgraph{margin:20px 0 8px}.tripgraph .diagram{display:block;width:100%;max-width:770px;height:auto}.tripgraph figcaption{margin-top:6px;font:12px/1.6 var(--sans);color:var(--sub)}
 .cover-title h1 span{word-spacing:.065em}
+
+/* 地点示意图与本机阅读备份 */
+.sheet-tools,.pin-tools,#map-focus{display:flex;align-items:center;flex-wrap:wrap;gap:9px;font-size:14px;line-height:1.4}
+.sheet-tools{margin:-5px 0 18px}.sheet-tools select{color:var(--ink);background:var(--paper);font-size:14px;min-height:38px;border:1px solid var(--line);border-radius:7px;padding-inline:10px}
+#visited-total{margin-left:auto;color:var(--sub);font-size:13px}
+.pin-tools{padding:4px 0 12px 40px}
+#place-list .seen summary b{color:var(--green);font-weight:700}
+#place-list .seen summary span:nth-child(2)::after{content:" · 已打卡";color:var(--green);font-weight:500;font-size:.8em;white-space:nowrap}
+#location-plot{margin:8px 0 18px}
+.map-window{position:relative;overflow:hidden;border-radius:13px;background:#0c3339;color:#eff5ed}
+#locator{display:block;position:relative;width:100%;height:clamp(310px,62vh,530px);height:clamp(310px,62svh,530px);outline-offset:-3px;cursor:grab;touch-action:none}
+#locator:active{cursor:grabbing}
+.map-keys{display:grid;position:absolute;top:12px;right:12px;background:#08292edd;border:1px solid #fff5;border-radius:11px;box-shadow:0 1px 5px #0001;overflow:hidden}
+.map-keys button{height:43px;width:43px;font-weight:600;font-size:19px;line-height:1}
+.map-keys button+button{border-top:1px solid #fff3}
+.map-keys button:last-child{font-size:12px}.map-keys button:hover{background:#fff2}
+.map-legend{font:550 12px/1.55 var(--sans);position:absolute;left:9px;bottom:9px;padding:4px 9px;background:#08292ed9;border-radius:6px;pointer-events:none}
+#map-focus:empty{display:none}#map-focus{background:var(--soft);padding:16px;border-radius:12px;margin-top:12px;gap:8px}
+#map-focus>div{flex:1 0 min(100%,205px)}
+#map-focus small{display:block;color:var(--sub);font-size:13px;margin-top:4px}
+#location-plot .smallnote{margin-top:10px}
+#file-help{margin-top:6px}#import-preview .prefs{margin-top:18px}
+@media(max-width:560px){.pin-tools{padding-left:0;gap:6px}.pin-tools button{padding:8px 10px;font-size:13px}.sheet-tools{gap:7px}#visited-total{margin-left:0}.map-keys{right:7px;top:7px}.map-keys button{width:39px;height:41px}.downloads{flex-wrap:wrap}}
