@@ -58,13 +58,17 @@ main{max-width:940px;margin-inline:auto;padding:32px 0 0;width:100%;min-width:0}
 #cover{padding-top:0}
 .coverpic{position:relative;isolation:isolate;overflow:hidden;background:#053038;aspect-ratio:2.2;border-radius:6px;color:#fffcf3}
 .coverpic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.coverpic:before{position:absolute;inset:0;z-index:-1;background:linear-gradient(85deg,#011c23a3 0%,#08242b58 27%,transparent 58%),linear-gradient(0deg,#021e28a1,transparent 38%);content:""}
+.coverpic:before{position:absolute;inset:0;z-index:-1;background:linear-gradient(85deg,#011c23ae 0%,#08242b79 32%,transparent 61%),linear-gradient(0deg,#021e28a1,transparent 38%);content:""}
 .cover-title{position:absolute;left:5.5%;bottom:11%;display:flex;flex-direction:column;align-items:start}
 .cover-title h1{font:850 clamp(42px,5vw,67px)/1.1 var(--sans);letter-spacing:.035em;color:#fffaf0}
 .cover-title h1 span{display:block;font:900 1.21em/.98 "Helvetica Neue",var(--sans);letter-spacing:-.06em;margin:.16em 0 .09em}
 .cover-title b{display:block;font:560 clamp(13px,1.1vw,16px) var(--sans);margin-top:1.2em;letter-spacing:.14em}
 .cover-top{display:flex;align-items:center;gap:10px;color:#ffe1aa;font:650 clamp(10px,1vw,13px) var(--mono);letter-spacing:.1em}
 .cover-top:before{content:"";width:21px;height:2px;background:currentColor}
+@media screen{
+ .cover-top{position:relative;isolation:isolate}
+ .cover-top:after{content:"";position:absolute;inset:-.37em -.7em;z-index:-1;border-radius:2px;background:#00272fd4;pointer-events:none}
+}
 .folio{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:12px 0 14px;color:var(--sub);font-size:12px;line-height:1.5}
 .front{margin:36px 0}.front header,.topic header,.turn,.step header,.trip header,.group-title,.titleline,.entryhead,.record,.topic footer,.step footer,.trip footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .front h2{font:800 clamp(28px,2.6vw,38px)/1.3 var(--serif);letter-spacing:.04em}
@@ -248,7 +252,7 @@ fieldset{border:0;padding:0;margin:0 0 24px}legend{padding:0;margin:0 0 8px;font
  .actions{gap:0}.actions svg,#menu svg{width:20px;height:20px}
  main{padding-top:14px}.coverpic{aspect-ratio:1.25;margin:0 -6px;border-radius:7px}
  .coverpic img{object-position:62% 50%}
- .coverpic:before{background:linear-gradient(82deg,#061a22b3 2%,#0e21243b 45%,transparent 66%),linear-gradient(0deg,#021e28c2,transparent 45%)}
+ .coverpic:before{background:linear-gradient(82deg,#061a22bc 2%,#0e21246a 44%,transparent 69%),linear-gradient(0deg,#021e28c2,transparent 45%)}
  .cover-top{font-size:10px;letter-spacing:.06em;position:absolute;top:0}.cover-top:before{width:14px}
  .cover-title{justify-content:flex-end;inset:8% 4% 9% 6%}
  .cover-title h1{font-size:clamp(32px,8.5vw,50px);line-height:1.12;text-shadow:0 1px 8px #00212c40}
