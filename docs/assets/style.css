@@ -297,8 +297,37 @@ fieldset{border:0;padding:0;margin:0 0 24px}legend{padding:0;margin:0 0 8px;font
  .table-info>span{flex:0 0 100%}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-html:not(.enhanced) :where(.tools,.checkbar,.actions button,#menu,#closemenu,#lookup,#purge){display:none}
+html:not(.enhanced) :where(.tools,.checkbar,button,#section-name,#lookup,.tick){display:none!important}
+.static-contents{display:none}
+@media(max-width:930px){
+ html:not(.enhanced) .static-contents{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;margin-left:auto;font-size:15px;font-weight:600}
+ html:not(.enhanced) .actions{margin-left:0}
+}
 .tripgraph{margin:20px 0 8px}.tripgraph .diagram{display:block;width:100%;max-width:770px;height:auto}.tripgraph figcaption{margin-top:6px;font:12px/1.6 var(--sans);color:var(--sub)}
+.tripgraph figcaption{display:flex;justify-content:space-between;gap:10px;align-items:center;max-width:770px}
+.tripgraph .chart-zoom{flex-shrink:0;min-height:44px;font-weight:600}
+.diagram circle[fill="#ec562c"]{fill:#b63d25}
+.stop-bar{display:flex;align-items:center;justify-content:space-between;gap:5px;margin-bottom:14px}
+.stop-bar .small{min-height:44px;font-weight:600}
+.stop-bar [aria-disabled="true"]{border-color:transparent;background:transparent;color:var(--sub);cursor:default}
+.stop-count{font:600 14px/1.4 var(--mono);white-space:nowrap}
+.stop-view{display:block;width:100%;overflow-x:auto;overscroll-behavior-x:contain;border-radius:10px;background:#103b40}
+.stop-view:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.stop-view svg{width:948px;max-width:none;height:auto;display:block}
+.stop-view circle[r="14.5"],.stop-view svg text[font-weight="700"]{cursor:pointer}
+.stop-view circle.here{fill:#b63d25;stroke:#ffcc82;stroke-width:3.5}
+.stop-view circle:not(.here)[r="14.5"]{fill:#0a4f51}
+.stop-help{margin-top:9px;font-size:13px}
+.stop-notes h3{font:700 1.17em/1.5 var(--serif);margin:15px 0 5px;overflow-wrap:anywhere}
+.stop-notes p{font-size:16px;line-height:1.8}
+.stop-link{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;font-size:15px;font-weight:650}
+@media(max-height:710px){
+ #panel #tripview{padding-block:9px 10px}
+ .stop-bar{margin-bottom:9px}
+ .stop-view svg{width:910px}
+ .stop-notes h3{font-size:17px;margin:6px 0 4px}
+ .stop-help,.stop-link{margin-top:5px}
+}
 .cover-title h1 span{word-spacing:.065em}
 
 /* 地点示意图与本机阅读备份 */

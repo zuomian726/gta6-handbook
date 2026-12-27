@@ -288,7 +288,7 @@ function focusPassage(el){
  }
  el.focus({preventScroll:true});
 }
-async function follow(target,update=true){
+async function follow(target,update=true,keyboard=false){
  const token=++moveToken;
  let name=unpack(target.slice(1)),point=name.startsWith('pin-'),filteredAtlas=name.startsWith('atlas?');
  const entry=id(name);
@@ -313,12 +313,15 @@ async function follow(target,update=true){
     }
     updatePlaces();
     if(point && id(name)){id(name).open=true;reveal(id(name),true)}else reveal(id('atlas'));
-    if(fromPanel)focusPassage(point && id(name) || id('atlas'));
- }else if(name==='cover'){cancelReveal();scrollTo(0,0);track()}
+    if(fromPanel || keyboard)focusPassage(point && id(name) || id('atlas'));
+ }else if(name==='cover'){
+    cancelReveal();scrollTo(0,0);track();
+    if(fromPanel || keyboard)focusPassage(entry);
+ }
  else {
     if(name==='atlas'){resetPlaceInput();updatePlaces()}
     reveal(entry,!Object.hasOwn(listNames,name));
-    if(fromPanel)focusPassage(entry);
+    if(fromPanel || keyboard)focusPassage(entry);
  }
 }
 function buildCatalog(){
@@ -411,12 +414,15 @@ document.addEventListener('click',event=>{
  if(t.matches('a[href^="#"]')){
     event.preventDefault();
     const attr=t.getAttribute('href');
+    // We override native fragment navigation for sticky headers and closed
+    // chapters. Transfer the reading focus too when activated without a mouse.
+    const keyboard=event.detail===0 || t.classList.contains('skip');
     if(attr.startsWith('#ref-') && t.closest('.refs') && viewCitation(attr.slice(1),t.closest(passageSelector)||t.closest('.chapter')))return;
     if(t.dataset.kind!==undefined){
         const param=new URLSearchParams({kind:t.dataset.kind,q:t.dataset.q||''});
-        follow('#atlas?'+param.toString());
-    }else if(t.dataset.pin)follow('#'+t.dataset.pin);
-    else follow(attr);
+        follow('#atlas?'+param.toString(),true,keyboard);
+    }else if(t.dataset.pin)follow('#'+t.dataset.pin,true,keyboard);
+    else follow(attr,true,keyboard);
     return;
  }
  if(t.classList.contains('shade')){toggleToc(false);return}
@@ -1009,6 +1015,94 @@ canvas.addEventListener('keydown',e=>{
 });
 if('ResizeObserver' in window)new ResizeObserver(scheduleMap).observe(canvas);
 else window.addEventListener('resize',scheduleMap);
+
+// The reading charts, place hints and links share the printed stop order.
+function installRouteReader(){
+ const view=node('section','');
+ view.id='tripview';view.hidden=true;
+ panel.append(view);
+ panel.addEventListener('close',()=>{if(!panel.open){view.onkeydown=null;view.replaceChildren()}});
+ for(const chart of $$('.tripgraph')){
+    const route=chart.closest('.trip'),label=route.dataset.title,caption=$('figcaption',chart);
+    const stops=$$('.trail li',route);
+    const toggle=node('button','逐站看图','small screen chart-zoom');
+    toggle.type='button';
+    toggle.setAttribute('aria-label','逐站看图，'+label);
+    toggle.setAttribute('aria-haspopup','dialog');
+    toggle.setAttribute('aria-controls','panel');
+    caption.append(toggle);
+    toggle.addEventListener('click',()=>{
+       const graphic=$('svg',chart).cloneNode(true);
+       const discs=$$('circle[r="14.5"]',graphic);
+       const numbers=discs.map(c=>c.nextElementSibling);
+       if(!discs.length || discs.length!==stops.length)return;
+       const bar=node('div','','stop-bar');
+       const stepButton=(label,delta)=>{
+          const b=node('button',label,'small');
+          b.type='button';b.addEventListener('click',()=>move(current+delta));
+          return b;
+       };
+       const previous=stepButton('上一站',-1),next=stepButton('下一站',1);
+       const progress=node('b','','stop-count');
+       bar.append(previous,progress,next);
+       const frame=node('div','','stop-view');
+       frame.tabIndex=0;
+       frame.setAttribute('role','region');
+       frame.setAttribute('aria-label',label+'，可以横向滚动查看示意图');
+       const announce=node('div','','stop-notes');
+       announce.setAttribute('aria-live','polite');
+       announce.setAttribute('aria-atomic','true');
+       const heading=node('h3',''),hint=node('p',''),grid=node('a','','stop-link');
+       const instruction=node('p','北向上，左右滑动或点选编号。','smallnote stop-help');
+       announce.append(heading,hint,grid);
+       frame.append(graphic);
+       view.replaceChildren(bar,frame,instruction,announce);
+       let current=0;
+       function move(index){
+          if(index<0 || index>=stops.length)return;
+          current=index;
+          const item=stops[index],link=$('a[data-pin]',item);
+          const number=String(index+1).padStart(2,'0');
+          const name=$('strong',item).textContent;
+          previous.setAttribute('aria-disabled',String(index===0));
+          next.setAttribute('aria-disabled',String(index===stops.length-1));
+          progress.textContent=number+' / '+String(stops.length).padStart(2,'0');
+          heading.textContent=number+'　'+name;
+          hint.textContent=$('p',item).textContent;
+          grid.textContent='查看地图　'+link.textContent+' ↗';
+          grid.href='#'+link.dataset.pin;
+          discs.forEach((d,i)=>d.classList.toggle('here',index===i));
+          graphic.setAttribute('aria-label',label+'，第 '+(index+1)+' 站，共 '+stops.length+' 站，'+name);
+          const pos=discs[index].getBoundingClientRect(),box=frame.getBoundingClientRect();
+          frame.scrollLeft+=pos.left+pos.width/2-box.left-box.width/2;
+       }
+       graphic.addEventListener('click',event=>{
+          const i=Math.max(discs.indexOf(event.target),numbers.indexOf(event.target));
+          if(i!==-1)move(i);
+       });
+       // Leave the arrow keys free for native horizontal panning inside the graphic.
+       view.onkeydown=e=>{
+          if(e.target===frame||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey)return;
+          if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+             e.preventDefault();move(current+(e.key==='ArrowRight'?1:-1));
+          }
+       };
+       openPanel('tripview',label);
+       move(0);
+       next.focus({preventScroll:true});
+       if(typeof ResizeObserver!=='undefined'){
+          const watcher=new ResizeObserver(()=>{
+             if(!frame.isConnected||!panel.open){watcher.disconnect();return}
+             const pos=discs[current].getBoundingClientRect(),box=frame.getBoundingClientRect();
+             frame.scrollLeft+=pos.left+pos.width/2-box.left-box.width/2;
+          });
+          watcher.observe(frame);
+          panel.addEventListener('close',()=>watcher.disconnect(),{once:true});
+       }
+    });
+ }
+}
+installRouteReader();
 
 appearance();scoreAll();$$('[data-star]').forEach(setMark);html.classList.add('enhanced');
 if(!/Mac|iPhone|iPad/.test(navigator.platform))$('kbd').textContent='Ctrl K';
