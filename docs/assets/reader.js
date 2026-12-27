@@ -427,7 +427,8 @@ document.addEventListener('click',event=>{
     const attr=t.getAttribute('href');
     // We override native fragment navigation for sticky headers and closed
     // chapters. Transfer the reading focus too when activated without a mouse.
-    const keyboard=event.detail===0 || t.classList.contains('skip');
+    // Some engines give Enter a click count of one and no pointer type.
+    const keyboard=event.detail===0 || event.pointerType==='' || t.classList.contains('skip');
     if(attr.startsWith('#ref-') && t.closest('.refs') && viewCitation(attr.slice(1),t.closest(passageSelector)||t.closest('.chapter')))return;
     if(t.dataset.kind!==undefined){
         const param=new URLSearchParams({kind:t.dataset.kind,q:t.dataset.q||''});
