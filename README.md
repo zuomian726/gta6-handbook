@@ -18,7 +18,7 @@
 | 想开哪一款 | [602 款载具](https://zuomian726.github.io/gta6-handbook/#models) · [特殊涂装](https://zuomian726.github.io/gta6-handbook/#liveries) · [车库与登记](https://zuomian726.github.io/gta6-handbook/#travel-tips) |
 | 去哪儿碰运气 | [355 条彩蛋线索](https://zuomian726.github.io/gta6-handbook/#eggs) · [78 个手机扫描点](https://zuomian726.github.io/gta6-handbook/#scans) · [旧罪恶城 14 站](https://zuomian726.github.io/gta6-handbook/#portal) |
 
-衣服按角色和款式排在一起，试穿图下写着配色和售价。找车可以搜中英文车名，再看地图上的车位。6,170 条服装与造型记录包含发型、纹身和不同配色。
+衣服按角色和款式排在一起，试穿图下写着配色和售价。图源暂时不可用时会显示款式示意或来源页。找车可以搜中英文车名，再看地图上的车位。6,170 条服装与造型记录包含发型、纹身和不同配色。
 
 | 正在玩到哪儿 | 直接翻到 |
 | :--- | :--- |

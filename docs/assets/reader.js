@@ -1106,38 +1106,114 @@ installRouteReader();
 
 // Each chapter is searchable in full. Add cards just before the reader reaches them.
 const galleries=new Map(), fieldIndex=new Map(), fieldRoutes=new Map();
+// The alternate image is already visible. Only use an HD photo if its server
+// permits CORS and serves the requested image itself, without any redirects.
+const fittingUrl='https://cdn-imgs.antwen.cn/';
+const queue=new Set(), photosByCard=new WeakMap();
+let fittingBusy=false, fittingUnavailable=false;
+function releaseFitting(card){
+    queue.delete(card);
+    fittingObserver?.unobserve(card);
+    for(const url of photosByCard.get(card)||[])URL.revokeObjectURL(url);
+    photosByCard.delete(card);
+}
+async function fitPhoto(src){
+    if(!src.startsWith(fittingUrl))throw new Error('Unexpected source');
+    const opts={mode:'cors',credentials:'omit',redirect:'error',referrerPolicy:'no-referrer'};
+    if(typeof AbortSignal?.timeout==='function')opts.signal=AbortSignal.timeout(10000);
+    const res=await fetch(src,opts);
+    if(!res.ok||res.redirected||!/^image\/(webp|jpeg|png)\b/i.test(res.headers.get('Content-Type')||''))throw new Error('No image available');
+    const image=await res.blob();
+    return URL.createObjectURL(image);
+}
+async function showFittings(){
+    if(fittingBusy||fittingUnavailable)return;
+    fittingBusy=true;
+    while(queue.size&&!fittingUnavailable){
+        const card=queue.values().next().value;queue.delete(card);
+        if(!card.isConnected||photosByCard.has(card))continue;
+        const r=fieldIndex.get('field-'+card.dataset.fitting)?.r;
+        if(!r?.art)continue;
+        const frames=[],urls=[];
+        try{
+            for(const [src,w,h,name] of r.art){
+                if(!card.isConnected)break;
+                const local=await fitPhoto(src);urls.push(local);
+                frames.push([local,w,h,name]);
+            }
+            if(!card.isConnected){urls.forEach(url=>URL.revokeObjectURL(url));continue}
+            photosByCard.set(card,urls);
+            updateFitting(card,frames);
+        }catch{
+            urls.forEach(url=>URL.revokeObjectURL(url));
+            fittingUnavailable=true;
+            fittingObserver.disconnect();queue.clear();
+        }
+    }
+    fittingBusy=false;
+}
+const fittingObserver='IntersectionObserver' in window?new IntersectionObserver(entries=>{
+    for(const {target,isIntersecting} of entries){
+        if(isIntersecting)queue.add(target);
+        else queue.delete(target);
+    }
+    showFittings();
+},{rootMargin:'600px 0px'}):null;
+function establishFitting(card,r){
+    if(!r.reserve)return;
+    card.dataset.fitting=r.pin;
+    if(!fittingUnavailable)fittingObserver?.observe(card);
+}
+
+function setPhotoGroup(card,r,frames){
+    const art=frames||r.reserve||r.art;
+    const label=(!frames&&r.reserve)?r.reserveLabel:r.label;
+    card.classList.toggle('written',!art?.length);
+    card.classList.remove('many-views');
+    const heading=card.querySelector('.field-meta b');
+    if(heading)heading.textContent=[...new Set([r.group,label])].join(' · ');
+    if(!art?.length)return;
+    const wrap=node('div','','field-pictures');
+    const shots=art.length>1 && art.every(([,w,h])=>w>600 && w>h);
+    if(shots && art.length>6)card.classList.add('many-views');
+    if(art.length>1)wrap.classList.add(shots?'field-shots':'outfit-parts');
+    for(const [src,w,h,caption] of art){
+        const link=node('a','','field-image');
+        link.setAttribute('aria-label','放大'+r.title);
+        link.href=src.startsWith('blob:')?r.imageCredit:src;
+        link.target='_blank';link.rel='noopener noreferrer';
+        if(w===h && w<=320)link.classList.add('item-thumb');
+        const im=new Image();im.width=w;im.height=h;im.alt=r.title+' · '+(caption||label);
+        im.loading='lazy';im.decoding='async';im.referrerPolicy='no-referrer';im.src=src;
+        link.append(im);
+        if(shots){
+            const frame=node('div','','field-view');
+            frame.append(link);
+            if(caption)frame.append(node('div',caption,'field-tone'));
+            wrap.append(frame);
+        }else wrap.append(link);
+    }
+    card.prepend(wrap);
+}
+function updateFitting(card,frames){
+    const r=fieldIndex.get('field-'+card.dataset.fitting)?.r;
+    if(!r?.reserve)return;
+    card.querySelector(':scope > .field-pictures,:scope > .field-image')?.remove();
+    setPhotoGroup(card,r,frames);
+}
+
+
 function fieldCard(r,chapter){
     const card=node('figure','','field-card');
     card.id='field-'+r.pin;
     const compact=['单品','造型','整套搭配'].includes(r.kind);
-    const textOnly=!r.art;
     if(compact)card.classList.add('product');
-    if(textOnly)card.classList.add('written');
-    if(r.art){
-        const wrap=node('div','','field-pictures');
-        const shots=r.art.length>1 && r.art.every(([,w,h])=>w>600 && w>h);
-        if(shots && r.art.length>6)card.classList.add('many-views');
-        if(r.art.length>1)wrap.classList.add(shots?'field-shots':'outfit-parts');
-        for(const [src,w,h,caption] of r.art){
-            const link=node('a','','field-image');
-            link.setAttribute('aria-label','放大'+r.title);
-            link.href=src;link.target='_blank';link.rel='noopener noreferrer';
-            if(w===h && w<=320)link.classList.add('item-thumb');
-            const im=new Image();im.width=w;im.height=h;im.alt=r.title+' · '+(caption||r.label);
-            im.loading='lazy';im.decoding='async';im.referrerPolicy='no-referrer';im.src=src;
-            link.append(im);
-            if(shots){
-                const frame=node('div','','field-view');
-                frame.append(link);
-                if(caption)frame.append(node('div',caption,'field-tone'));
-                wrap.append(frame);
-            }else wrap.append(link);
-        }
-        card.append(wrap);
-    }
+    establishFitting(card,r);
+    setPhotoGroup(card,r);
+    const label=r.reserve?r.reserveLabel:r.label;
     const cap=node('figcaption','');
     const top=node('div','','field-meta');
-    top.append(node('b',[...new Set([r.group,r.label])].join(' · ')),node('span',r.area+(r.grid && !compact && r.kind!=='车型'?'　'+r.grid:'')));
+    top.append(node('b',[...new Set([r.group,label])].join(' · ')),node('span',r.area+(r.grid && !compact && r.kind!=='车型'?'　'+r.grid:'')));
     cap.append(top,node('h4',r.title));
     if(r.colors?.length){
         const swatches=node('div','','swatches');swatches.setAttribute('aria-hidden','true');
@@ -1153,7 +1229,7 @@ function fieldCard(r,chapter){
     const bar=node('div','','field-links');
     if(r.original || r.imageCredit){
         const refs=node('div','','field-refs');
-        for(const [name,url] of [['看原图 ↗',r.original],['图源 ↗',r.imageCredit]])if(url){
+        for(const [name,url] of [['看原图 ↗',r.original],[r.reserve?'看来源页 ↗':'图源 ↗',r.imageCredit],['备用图 ↗',r.reserveCredit]])if(url){
             const a=node('a',name);a.href=url;a.target='_blank';a.rel='noopener noreferrer';refs.append(a);
         }
         cap.append(refs);
@@ -1180,6 +1256,7 @@ for(const key of ['style','travel','eggs']){
         r.words=fold([r.pin,r.kind,r.group,r.title,r.label,r.look,r.area,r.place,r.how,r.grid,r.alias,r.note].filter(Boolean).join(' '));
         fieldIndex.set('field-'+r.pin,{key,r});
     }
+    for(const [card,name] of fixed)establishFitting(card,fieldIndex.get(name).r);
     function controls(){
         select.replaceChildren(new Option('所有分类',''));
         const options=new Set(rows.filter(r=>!mode||mode===r.kind).map(r=>r.group));
@@ -1197,10 +1274,15 @@ for(const key of ['style','travel','eggs']){
     function show(one=null){
         const words=tokens(input.value);
         const all=!mode&&!select.value&&!words.length&&!one;
+        grid.querySelectorAll('[data-fitting]').forEach(releaseFitting);
         grid.replaceChildren();cursor=0;
         opening.hidden=!all;
         for(const [el,name] of fixed){if(all)el.id=name;else el.removeAttribute('id')}
         shown=one?[one]:rows.filter(r=>all?!r.opening:(!mode||mode===r.kind)&&(!select.value||select.value===r.group)&&words.every(w=>r.words.includes(w)));
+        if(!one && mode==='单品'){
+            const quality=r=>r.reserveLabel==='关联地点'?440:(r.reserve?.[0]?.[1]??(r.reserve?0:r.art?.[0]?.[1]||0));
+            shown.sort((a,b)=>quality(b)-quality(a));
+        }
         count.textContent=all?'':one?'已定位到图鉴条目 · 重置可看全部':shown.length?shown.length.toLocaleString('en-US')+' 张卡片':'没找到。试试英文名、地名，或清除分类。';
         next();
     }
@@ -1257,7 +1339,18 @@ document.addEventListener('click',e=>{
 });
 function fieldFailure(img){
     const link=img.closest('a.field-image');if(!link)return;
-    link.classList.add('failed');link.textContent='暂时无法加载，打开原图 ↗';
+    if(img.src.startsWith('blob:')){
+        const owner=link.closest('[data-fitting]');
+        if(owner){releaseFitting(owner);updateFitting(owner)}
+        return;
+    }
+    const card=link.closest('.field-card');
+    if(card){
+        const key=card.dataset.fitting?'field-'+card.dataset.fitting:card.id;
+        const r=fieldIndex.get(key)?.r;
+        if(r?.source)link.href=r.reserveCredit||r.imageCredit||r.source;
+    }
+    link.classList.add('failed');link.textContent='暂时无法加载，查看来源 ↗';
 }
 document.addEventListener('error',e=>{if(e.target instanceof HTMLImageElement)fieldFailure(e.target)},true);
 for(const im of $$('.field-image img'))if(im.complete&&!im.naturalWidth)fieldFailure(im);

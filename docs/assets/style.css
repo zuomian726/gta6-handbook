@@ -505,3 +505,7 @@ html:not(.enhanced) :where(.tools,.checkbar,button,#section-name,#lookup,.tick){
 .field-card>.field-shots{min-height:0}
 .field-shots>.field-view{min-width:0}
 @media(min-width:800px){.field-grid .many-views{grid-column:1/-1}.field-card.many-views .field-shots{grid-template-columns:repeat(3,minmax(0,1fr))}.many-views .field-view:first-child:nth-last-child(odd){grid-column:auto}}
+.field-card>.field-pictures>.field-image.item-thumb{height:168px;aspect-ratio:auto}
+.field-card>.field-pictures .field-image.item-thumb img{inset:0;margin:auto;max-width:min(100%,160px);max-height:160px}
+.field-card:not(.product)>.outfit-parts .field-image.item-thumb{min-height:154px}
+.field-card.written .field-refs a{color:var(--green)}
