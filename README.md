@@ -1,7 +1,11 @@
 <a href="https://zuomian726.github.io/gta6-handbook/"><img src="docs/assets/handbook.jpg" width="100%" alt="GTA6中文手册 · 打开非官方玩家指南"></a>
 
 <p align="center">
-  <a href="https://zuomian726.github.io/gta6-handbook/"><strong>打开手册</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#story"><strong>主线剧情</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#optional"><strong>支线剧情</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#style"><strong>服装</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#collecting"><strong>道具</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#eggs"><strong>彩蛋</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#travel"><strong>载具</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#atlas"><strong>地图</strong></a>
+  <a href="https://zuomian726.github.io/gta6-handbook/"><img src="docs/assets/entry-handbook.png" width="544" alt="打开 GTA6 中文手册 →"></a>
+</p>
+
+<p align="center">
+  <a href="https://zuomian726.github.io/gta6-handbook/#story"><strong>主线剧情</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#optional"><strong>支线剧情</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#style"><strong>服装</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#collecting"><strong>道具</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#eggs"><strong>彩蛋</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#travel"><strong>载具</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#atlas"><strong>地图</strong></a>
 </p>
 
 <p align="center">
