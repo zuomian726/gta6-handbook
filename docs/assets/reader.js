@@ -65,8 +65,20 @@ function toggleToc(show){
     link.focus({preventScroll:true});link.scrollIntoView({block:'nearest'});
  }else if(tocFocus){tocFocus.focus({preventScroll:true});tocFocus=null}
 }
+// On a long single page, earlier chapters may grow by many screens on rotation.
+// Keep the visible page heading or card below the toolbar, even without native scroll anchoring.
+let readerWidth=innerWidth, readingAnchor=null;
 function track(){
- const top=$('.mast').offsetHeight+Math.min(innerHeight*.2,138);
+ const mast=$('.mast').offsetHeight;
+ if(readerWidth!==innerWidth){
+    readerWidth=innerWidth;
+    const a=readingAnchor;
+    if(!manualMove && a?.el.isConnected && a.el.getClientRects().length){
+        const shift=a.el.getBoundingClientRect().top-mast-a.offset;
+        if(Math.abs(shift)>1)window.scrollBy({top:shift,behavior:'instant'});
+    }
+ }
+ const top=mast+Math.min(innerHeight*.2,138);
  let current='cover';
  for(const section of sections){if(section.getBoundingClientRect().top<=top)current=section.id;else break}
  if(scrollY>=html.scrollHeight-innerHeight-6 && scrollY>300)current='rights';
@@ -82,6 +94,21 @@ function track(){
             if(y<shelf.scrollTop+32 || y>shelf.scrollTop+shelf.clientHeight-70) shelf.scrollTop=Math.max(0,y-shelf.clientHeight*.42);
         }
     }
+ }
+ const chapter=id(current);
+ const bounds=chapter.getBoundingClientRect();
+ if(current==='cover')readingAnchor=null;
+ else if(bounds.top>=0)readingAnchor={el:chapter,offset:bounds.top-mast};
+ else{
+    // Prefer a linked card over its neighbour when a two-column row becomes a single column.
+    const linked=location.hash && id(location.hash.slice(1));
+    const rect=linked && linked.matches('.supply,.field-card') && linked.getBoundingClientRect();
+    const hit=rect && rect.top<=top && rect.bottom>top ? linked :
+        document.elementFromPoint(bounds.left+Math.min(96,bounds.width/2),top);
+    if(chapter.contains(hit)){
+        const el=hit.closest('.supply,.supply-place,.field-card,.step,details,.chapter > *')||hit;
+        readingAnchor={el,offset:el.getBoundingClientRect().top-mast};
+    }else if(!chapter.contains(readingAnchor?.el||null))readingAnchor=null;
  }
  const height=Math.max(1,html.scrollHeight-innerHeight);
  id('progressbar').style.setProperty('--progress',Math.max(0,Math.min(100,scrollY/height*100))+'%');
@@ -167,6 +194,7 @@ function cancelReveal(){
 }
 function reveal(e,flash=false){
  if(!e)return;
+ readingAnchor=null;
  // Only the latest destination may realign the viewport or save a reading position.
  cancelReveal();
  const s=e.closest('.chapter');
