@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <a href="https://zuomian726.github.io/gta6-handbook/#story"><strong>主线剧情</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#optional"><strong>支线剧情</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#style"><strong>服装</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#collecting"><strong>道具</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#eggs"><strong>彩蛋</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#travel"><strong>载具</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#atlas"><strong>地图</strong></a>
+  <a href="https://zuomian726.github.io/gta6-handbook/#story"><strong>主线剧情</strong></a>&ensp;·&ensp;<a href="https://zuomian726.github.io/gta6-handbook/#optional"><strong>支线剧情</strong></a>&ensp;·&ensp;<a href="https://zuomian726.github.io/gta6-handbook/#atlas"><strong>互动地图</strong></a>
 </p>
 
 <p align="center">
-  <a href="https://zuomian726.github.io/gta6-handbook/#style"><img src="docs/assets/entry-style.png" width="24%" alt="服装与造型 · 6,170 条"></a>
-  <a href="https://zuomian726.github.io/gta6-handbook/#collecting"><img src="docs/assets/entry-items.png" width="24%" alt="道具图鉴 · 13 类 · 3,798 个地点"></a>
-  <a href="https://zuomian726.github.io/gta6-handbook/#travel"><img src="docs/assets/entry-travel.png" width="24%" alt="载具图鉴 · 602 款"></a>
-  <a href="https://zuomian726.github.io/gta6-handbook/#eggs"><img src="docs/assets/entry-eggs.png" width="24%" alt="彩蛋图鉴 · 447 条记录"></a>
+  <a href="https://zuomian726.github.io/gta6-handbook/#style"><img src="docs/assets/entry-style.png" width="23%" alt="服装与造型 · 6,170 条"></a>
+  <a href="https://zuomian726.github.io/gta6-handbook/#collecting"><img src="docs/assets/entry-items.png" width="23%" alt="道具图鉴 · 13 类 · 3,798 个地点"></a>
+  <a href="https://zuomian726.github.io/gta6-handbook/#travel"><img src="docs/assets/entry-travel.png" width="23%" alt="载具图鉴 · 602 款"></a>
+  <a href="https://zuomian726.github.io/gta6-handbook/#eggs"><img src="docs/assets/entry-eggs.png" width="23%" alt="彩蛋图鉴 · 447 条记录"></a>
 </p>
 
 **图鉴速查**　[塔顶降落伞](https://zuomian726.github.io/gta6-handbook/#supply-parachute)　·　[渐变训练背心](https://zuomian726.github.io/gta6-handbook/#field-pin-clothing-pickups-078)　·　[暗红色 Emerus](https://zuomian726.github.io/gta6-handbook/#field-pin-standout-vehicle-044)　·　[骑水上摩托的狗](https://zuomian726.github.io/gta6-handbook/#field-pin-easter-egg-096)　·　[回到旧罪恶城的 14 站](https://zuomian726.github.io/gta6-handbook/#portal)
