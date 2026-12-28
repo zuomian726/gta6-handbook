@@ -410,3 +410,37 @@ html:not(.enhanced) :where(.tools,.checkbar,button,#section-name,#lookup,.tick){
 .chapter[tabindex="-1"]:focus,.checkgroup[tabindex="-1"]:focus,.topic[tabindex="-1"]:focus{outline:none}
 #atlas .filterbar{margin-bottom:4px}
 #map-legend{background-color:#10202cde}
+
+.chapter:is(#style,#travel,#eggs) .chapterhead{margin-bottom:14px}
+.chapter:is(#style,#travel,#eggs) .chapterhead p{font-size:.94em;margin-top:9px;line-height:1.7;max-width:49em}
+.folio-nav,.field-meta,.field-end,.field-pin,.folio-nav div{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.folio-nav{border-block:1px solid var(--line);margin:16px 0 20px;flex-wrap:wrap;padding:9px 0}
+.folio-nav b{font-size:1.08em;letter-spacing:.025em;color:var(--ink)}
+.folio-nav i{font:italic bold 1em Georgia,serif;color:var(--red)}
+.folio-nav div{flex-wrap:wrap;justify-content:flex-start;gap:3px 6px}
+.folio-nav a,.field-end a{font-size:.86em;font-weight:600;padding:6px 9px;background:var(--soft);border-radius:6px;text-decoration:none}
+.folio-nav a:last-child{color:var(--red);background:none}
+.folio-nav a:hover,.field-end a:hover,.field-pin:hover{background:var(--lightcoral);color:var(--red)}
+.field-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,253px),1fr));gap:18px 16px;margin:0 0 18px;scroll-margin-top:5px}
+.field-card{display:flex;min-width:0;flex-direction:column;background:var(--paper);border-radius:14px;overflow:hidden;border:1px solid var(--line);font-size:max(15px,.89em);line-height:1.6;break-inside:avoid}
+.field-image{background:var(--soft);aspect-ratio:16 / 9;position:relative}
+.field-image img{height:100%;width:100%;position:absolute;object-fit:contain}
+.field-image .failed{position:absolute;inset:12px;display:flex;align-items:center;justify-content:center;font-size:14px}
+.field-card figcaption{padding:14px 16px 12px;flex:1;overflow-wrap:anywhere}
+.field-meta{font-size:max(12px,.78em);color:var(--sub);margin-bottom:6px;flex-wrap:wrap;gap:3px}
+.field-meta b{color:var(--red);font-weight:680}
+.field-card h4{font-size:1.24em;font-weight:750;line-height:1.3;letter-spacing:-.015em}
+.field-card p{margin:7px 0 0;line-height:1.62}
+.field-card h4+p{color:var(--sub);margin-bottom:12px}
+.field-card strong{color:var(--green);margin-right:.64em;font-size:.9em;white-space:nowrap}
+.field-pin{font-size:.94em;text-decoration:none;min-height:46px;border-top:1px solid var(--line);padding:7px 16px;justify-content:flex-start;font-weight:630}
+.field-pin span{margin-left:auto;font:600 .95em var(--mono)}
+.field-pin svg{width:16px;height:16px}
+.field-credit,.portal-intro p{font-size:.85em;line-height:1.7;color:var(--sub)}
+.portal-intro,.field-end{padding:16px 0 12px}
+.portal-intro p{margin-top:8px}
+.field-end{margin-top:30px;border-top:2px solid var(--ink)}
+@media(min-width:620px){.field-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1270px){.field-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:619px){.folio-nav{gap:4px;margin:12px 0}.folio-nav div{gap:5px}.folio-nav a{padding:5px 8px;font-size:14px}.field-card{font-size:max(16px,.92em)}.field-card figcaption{padding:12px 16px}.field-card p{margin-top:5px}.field-grid{gap:16px;margin-bottom:16px}}
+@media print{.field-card{overflow:visible}.field-pin,.folio-nav{display:none}.field-grid{display:block}.field-card{margin:16px 0}.field-image{max-width:320px}}

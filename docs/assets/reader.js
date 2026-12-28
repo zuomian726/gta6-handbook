@@ -1103,6 +1103,23 @@ function installRouteReader(){
 }
 installRouteReader();
 
+// Do not send any reading state in image requests. Offline copies keep their own pixels.
+for(const shot of $$('.field-image img')){
+    if(shot.getAttribute('src').startsWith('data:'))continue;
+    const url=shot.src, name=url.split('/').pop();
+    const fallback='https://raw.githubusercontent.com/fbritoferreira/gta6/79416f554b6412a4438cdbde24302a6b7cd28945/public/screenshots/'+name;
+    let tried=false;
+    function failed(){
+        if(!tried){tried=true;shot.src=fallback;return}
+        if(!shot.isConnected)return;
+        const link=node('a','图片暂时未载入 · 查看原图 ↗','failed');
+        link.href=url;link.target='_blank';link.rel='noopener noreferrer';
+        shot.replaceWith(link);
+    }
+    shot.addEventListener('error',failed);
+    if(shot.complete && !shot.naturalWidth)failed();
+}
+
 appearance();scoreAll();$$('[data-star]').forEach(setMark);html.classList.add('enhanced');
 if(!/Mac|iPhone|iPad/.test(navigator.platform))$('kbd').textContent='Ctrl K';
 renderResume();

@@ -1,43 +1,39 @@
-# GTA 手册 · GTA 6 中文资料库
+<a href="https://zuomian726.github.io/gta6-handbook/"><img src="docs/assets/handbook.jpg" width="100%" alt="GTA 手册 · GTA 6 非官方中文指南，打开单页手册"></a>
 
-### [打开单页手册，在线阅读 →](https://zuomian726.github.io/gta6-handbook/)
+<p align="center">
+  <a href="https://zuomian726.github.io/gta6-handbook/"><strong>打开手册</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#atlas"><strong>街道地图</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#main-1"><strong>主线攻略</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#controls"><strong>手柄按键</strong></a>
+</p>
 
-[主线攻略](https://zuomian726.github.io/gta6-handbook/#main-1) · [街道地图](https://zuomian726.github.io/gta6-handbook/#atlas) · [服装与造型](https://zuomian726.github.io/gta6-handbook/#style) · [载具与车库](https://zuomian726.github.io/gta6-handbook/#travel) · [彩蛋与奇遇](https://zuomian726.github.io/gta6-handbook/#eggs)
+<p align="center">
+  <a href="https://zuomian726.github.io/gta6-handbook/#style"><img src="docs/assets/entry-style.png" width="32%" alt="服装图鉴 · 32 张"></a>
+  <a href="https://zuomian726.github.io/gta6-handbook/#travel"><img src="docs/assets/entry-travel.png" width="32%" alt="载具图鉴 · 32 张"></a>
+  <a href="https://zuomian726.github.io/gta6-handbook/#eggs"><img src="docs/assets/entry-eggs.png" width="32%" alt="彩蛋图鉴 · 36 张"></a>
+</p>
 
-第一次出海回来，想把进度存到空位？翻到[手动存档](https://zuomian726.github.io/gta6-handbook/#a02)。想出门换衣服？看[车尾换装的按键](https://zuomian726.github.io/gta6-handbook/#a63)。想回旧罪恶城？这里有[玩家记录的四站线索](https://zuomian726.github.io/gta6-handbook/#a84)。
+**图鉴速查**　[渐变训练背心](https://zuomian726.github.io/gta6-handbook/#field-pin-clothing-pickups-078)　·　[暗红色 Emerus](https://zuomian726.github.io/gta6-handbook/#field-pin-standout-vehicle-044)　·　[骑水上摩托的狗](https://zuomian726.github.io/gta6-handbook/#field-pin-easter-egg-096)　·　[回到旧罪恶城的 14 站](https://zuomian726.github.io/gta6-handbook/#portal)
 
-这是一本非官方 GTA 6 中文手册，资料整理至 2026 年 12 月 27 日。任务名和攻略直接显示，含剧透。书签、打卡和进度留在浏览器里，可以从阅读设置备份。
+100 张游戏截图，图下写着地点、拿法或触发条件。按「在地图上看」就能定位。遇到剧情分支或限时物品，建议先留个存档。
 
-> 本手册所用的游戏资料均收集自公开网络，相关权利归原作者及各权利人所有。如有侵权，请[联系我删除](https://github.com/zuomian726/gta6-handbook/issues/new?template=rights.md)，我会尽快核实处理。详见[资料来源与权利声明](NOTICE.md)。
+| 正在玩到哪儿 | 直接翻到 |
+| :--- | :--- |
+| 刚到伦托岛 | [第一份存档](https://zuomian726.github.io/gta6-handbook/#a02) · [第一章的旧货摊](https://zuomian726.github.io/gta6-handbook/#field-pin-clothing-pickups-002) · [车边换装](https://zuomian726.github.io/gta6-handbook/#a63) |
+| 跟着剧情走 | [五章主线](https://zuomian726.github.io/gta6-handbook/#story) · [支线和易漏事项](https://zuomian726.github.io/gta6-handbook/#optional) · [人物关系](https://zuomian726.github.io/gta6-handbook/#cast) |
+| 想四处逛逛 | [六大地区](https://zuomian726.github.io/gta6-handbook/#land) · [七条探索路线](https://zuomian726.github.io/gta6-handbook/#walks) · [修车和登记](https://zuomian726.github.io/gta6-handbook/#a67) |
+| 还差几个没收齐 | [收集攻略](https://zuomian726.github.io/gta6-handbook/#collecting) · [100% 完成度](https://zuomian726.github.io/gta6-handbook/#progress) · [奖杯与成就](https://zuomian726.github.io/gta6-handbook/#achievements) |
 
-## 快速查阅
+任务与彩蛋含剧透。书签和勾选进度保存在当前浏览器。社区点位记录的是玩家遇见它们的地方，车辆和随机事件可能暂时没出现。
 
-| 想查什么 | 内容 |
-| --- | --- |
-| [开局与常见问题](Guides.md) | 84 篇，含服装搭配、车辆登记、街头彩蛋和收集攻略 |
-| [手柄按键](Buttons.md) | 54 个操作，PS5 与 Xbox 对照 |
-| [主线](Missions.md) · [支线](Sides.md) | 5 章 91 条主线、38 条可选内容和人物线，默认显示，可按章收起 |
-| [完成度](Goals.md) · [奖杯与成就](Trophies.md) | 35 项统计目标、55 个成就条件和 Xbox 分值 |
-| [地区](Regions.md) · [人物](People.md) | 6 大地区、8 组人物关系 |
-| [探索路线](Trails.md) | 7 条短途建议，38 站，含网格、地点编号和分段提示 |
-| [地点数据与许可](Locations.md) | 54 类 11,099 个社区点位、中文分类与附近参照 |
-| [官方高清图源](Media.md) | 39 张发售图集优先，其余 162 张截图与 28 项美术作品 |
-| [参考来源](Sources.md) · [GitHub 项目](GitHub.md) | 110 条官网、支持与攻略链接，146 个相关仓库 |
+<details>
+<summary><b>查原始资料、来源和数据</b></summary>
 
-## 关于任务顺序和计数
+- [攻略](Guides.md) · [按键](Buttons.md) · [主线](Missions.md) · [支线](Sides.md) · [完成度](Goals.md) · [奖杯](Trophies.md)
+- [地区](Regions.md) · [人物](People.md) · [探索路线](Trails.md) · [地点和许可](Locations.md) · [图鉴索引](data/FieldGuide.json)
+- [官方图源](Media.md) · [参考资料](Sources.md) · [GitHub 项目](GitHub.md) · [结构化数据](data)
 
-五章主线按常见顺序排列，游戏里可能先接到另一关。两条比利分支归在支线，所以游戏回顾有时比这里多两条。中文任务名是速查短名，对照游戏请看英文。
+</details>
 
-地图收录的是玩家见过东西的位置。同一张卡可能标着好几个拾取点。收集还差几件，看游戏图鉴最清楚。路线和触发条件尚未逐一实机验证。
+---
 
-## 结构化资料
+地图数据和图鉴截图来自 [Open GTA 6 Map (fbritoferreira)](https://github.com/fbritoferreira/gta6)。地图数据依 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 筛选、改编并补充中文说明。游戏画面通过外链显示，权利归相应权利人。
 
-[data](data) 提供 JSON 数据，[GitHub 清单](data/GitHub.csv) 与[图库清单](data/Media.csv) 可直接用表格软件打开。数据中的 sources 对应 [Sources.json](data/Sources.json)。地点与分区采用独立的上游许可。
-
-## 来源与权利
-
-[Rockstar 发售公告](https://www.rockstargames.com/zh/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available) · [官方截图](https://www.rockstargames.com/VI/media/screenshots) · [素材使用说明](https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material)
-
-Map data from [Open GTA 6 Map (fbritoferreira)](https://github.com/fbritoferreira/gta6), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 数据已筛选、改编与补充中文提示，详见[署名与修改说明](Locations.md)。
-
-Grand Theft Auto、Rockstar Games 等名称及相关游戏素材归各自权利人。资料库不代表其官方立场。未镜像游戏画面、音乐、原始地图或第三方代码。
+《GTA 手册》由玩家独立整理，资料均来自公开网络。如有侵权，请[联系我删除](https://github.com/zuomian726/gta6-handbook/issues/new?template=rights.md)。[权利声明](NOTICE.md) · [纠错和补充](https://github.com/zuomian726/gta6-handbook/issues)

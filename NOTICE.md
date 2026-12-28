@@ -6,6 +6,8 @@
 
 本项目由玩家独立整理，与 Rockstar Games、Take-Two Interactive 及相关权利人没有隶属、合作或授权背书关系。游戏名称、商标、图片、视频及其他第三方内容的权利归各自权利人所有。图源索引链接至官方网页或图片资源，收录链接不代表拥有相关作品的再发行权。
 
+服装、载具、彩蛋图鉴通过 [Open GTA 6 Map](https://github.com/fbritoferreira/gta6) 提供的截图地址显示游戏画面。浏览器在翻阅时向图源请求图片，必要时回退到同项目的 GitHub 原文件。图片版权归 Rockstar Games、Take-Two Interactive 及相应权利人所有。地图数据的开放许可不授予第三方游戏素材的再发行权。旧罪恶城路线另参考 [VGC 攻略](https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/)。
+
 地点数据使用 Open GTA 6 Map 的社区资料，保留[署名、修改说明](Locations.md)与[原许可](data/MapLicense.txt)。这些数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提供，其余内容适用各自的许可和权利范围。
 
 ## 如有侵权，请联系我删除
