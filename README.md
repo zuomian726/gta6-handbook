@@ -1,16 +1,17 @@
-<a href="https://zuomian726.github.io/gta6-handbook/"><img src="docs/assets/handbook.jpg" width="100%" alt="GTA 手册 · GTA 6 非官方中文指南，打开单页手册"></a>
+<a href="https://zuomian726.github.io/gta6-handbook/"><img src="docs/assets/handbook.jpg" width="100%" alt="GTA6中文手册 · 打开非官方玩家指南"></a>
 
 <p align="center">
   <a href="https://zuomian726.github.io/gta6-handbook/"><strong>打开手册</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#story"><strong>主线剧情</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#optional"><strong>支线剧情</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#style"><strong>服装</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#collecting"><strong>道具</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#eggs"><strong>彩蛋</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#travel"><strong>载具</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#atlas"><strong>地图</strong></a>
 </p>
 
 <p align="center">
-  <a href="https://zuomian726.github.io/gta6-handbook/#style"><img src="docs/assets/entry-style.png" width="32%" alt="服装与造型 · 6,170 条"></a>
-  <a href="https://zuomian726.github.io/gta6-handbook/#travel"><img src="docs/assets/entry-travel.png" width="32%" alt="载具图鉴 · 602 款"></a>
-  <a href="https://zuomian726.github.io/gta6-handbook/#eggs"><img src="docs/assets/entry-eggs.png" width="32%" alt="彩蛋图鉴 · 447 条记录"></a>
+  <a href="https://zuomian726.github.io/gta6-handbook/#style"><img src="docs/assets/entry-style.png" width="24%" alt="服装与造型 · 6,170 条"></a>
+  <a href="https://zuomian726.github.io/gta6-handbook/#collecting"><img src="docs/assets/entry-items.png" width="24%" alt="道具图鉴 · 13 类 · 3,798 个地点"></a>
+  <a href="https://zuomian726.github.io/gta6-handbook/#travel"><img src="docs/assets/entry-travel.png" width="24%" alt="载具图鉴 · 602 款"></a>
+  <a href="https://zuomian726.github.io/gta6-handbook/#eggs"><img src="docs/assets/entry-eggs.png" width="24%" alt="彩蛋图鉴 · 447 条记录"></a>
 </p>
 
-**图鉴速查**　[渐变训练背心](https://zuomian726.github.io/gta6-handbook/#field-pin-clothing-pickups-078)　·　[暗红色 Emerus](https://zuomian726.github.io/gta6-handbook/#field-pin-standout-vehicle-044)　·　[骑水上摩托的狗](https://zuomian726.github.io/gta6-handbook/#field-pin-easter-egg-096)　·　[回到旧罪恶城的 14 站](https://zuomian726.github.io/gta6-handbook/#portal)
+**图鉴速查**　[塔顶降落伞](https://zuomian726.github.io/gta6-handbook/#supply-parachute)　·　[渐变训练背心](https://zuomian726.github.io/gta6-handbook/#field-pin-clothing-pickups-078)　·　[暗红色 Emerus](https://zuomian726.github.io/gta6-handbook/#field-pin-standout-vehicle-044)　·　[骑水上摩托的狗](https://zuomian726.github.io/gta6-handbook/#field-pin-easter-egg-096)　·　[回到旧罪恶城的 14 站](https://zuomian726.github.io/gta6-handbook/#portal)
 
 | 想找什么 | 从这里翻 |
 | --- | --- |
@@ -18,6 +19,8 @@
 | 护甲和伞包在哪儿 | [13 类道具](https://zuomian726.github.io/gta6-handbook/#collecting) · [护甲](https://zuomian726.github.io/gta6-handbook/#supply-armor) · [潜水装备](https://zuomian726.github.io/gta6-handbook/#supply-scuba) · [降落伞](https://zuomian726.github.io/gta6-handbook/#supply-parachute) |
 | 想开哪一款 | [602 款载具](https://zuomian726.github.io/gta6-handbook/#models) · [特殊涂装](https://zuomian726.github.io/gta6-handbook/#liveries) · [车库与登记](https://zuomian726.github.io/gta6-handbook/#travel-tips) |
 | 去哪儿碰运气 | [355 条彩蛋线索](https://zuomian726.github.io/gta6-handbook/#eggs) · [78 个手机扫描点](https://zuomian726.github.io/gta6-handbook/#scans) · [旧罪恶城 14 站](https://zuomian726.github.io/gta6-handbook/#portal) |
+
+道具按随身装备、物资与补给、收藏品分组。图注会分清物品外观和实际拾取点。输入物品名、地名或地图格号可以缩小范围。
 
 衣服按角色和款式排在一起，试穿图下写着配色和售价。图源暂时不可用时会显示款式示意或来源页。找车可以搜中英文车名，再看地图上的车位。6,170 条服装与造型记录包含发型、纹身和不同配色。
 
@@ -43,4 +46,4 @@
 
 地图资料来自 [Open GTA 6 Map (fbritoferreira)](https://github.com/fbritoferreira/gta6)。地图数据依 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 筛选、改编并补充中文说明。中文款名与试穿截图参考 [安稳 GTA 数据库](https://www.antwen.cn/gta6/clothing)。单品与配色参考 [Kerosene](https://kerosene.gg/research/database/wardrobe/) 和 [GTA Jim](https://gtajim.com/wardrobe/)，车型与场景参考 [MyGTAmap](https://mygtamap.com/vehicles/) 和 [GTABase](https://www.gtabase.com/gta-6/map/)。游戏画面通过外链显示，权利归相应权利人。
 
-《GTA 手册》由玩家独立整理，资料均来自公开网络。如有侵权，请[联系我删除](https://github.com/zuomian726/gta6-handbook/issues/new?template=rights.md)。[权利声明](NOTICE.md) · [纠错和补充](https://github.com/zuomian726/gta6-handbook/issues)
+《GTA6中文手册》由玩家独立整理，资料均来自公开网络。如有侵权，请[联系我删除](https://github.com/zuomian726/gta6-handbook/issues/new?template=rights.md)。[权利声明](NOTICE.md) · [纠错和补充](https://github.com/zuomian726/gta6-handbook/issues)

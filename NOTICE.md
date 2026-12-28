@@ -12,6 +12,8 @@
 
 机场线参考 [Ragerly](https://ragerly.com/en/gta-vi/guides/airport-terminal-airport-village-and-salton-on-airmule) 与 [That’s GTA](https://www.thatsgta.com/database/vehicles/vcia-metromule/)，充气火烈鸟参考 [GTA VI Cheats & Guides](https://gta6-japan.com/en/tips/ride-inflatable-floats/)。实景和线索还参考 [GTABase](https://www.gtabase.com/gta-6/map/) 与 [MyGTAmap 彩蛋地图](https://mygtamap.com/map/easter-eggs/)。
 
+道具按游戏地图的地点编号或同类道具的坐标核对配图。物品外观图用来辨认装备，地点与获得方法另列在图下。来源包括 [Open GTA 6 Map](https://github.com/fbritoferreira/gta6)、[MyGTAmap](https://mygtamap.com/)、[RaidDex 防弹衣](https://raiddex.com/en/gta-6/guides/body-armor)、[GTA6Guide66 降落伞](https://gta6guide66.com/parachute/) 和 [GTA6Data 潜水装备](https://gta6data.com/gta-6-clovis-way-scuba-gear-garage-location/)。每张图下的图注可以回到资料页。
+
 网页翻阅时浏览器会直接请求图源，未在仓库内存放这些游戏图片。点位、型号和奖励条件可能随游戏版本变化。GTABase 的图片只提供普通链接。试穿图加载失败时，网页会改用同款商品图或保留来源页。请以游戏里的颜色和标价为准。其他图源包括 [TechWiser](https://techwiser.com/gta-6-secret-clothing-items/)、[GTA 6 Japan](https://gta6-japan.com/en/)、[Chat Exploded](https://chatexploded.com/locations/hidden-clothing-stores/)、[Neon Atlas](https://neonatlasguide.com/guides/gta-6-secret-outfits/) 与 [GTA6DATA](https://gta6data.com/)。图鉴的 source 和 imageCredit 分别记录资料、配图的源页面。图片版权归 Rockstar Games、Take-Two Interactive 及相应权利人所有。地图数据的开放许可不授予第三方游戏素材的再发行权。旧罪恶城路线另参考 [VGC 攻略](https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/)。
 
 地点数据使用 Open GTA 6 Map 的社区资料，保留[署名、修改说明](Locations.md)与[原许可](data/MapLicense.txt)。这些数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提供，其余内容适用各自的许可和权利范围。

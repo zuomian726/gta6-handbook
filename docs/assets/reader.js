@@ -1361,6 +1361,23 @@ for(const im of $$('.field-image img'))if(im.complete&&!im.naturalWidth)fieldFai
 
 // Reuse the map index. Group ids and examples come from the same data as the app.
 const supplies=id('items'), supplyInput=id('item-search'), supplyCards=$('.supply-cards',supplies);
+const pickupData=JSON.parse(id('pickup-data').textContent);
+function showPickupImages(card,title,imgs){
+ if(!imgs.length)return;
+ const pictures=node('div','','supply-art'+(imgs.length>1?' duo':''));
+ const credits=node('div','','supply-credit');
+ for(const [url,w,h,tag,source] of imgs){
+    const link=node('a','','field-image');
+    link.href=source;link.rel='noopener noreferrer';link.target='_blank';
+    const im=new Image();
+    im.alt=title+' · '+tag;im.width=w;im.height=h;
+    im.loading='lazy';im.decoding='async';im.referrerPolicy='no-referrer';
+    link.setAttribute('aria-label','放大'+im.alt);
+    link.append(im);pictures.append(link);im.src=url;
+    const c=node('a',tag+' ↗');c.href=source;c.target='_blank';c.rel='noopener noreferrer';credits.append(c);
+ }
+ card.append(pictures,credits);
+}
 const inventory=$$('.supply',supplies).map(el=>({
  el,title:el.dataset.title,kind:el.dataset.kindFilter,filter:fold(el.dataset.filter)
 }));
@@ -1379,15 +1396,15 @@ function showSupplies(){
  supplyList.replaceChildren();
  if(!supplyResults.length)supplyList.append(node('p','没找到这个地点。试试只输入地名或地图格号。'));
  for(const [i,group] of supplyResults.slice(0,supplyLimit)){
-    const [key,,,name,,,cell,,cue,near,,detail]=data[i];
+    const [key,,region,original,,,cell]=data[i];
+    const [name,where,how,images]=pickupData[key];
     const card=node('div','','supply-place');
-    card.append(node('strong',group.title+' · '+(areaOptions[data[i][2]]||data[i][2])+' · '+cell),node('h4',name));
-    if(near)card.append(node('p',near));
-    if(key===group.el.dataset.alias)card.append(node('p',$('p',group.el).textContent));
-    else {
-        if(cue)card.append(node('p',cue,'muted'));
-        if(detail)card.append(node('p',detail,'muted'));
-    }
+    card.dataset.pickup=key;
+    const bar=node('div','','supply-label');
+    bar.append(node('h4',group.title),node('small',cell));card.append(bar);
+    showPickupImages(card,name,images);
+    if(name!==group.title)card.append(node('b',name,'supply-name'));
+    card.append(node('strong',(areaOptions[region]||region)+' · '+cell+(where?'　/　'+where:'')),node('p',how));
     const link=node('a','在地图上查看 →');link.href='#atlas';link.dataset.pin=key;
     link.setAttribute('aria-label','在地图上查看 '+name+' '+cell);
     card.append(link);supplyList.append(card);
@@ -1408,10 +1425,14 @@ async function filterSupplies(){
  }
  if(!indexedSupplies)indexedSupplies=data.flatMap((row,i)=>{
     const group=inventory.find(g=>row[1]===g.kind&&(!g.filter||[row[0],row[3],row[7]].some(v=>fold(v).includes(g.filter))));
-    return group?[[i,group]]:[];
+    if(!group)return [];
+    const k=row[0], info=pickupData[k];
+    const rank=k===group.el.dataset.alias?0:info[3].length?1:2;
+    return [[i,group,fold(info.slice(0,3).join(' ')),rank]];
  });
- supplyResults=indexedSupplies.filter(([i,g])=>(!supplyGroup||g===supplyGroup) &&
-   matchesPin(i,words.filter(w=>!fold(g.title).includes(w))));
+ supplyResults=indexedSupplies.filter(([i,g,terms])=>(!supplyGroup||g===supplyGroup) &&
+   words.every(w=>fold(g.title).includes(w)||matchesPin(i,[w])||(!/^[a-j](?:[1-9]|1[0-2])$/.test(w)&&terms.includes(w))))
+   .sort((a,b)=>a[3]-b[3]);
  supplyCards.hidden=true;showSupplies();
 }
 $('.supply-tools',supplies).hidden=false;
@@ -1420,7 +1441,7 @@ supplyInput.addEventListener('input',filterSupplies);
 supplyMore.addEventListener('click',()=>{
  const first=supplyLimit;
  supplyLimit+=12;showSupplies();
- $('a',supplyList.children[first])?.focus({preventScroll:true});
+ $('a[data-pin]',supplyList.children[first])?.focus({preventScroll:true});
 });
 for(const g of inventory){
  const all=$('[data-kind]',g.el);
