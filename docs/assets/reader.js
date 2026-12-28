@@ -60,7 +60,8 @@ function toggleToc(show){
  for(const item of [$('.mast'),$('#pages'),$('#totop')])item.inert=show;
  if(show){
     tocFocus=document.activeElement;
-    const link=$('a[aria-current=true]',shelf) || $('a',shelf);
+    const link=$('a.primary-topic[aria-current=true]',shelf) || $('a.primary-topic',shelf);
+    shelf.scrollTop=0;
     link.focus({preventScroll:true});link.scrollIntoView({block:'nearest'});
  }else if(tocFocus){tocFocus.focus({preventScroll:true});tocFocus=null}
 }
@@ -75,7 +76,8 @@ function track(){
     id('section-name').textContent=listNames[active];
     for(const a of navigation){
         a.setAttribute('aria-current',String(a.dataset.chapter===active));
-        if(a.dataset.chapter===active && innerWidth>930){
+        if(active==='cover' && innerWidth>930) shelf.scrollTop=0;
+        else if(a.dataset.chapter===active && innerWidth>930){
             const y=a.offsetTop;
             if(y<shelf.scrollTop+32 || y>shelf.scrollTop+shelf.clientHeight-70) shelf.scrollTop=Math.max(0,y-shelf.clientHeight*.42);
         }
@@ -302,6 +304,7 @@ function focusPassage(el){
 async function follow(target,update=true,keyboard=false){
  const token=++moveToken;
  let name=prepareField(unpack(target.slice(1))),point=name.startsWith('pin-'),filteredAtlas=name.startsWith('atlas?');
+ if(name==='collecting'||name.startsWith('supply-'))resetSupplies();
  const entry=id(name);
  if(!point && !filteredAtlas && !entry)return;
  if(entry && !point && !entry.closest('main'))return;
@@ -1355,6 +1358,79 @@ function fieldFailure(img){
 document.addEventListener('error',e=>{if(e.target instanceof HTMLImageElement)fieldFailure(e.target)},true);
 for(const im of $$('.field-image img'))if(im.complete&&!im.naturalWidth)fieldFailure(im);
 
+
+// Reuse the map index. Group ids and examples come from the same data as the app.
+const supplies=id('items'), supplyInput=id('item-search'), supplyCards=$('.supply-cards',supplies);
+const inventory=$$('.supply',supplies).map(el=>({
+ el,title:el.dataset.title,kind:el.dataset.kindFilter,filter:fold(el.dataset.filter)
+}));
+let supplyGroup=null, supplyResults=[], supplyLimit=12, supplyToken=0, indexedSupplies;
+const supplyList=id('item-list'), supplyCount=id('item-count'), supplyMore=id('item-more');
+function resetSupplies(){
+ ++supplyToken;
+ supplyGroup=null;supplyInput.value='';supplyLimit=12;supplyResults=[];
+ supplyList.replaceChildren();supplyList.hidden=supplyCount.hidden=supplyMore.hidden=true;
+ supplyCards.hidden=false;
+}
+function showSupplies(){
+ const groupName=supplyGroup?.title||'道具';
+ supplyCount.textContent=groupName+' · '+supplyResults.length.toLocaleString('en-US')+' 处';
+ supplyCount.hidden=false;supplyList.hidden=false;
+ supplyList.replaceChildren();
+ if(!supplyResults.length)supplyList.append(node('p','没找到这个地点。试试只输入地名或地图格号。'));
+ for(const [i,group] of supplyResults.slice(0,supplyLimit)){
+    const [key,,,name,,,cell,,cue,near,,detail]=data[i];
+    const card=node('div','','supply-place');
+    card.append(node('strong',group.title+' · '+(areaOptions[data[i][2]]||data[i][2])+' · '+cell),node('h4',name));
+    if(near)card.append(node('p',near));
+    if(key===group.el.dataset.alias)card.append(node('p',$('p',group.el).textContent));
+    else {
+        if(cue)card.append(node('p',cue,'muted'));
+        if(detail)card.append(node('p',detail,'muted'));
+    }
+    const link=node('a','在地图上查看 →');link.href='#atlas';link.dataset.pin=key;
+    link.setAttribute('aria-label','在地图上查看 '+name+' '+cell);
+    card.append(link);supplyList.append(card);
+ }
+ supplyMore.hidden=supplyLimit>=supplyResults.length;
+ if(!supplyMore.hidden)supplyMore.textContent='再显示 '+Math.min(12,supplyResults.length-supplyLimit)+' 处';
+}
+async function filterSupplies(){
+ const words=tokens(supplyInput.value.trim());
+ if(!supplyGroup&&!words.length){resetSupplies();return}
+ const token=++supplyToken;
+ supplyLimit=12;
+ const loaded=await loadPlaces();
+ if(token!==supplyToken)return;
+ if(!loaded){
+    supplyCount.textContent='暂时无法加载地图。下方仍可查看各类道具的示例地点。';
+    supplyCount.hidden=false;supplyCards.hidden=false;return;
+ }
+ if(!indexedSupplies)indexedSupplies=data.flatMap((row,i)=>{
+    const group=inventory.find(g=>row[1]===g.kind&&(!g.filter||[row[0],row[3],row[7]].some(v=>fold(v).includes(g.filter))));
+    return group?[[i,group]]:[];
+ });
+ supplyResults=indexedSupplies.filter(([i,g])=>(!supplyGroup||g===supplyGroup) &&
+   matchesPin(i,words.filter(w=>!fold(g.title).includes(w))));
+ supplyCards.hidden=true;showSupplies();
+}
+$('.supply-tools',supplies).hidden=false;
+id('item-reset').addEventListener('click',()=>{resetSupplies();supplyInput.focus({preventScroll:true})});
+supplyInput.addEventListener('input',filterSupplies);
+supplyMore.addEventListener('click',()=>{
+ const first=supplyLimit;
+ supplyLimit+=12;showSupplies();
+ $('a',supplyList.children[first])?.focus({preventScroll:true});
+});
+for(const g of inventory){
+ const all=$('[data-kind]',g.el);
+ all.addEventListener('click',event=>{
+    if(event.metaKey||event.shiftKey||event.ctrlKey||event.altKey)return;
+    event.preventDefault();event.stopPropagation();
+    supplyGroup=g;supplyInput.value='';
+    filterSupplies();reveal(supplies);supplyInput.focus({preventScroll:true});
+ });
+}
 
 appearance();scoreAll();$$('[data-star]').forEach(setMark);html.classList.add('enhanced');
 if(!/Mac|iPhone|iPad/.test(navigator.platform))$('kbd').textContent='Ctrl K';

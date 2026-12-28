@@ -1,7 +1,7 @@
 <a href="https://zuomian726.github.io/gta6-handbook/"><img src="docs/assets/handbook.jpg" width="100%" alt="GTA 手册 · GTA 6 非官方中文指南，打开单页手册"></a>
 
 <p align="center">
-  <a href="https://zuomian726.github.io/gta6-handbook/"><strong>打开手册</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#atlas"><strong>街道地图</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#main-1"><strong>主线攻略</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#controls"><strong>手柄按键</strong></a>
+  <a href="https://zuomian726.github.io/gta6-handbook/"><strong>打开手册</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#story"><strong>主线剧情</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#optional"><strong>支线剧情</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#style"><strong>服装</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#collecting"><strong>道具</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#eggs"><strong>彩蛋</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#travel"><strong>载具</strong></a> · <a href="https://zuomian726.github.io/gta6-handbook/#atlas"><strong>地图</strong></a>
 </p>
 
 <p align="center">
@@ -15,6 +15,7 @@
 | 想找什么 | 从这里翻 |
 | --- | --- |
 | 衣服去哪儿买 | [单品和配色](https://zuomian726.github.io/gta6-handbook/#wardrobe) · [112 套穿搭](https://zuomian726.github.io/gta6-handbook/#outfits) · [发型与纹身](https://zuomian726.github.io/gta6-handbook/#makeovers) |
+| 护甲和伞包在哪儿 | [13 类道具](https://zuomian726.github.io/gta6-handbook/#collecting) · [护甲](https://zuomian726.github.io/gta6-handbook/#supply-armor) · [潜水装备](https://zuomian726.github.io/gta6-handbook/#supply-scuba) · [降落伞](https://zuomian726.github.io/gta6-handbook/#supply-parachute) |
 | 想开哪一款 | [602 款载具](https://zuomian726.github.io/gta6-handbook/#models) · [特殊涂装](https://zuomian726.github.io/gta6-handbook/#liveries) · [车库与登记](https://zuomian726.github.io/gta6-handbook/#travel-tips) |
 | 去哪儿碰运气 | [355 条彩蛋线索](https://zuomian726.github.io/gta6-handbook/#eggs) · [78 个手机扫描点](https://zuomian726.github.io/gta6-handbook/#scans) · [旧罪恶城 14 站](https://zuomian726.github.io/gta6-handbook/#portal) |
 
@@ -23,7 +24,7 @@
 | 正在玩到哪儿 | 直接翻到 |
 | :--- | :--- |
 | 刚到伦托岛 | [第一份存档](https://zuomian726.github.io/gta6-handbook/#a02) · [第一章的旧货摊](https://zuomian726.github.io/gta6-handbook/#field-pin-clothing-pickups-002) · [车边换装](https://zuomian726.github.io/gta6-handbook/#a63) |
-| 跟着剧情走 | [五章主线](https://zuomian726.github.io/gta6-handbook/#story) · [支线和易漏事项](https://zuomian726.github.io/gta6-handbook/#optional) · [人物关系](https://zuomian726.github.io/gta6-handbook/#cast) |
+| 跟着剧情走 | [主线 5 章 91 关](https://zuomian726.github.io/gta6-handbook/#story) · [支线 37 条](https://zuomian726.github.io/gta6-handbook/#optional) · [终极版另有「怀曼的车单」](https://zuomian726.github.io/gta6-handbook/#s20) · [人物关系](https://zuomian726.github.io/gta6-handbook/#cast) |
 | 想四处逛逛 | [六大地区](https://zuomian726.github.io/gta6-handbook/#land) · [七条探索路线](https://zuomian726.github.io/gta6-handbook/#walks) · [修车和登记](https://zuomian726.github.io/gta6-handbook/#a67) |
 | 还差几个没收齐 | [收集攻略](https://zuomian726.github.io/gta6-handbook/#collecting) · [100% 完成度](https://zuomian726.github.io/gta6-handbook/#progress) · [奖杯与成就](https://zuomian726.github.io/gta6-handbook/#achievements) |
 
