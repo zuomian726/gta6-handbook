@@ -10,7 +10,7 @@ Map data from [Open GTA 6 Map (fbritoferreira)](https://github.com/fbritoferreir
 
 ## 使用方式
 
-下载 [Pins.json](data/Pins.json) 后，按稳定编号 id 或地点英文名 name 搜索。kind 对应 [分类](data/Categories.json)。x 向右增加，y 向下增加，1 单位约 32 米。换算游戏坐标时使用 X = 32x − 16384、Y = 16384 − 32y。手册网格从 (150, 200) 开始，每格边长 50，列 A–J、行 1–12。坐标为游戏世界内的参考值。
+在 [Pins.json](data/Pins.json) 中按稳定编号 id 或地点英文名 name 搜索。kind 对应 [分类](data/Categories.json)。x 向右增加，y 向下增加，1 单位约 32 米。换算游戏坐标时使用 X = 32x − 16384、Y = 16384 − 32y。手册网格从 (150, 200) 开始，每格边长 50，列 A–J、行 1–12。坐标为游戏世界内的参考值。
 
 area 缺失时按邻近区域锚点补全，near 是相对社区地标的估算方位。cue 从社区原文提取中文检索词，detail 保留可用的原说明。zones 表示可能范围。ultimate 标记仅指上游已知的终极版独有记录。部分地名为便于搜索的译名。
 
@@ -18,7 +18,7 @@ area 缺失时按邻近区域锚点补全，near 是相对社区地标的估算�
 
 在[地点索引](https://zuomian726.github.io/gta6-handbook/#atlas)展开“按线索查找”，或直接查看[收藏卡与屋顶](https://zuomian726.github.io/gta6-handbook/#atlas?kind=card&q=屋顶)、[书刊与货架](https://zuomian726.github.io/gta6-handbook/#atlas?kind=magazine&q=货架)、[水下金币](https://zuomian726.github.io/gta6-handbook/#atlas?kind=doubloon&q=水下)、[前空翻挑战](https://zuomian726.github.io/gta6-handbook/#atlas?kind=stunt&q=前空翻)。
 
-原始数据经过字段筛选、地点编号加前缀、取整、分组、补充中文分类及地标提示。去掉截图路径、现实地址和标志，未使用游戏地图底图、官方路网描图或游戏截图。社区坐标可能有重复候选、缺漏或随机刷新的情况。收集计数以游戏为准。
+原始数据经过字段筛选、地点编号加前缀、取整、分组、补充中文分类及地标提示。去掉截图路径、现实地址和标志，网页按同一上游的 [海岸线、地表、道路、铁路和路号](https://github.com/fbritoferreira/gta6/tree/79416f554b6412a4438cdbde24302a6b7cd28945/public/data)重新绘制。上游依据游戏和可打印地图标绘，本站简化坐标、分组压缩并调整图层样式，改编数据继续按 CC BY 4.0 署名。未使用原图瓦片或游戏截图。社区坐标可能有重复候选、缺漏或随机刷新的情况。收集计数以游戏为准。
 
 查找定点跳伞时，请在 basejump 类中按 type 区分 25 个挑战与 61 条降落伞拾取记录。冥想地点也可能对应两个角色的独立进度。具体目标见[完成度](Goals.md)。
 

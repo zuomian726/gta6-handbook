@@ -5,7 +5,7 @@
   "group": "第 1 章",
   "title": "雪莉的朗姆酒",
   "english": "Get Shirley’s Rum",
-  "body": "在杰森家旁边找邻居。这是两件跑腿的第一件，第一章结束前先处理。",
+  "body": "雪莉就住杰森家隔壁。替她跑的第一趟是买朗姆酒，第一章离开礁岛前记得送过去。",
   "map": "shop",
   "art": "keys",
   "sources": [
@@ -24,7 +24,7 @@
   "group": "第 1 章",
   "title": "雪莉的踏板车",
   "english": "Steal the Scooter",
-  "body": "交付朗姆酒后继续找雪莉。若任务还没出现，先看手机和附近地图图标。",
+  "body": "送完朗姆酒，再去隔壁找雪莉。她还没出来的话，翻翻手机，看看家附近有没有新的任务图标。",
   "map": "vehicle",
   "art": "keys",
   "sources": [
@@ -43,7 +43,7 @@
   "group": "第 1 章",
   "title": "把采购送回家",
   "english": "Groceries",
-  "body": "客厅整理相关剧情后，采购和送回是两个进度提示，回到住处再勾选。",
+  "body": "收拾完客厅才能接。买完东西只完成了一半，得把采购的东西送回家。",
   "map": "shop",
   "art": "keys",
   "sources": [
@@ -61,7 +61,7 @@
   "group": "第 1 章",
   "title": "一束花",
   "english": "Buy Flowers",
-  "body": "接人前的可选准备。按地图提示选好礼物，确认扣款和任务更新。",
+  "body": "去接露西娅的路上可以买束花。地图会标出卖花的地方，这一步可以跳过。",
   "map": "shop",
   "art": "keys",
   "sources": [
@@ -79,7 +79,7 @@
   "group": "第 1 章",
   "title": "露西娅的项链",
   "english": "Buy Lucia a Necklace",
-  "body": "在伦托岛的 The Siren’s Chest 查看礼物选项。资金有限时，先保留推进剧情所需的预算。",
+  "body": "项链在伦托岛的 The Siren’s Chest。手头紧可以跳过这件礼物，留钱办正事。",
   "map": "shop",
   "art": "keys",
   "sources": [
@@ -97,7 +97,7 @@
   "group": "第 1 章",
   "title": "换个发型",
   "english": "Get the Chop",
-  "body": "接露西娅前可以抽空去理发店，改完造型后检查头像通知。",
+  "body": "去接露西娅之前，还来得及拐去理发店换个发型。",
   "map": "shop",
   "art": "keys",
   "sources": [
@@ -115,7 +115,7 @@
   "group": "第 1 章",
   "title": "取回衣服",
   "english": "Get Lucia’s Clothes",
-  "body": "出发去接露西娅以前找安迪，确认衣服袋子已经带上。",
+  "body": "安迪手里有露西娅的衣服。去接她之前，带上装衣服的袋子。",
   "map": "clothing",
   "art": "keys",
   "sources": [
@@ -133,7 +133,7 @@
   "group": "第 1 章",
   "title": "家中的冥想",
   "english": "Meditation",
-  "body": "露西娅在家里发出邀请时建议接受。不同攻略对奖杯判定有分歧，这里单独记录体验。",
+  "body": "露西娅在家约你冥想时就能做。错过了也不必马上重开，已有玩家漏了这次仍拿到奖杯。",
   "map": "meditation",
   "art": "keys",
   "sources": [
@@ -152,7 +152,7 @@
   "group": "第 1 章",
   "title": "卡尔的钓鱼挑战",
   "english": "Catch a Bigger Fish",
-  "body": "找卡尔比一场，注意要在挑战中获胜。满足钓鱼相关奖杯后可同时核对奖杯页。",
+  "body": "跟卡尔比谁钓的鱼更大。光钓上来还不够，得赢过他才算。",
   "map": "fishing",
   "art": "keys",
   "sources": [
@@ -171,7 +171,7 @@
   "group": "第 1 章",
   "title": "肯顿的沉船",
   "english": "Kenton Rees",
-  "body": "从 Island Dreams 开始，成套探索潜点再回店报到。第三章回看海事争端的后续。",
+  "body": "从 Island Dreams 开始。每片沉船区的宝物收齐了，回店找肯顿。第三章还有海事争端的后续。",
   "map": "treasure",
   "art": "keys",
   "sources": [
@@ -190,7 +190,7 @@
   "group": "第 1 章",
   "title": "传说中的沼泽生物",
   "english": "Kirk",
-  "body": "第一段在夜里寻找线索，中段查看树木雕像，最后一次会面也安排在夜间。算作一条陌生人故事。",
+  "body": "第一次找线索和最后一次见面都在夜里。中间那段找树木雕像，三段合起来算一个陌生人故事。",
   "map": "easteregg",
   "art": "keys",
   "sources": [
@@ -205,7 +205,7 @@
   "group": "第 2 章",
   "title": "凯尔的农场",
   "english": "Kyle",
-  "body": "到 McKittrick 农场，完成物资委托后继续主线，第三章再去看凯尔。",
+  "body": "去 McKittrick 农场替凯尔送物资。送完不用在农场等，第三章再回来找他。",
   "map": "event",
   "art": "port",
   "sources": [
@@ -220,7 +220,7 @@
   "group": "第 2 章",
   "title": "港口失踪的游客",
   "english": "Alvan",
-  "body": "从 Gellhorn 的游客事件开始，收到后续提示时回到陈列室查证。整条线可以计入陌生人成就。",
+  "body": "游客在盖尔霍恩港失踪。收到后续消息后回陈列室查线索，整条故事能算进陌生人成就。",
   "map": "event",
   "art": "port",
   "sources": [
@@ -238,7 +238,7 @@
   "group": "第 2 章",
   "title": "摩西的车辆订单",
   "english": "Moses",
-  "body": "解锁车库后按清单交车，最后回去拿礼物。交付车辆和登记给自己使用是不同操作。",
+  "body": "有车库之后，按摩西的订单交车，全部交完还要回去领礼物。交给他的车不能再登记给自己。",
   "map": "vehicle",
   "art": "port",
   "sources": [
@@ -257,7 +257,7 @@
   "group": "第 2 章",
   "title": "见布雷特",
   "english": "Veteran Hunted",
-  "body": "切换到杰森见布雷特，之后接取目标卡。地图里的圆圈表示可能活动范围。",
+  "body": "用杰森去见布雷特，之后就能接目标卡。地图上的圆圈是动物可能出没的范围，别只找圆心。",
   "map": "bret",
   "art": "port",
   "sources": [
@@ -276,7 +276,7 @@
   "group": "第 2 章",
   "title": "泥地俱乐部",
   "english": "Thrillbillies",
-  "body": "Coffee Break 后留意泥地俱乐部的选择。比利的这一关可能出现在故事回顾里，本手册独立计数。",
+  "body": "Coffee Break 后选泥地俱乐部，就能接上比利这条线。回顾里也许会列出来，进度在这里勾。",
   "map": "race",
   "art": "port",
   "sources": [
@@ -295,7 +295,7 @@
   "group": "第 2 章",
   "title": "加入比利的行动",
   "english": "Twist Wrist, Smash, Grab",
-  "body": "紧跟泥地俱乐部的邀请。两个可选条目都能在这里记录，不影响 91 关主清单。",
+  "body": "泥地俱乐部之后，接下比利的邀请。这是他的第二件可选委托，两件都不占 91 关主线的名额。",
   "map": "smash",
   "art": "port",
   "sources": [
@@ -314,7 +314,7 @@
   "group": "第 2 章",
   "title": "艾弗里当铺",
   "english": "Hit Avery Pawn",
-  "body": "在港口探索时单独查看当铺的可选标识，完成后等任务结算。",
+  "body": "逛盖尔霍恩港时，找艾弗里当铺旁的支线图标。只进店买卖东西不算完成委托。",
   "map": "fence",
   "art": "port",
   "sources": [
@@ -329,7 +329,7 @@
   "group": "第 2 章",
   "title": "保龄球馆",
   "english": "Hit Kingpin Bowling",
-  "body": "记下手表、Gutterball 和保险箱三项。想知道具体条件，到奖杯页查看保龄球馆。",
+  "body": "这条线牵涉手表、Gutterball 和保险箱。想顺手拿奖杯，在成就里搜“保龄球馆”。",
   "map": "gang",
   "art": "port",
   "sources": [
@@ -347,7 +347,7 @@
   "group": "第 2 章",
   "title": "怀曼的车单",
   "english": "Wyman",
-  "body": "终极版专属。先确认版本权益再看怀曼的车辆列表，标准版可略过。",
+  "body": "终极版专属。打开怀曼发来的车单找指定车型，标准版里没有这张单。",
   "map": "vehicle",
   "art": "port",
   "sources": [
@@ -365,7 +365,7 @@
   "group": "第 3 章",
   "title": "初次街头赛",
   "english": "Join a Street Race",
-  "body": "是认识亚戈的一条入口。赢过的比赛名称可以记在笔记里，方便对照不同赛事数。",
+  "body": "参加街头赛有机会结识亚戈。把赢过的赛道名记下来，后面凑 30 场能少跑重复的比赛。",
   "map": "race",
   "art": "vice",
   "sources": [
@@ -384,7 +384,7 @@
   "group": "第 3 章",
   "title": "给亚戈当导师",
   "english": "Bumper to Bumper",
-  "body": "换到杰森查亚戈的联系提示，信用核查附近可以回看。",
+  "body": "做到“信用核查”前后，换杰森看看手机里有没有亚戈的消息。",
   "map": "race",
   "art": "vice",
   "sources": [
@@ -399,7 +399,7 @@
   "group": "第 3 章",
   "title": "与亚戈竞赛",
   "english": "Race Against Yago",
-  "body": "带时限。看见邀请尽快赴约，想完整体验这条线建议先留一份存档。",
+  "body": "亚戈这次的邀约有时限。收到消息就去赴约，别在路上接另一场长比赛。",
   "map": "race",
   "art": "vice",
   "sources": [
@@ -417,7 +417,7 @@
   "group": "第 3 章",
   "title": "兄弟之间",
   "english": "Brother to Brother",
-  "body": "杰森出面支持亚戈，接续前面的竞速线。按整条线核对陌生人进度。",
+  "body": "接着前面的竞速故事，换杰森去帮亚戈。陌生人进度按这一整条故事算。",
   "map": "race",
   "art": "vice",
   "sources": [
@@ -432,7 +432,7 @@
   "group": "第 3 章",
   "title": "商场的老鼠",
   "english": "Mall Rats",
-  "body": "单独出发接比利的任务。之后继续关注 Impaler 以及 Hometown Heroes 的邀请。",
+  "body": "一个人去商场接比利的活。办完以后，手机里还会有跟 Impaler 和 Hometown Heroes 有关的邀请。",
   "map": "vehicle",
   "art": "vice",
   "sources": [
@@ -447,7 +447,7 @@
   "group": "第 3 章",
   "title": "安迪的入会之路",
   "english": "Andy",
-  "body": "使用露西娅推进。先完成多段入会前置，处理费用和车辆后，到仓库完成最后一次会面。",
+  "body": "这条线得用露西娅。办完入会的几件差事，交费、搞定车，最后再到仓库见面。",
   "map": "event",
   "art": "vice",
   "sources": [
@@ -465,7 +465,7 @@
   "group": "第 3 章",
   "title": "亚斯马尼的委托",
   "english": "Yasmani",
-  "body": "珠宝、ATM、短期贷款和银行各有进度，部分会跳过。后续咖啡馆任务在第四章核对。",
+  "body": "亚斯马尼会找你办珠宝、ATM、短期贷款和银行的事，有些环节可能跳过。咖啡馆碰头要等到第四章。",
   "map": "bank",
   "art": "vice",
   "sources": [
@@ -480,7 +480,7 @@
   "group": "第 3 章",
   "title": "兰迪的心愿单",
   "english": "Randy",
-  "body": "核对 Coquette D10、Mamba GT 及 Thrax 等指定款式，交付完后再找兰迪结算。",
+  "body": "兰迪的单子上有 Coquette D10、Mamba GT 和 Thrax。按指定款式交齐，再回去找他结账。",
   "map": "vehicle",
   "art": "vice",
   "sources": [
@@ -498,7 +498,7 @@
   "group": "第 3 章",
   "title": "关闭实验室",
   "english": "Tyrone",
-  "body": "跟着杰森的泰隆线检查各处进度。完成后再查看是否还有礼物领取。",
+  "body": "切到杰森，跟着泰隆逐处关掉实验室。最后一处办完，回去看看还有没有礼物。",
   "map": "kittylab",
   "art": "vice",
   "sources": [
@@ -516,7 +516,7 @@
   "group": "第 3 章",
   "title": "无名特技人",
   "english": "Papa Audacity",
-  "body": "从无名特技人开始，找到工程师并连续参加特技活动，等发布会出现再收尾。",
+  "body": "从无名特技人那儿接活，找到工程师，再连跑几场特技。等到发布会，这段故事才收尾。",
   "map": "stunt",
   "art": "vice",
   "sources": [
@@ -534,7 +534,7 @@
   "group": "第 4 章",
   "title": "埃迪的派对",
   "english": "Eddie Acosta",
-  "body": "单人前往派对。有搭档同行却无法开启时，先看邀请上的参与条件。",
+  "body": "埃迪的派对得一个人去。到了门口进不去，看看搭档是不是还跟在身边。",
   "map": "event",
   "art": "mill",
   "sources": [
@@ -549,7 +549,7 @@
   "group": "第 4 章",
   "title": "最后一程的飞行员",
   "english": "Pilot Pete",
-  "body": "用杰森取回飞机，再按提示到不同机场继续送货。完整任务线可计入陌生人进度。",
+  "body": "用杰森取回飞机，再往各个机场送货。整条送货线做完，能算一段陌生人故事。",
   "map": "transport",
   "art": "mill",
   "sources": [
@@ -564,7 +564,7 @@
   "group": "第 4 章",
   "title": "接到来电",
   "english": "Shayna",
-  "body": "露西娅专属，有时间限制。收到电话后留意接人的图标，建议暂缓其他长任务。",
+  "body": "露西娅的限时电话。接通后，地图上会标出接人的地方，赶在邀约过期前过去。",
   "map": "event",
   "art": "mill",
   "sources": [
@@ -582,7 +582,7 @@
   "group": "第 4 章",
   "title": "咖啡馆碰头",
   "english": "That’s Where The Money Is…",
-  "body": "按邀请等在咖啡馆。完成后检查运钞车成就，记录下一步是否出现。",
+  "body": "按约定时间到咖啡馆碰头。会面结束后，运钞车成就的下一步也值得一起看。",
   "map": "food",
   "art": "mill",
   "sources": [
@@ -597,7 +597,7 @@
   "group": "第 4 章",
   "title": "最后一次冲水",
   "english": "Dr. Merle",
-  "body": "在 Frank’s Waffles 寻找后续会面提示。这条陌生人任务与 No Flushers 相关。",
+  "body": "No Flushers 的后续在 Frank’s Waffles。去店里找约你见面的人。",
   "map": "food",
   "art": "mill",
   "sources": [
@@ -612,7 +612,7 @@
   "group": "第 4 章",
   "title": "再次测试",
   "english": "Freddie",
-  "body": "留意弗雷迪的后续测试邀请。若正在同行，先看该图标对角色的要求。",
+  "body": "弗雷迪还会再约一次测试。跟搭档同行时接不了，看看邀请点名找的是谁。",
   "map": "event",
   "art": "mill",
   "sources": [
@@ -627,7 +627,7 @@
   "group": "第 4 章",
   "title": "仅凭邀请",
   "english": "Capri Police",
-  "body": "到卡普里留意邀请相关标记，完成后核对陌生人进度。",
+  "body": "到了卡普里，在地图上找邀请标记。这场会面算进陌生人故事。",
   "map": "civic",
   "art": "mill",
   "sources": [
@@ -642,7 +642,7 @@
   "group": "第 4 章",
   "title": "渡渡鸟行动",
   "english": "Dodos Rising",
-  "body": "救助黑猩猩、海洋动物、工业设施事件之后还有一次会面。以见完联络人为整条线的检查点。",
+  "body": "救过黑猩猩和海洋动物，办完工业设施那一段，还差最后一次见面。回去找联络人收尾。",
   "map": "event",
   "art": "mill",
   "sources": [

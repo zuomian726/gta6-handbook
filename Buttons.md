@@ -4,7 +4,7 @@
 
 按场景切换。采用经典或左手布局后，以游戏内 Settings → Control Scheme 显示为准。
 
-核对来源 [Rockstar Support](https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings) · [GTAVI Vice](https://gtavi-vice.com/guides/gta-6-controls) · [GTASix Tools](https://gtasix.tools/guides/gta-6-controls/) · [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout)
+出处 [Rockstar Support](https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings) · [GTAVI Vice](https://gtavi-vice.com/guides/gta-6-controls) · [GTASix Tools](https://gtasix.tools/guides/gta-6-controls/) · [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout)
 
 ## 导航与搭档
 

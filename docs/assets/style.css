@@ -372,3 +372,37 @@ html:not(.enhanced) :where(.tools,.checkbar,button,#section-name,#lookup,.tick){
 .paper-tip{margin:14px 0 4px}
 @media(max-width:430px){.paper-hit{gap:8px}.page-jump{padding:7px;font-size:12px}.paper-hit .hit{font-size:15px}.turn-pages button{padding:6px 8px;font-size:13px}.turn-pages a{font-size:13px}}
 @media(max-width:355px){.turn-pages{gap:3px;padding:5px}.turn-pages button{padding-inline:7px}.turn-pages a{font-size:12px}.paper-hit{gap:5px}.paper-numbers .page-jump{padding:7px 5px}}
+
+/* 街道图与专题入口 */
+.quicknav,#zone-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:16px 0}
+.quicknav a,.quicknav a.where,#zone-bar .small{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:7px 12px;display:inline-flex;align-items:center;gap:5px;font:600 14px/1.45 var(--sans);color:var(--ink);text-decoration:none;margin:0;min-height:40px}
+.quicknav a:hover,#zone-bar button:hover{border-color:var(--red);color:var(--red)}
+.quicknav svg{width:15px;height:15px}
+#zone-bar,.hotfilters{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;margin:8px 0;scrollbar-width:thin}
+#zone-bar button,.hotfilters a{flex-shrink:0}
+#locator{touch-action:none}
+#map-focus{overflow-wrap:anywhere}
+#map-focus>div{min-width:0}
+#location-plot,.checkgroup{scroll-margin-top:88px}
+#atlas .chapterhead{margin-bottom:15px}
+#atlas .filterbar{margin-top:12px}
+#atlas .table-info{margin:8px 0}
+#atlas .sheet-tools{margin:8px 0}
+#atlas .map-window{background:#0d2637}
+#atlas .map-legend{pointer-events:none}
+#place-list details[open] summary{font-weight:650}
+.brand .brandthin{display:inline}
+@media(min-width:761px){
+ .paths{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .paths a:nth-child(odd){border-left:0;padding-left:0}
+ .paths a:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media(max-width:760px){
+ #locator{height:clamp(330px,55svh,500px)}
+ .quicknav a,.quicknav a.where,#zone-bar .small{padding:6px 10px;font-size:13px}
+ .paths a,.paths a+a{padding-block:11px}
+}
+#atlas #lookup{scroll-margin-top:76px}
+.chapter[tabindex="-1"]:focus,.checkgroup[tabindex="-1"]:focus,.topic[tabindex="-1"]:focus{outline:none}
+#atlas .filterbar{margin-bottom:4px}
+#map-legend{background-color:#10202cde}
