@@ -332,7 +332,7 @@ async function follow(target,update=true,keyboard=false){
  }
  else {
     if(name==='atlas'){resetPlaceInput();updatePlaces()}
-    if(name==='atlas')reveal(id('lookup'));else reveal(entry,!Object.hasOwn(listNames,name));
+    reveal(entry,!Object.hasOwn(listNames,name));
     if(fromPanel || keyboard)focusPassage(entry);
  }
 }

@@ -383,8 +383,13 @@ html:not(.enhanced) :where(.tools,.checkbar,button,#section-name,#lookup,.tick){
 #locator{touch-action:none}
 #map-focus{overflow-wrap:anywhere}
 #map-focus>div{min-width:0}
-#location-plot,.checkgroup{scroll-margin-top:88px}
-#atlas .chapterhead{margin-bottom:15px}
+#location-plot,.checkgroup{scroll-margin-top:0}
+#atlas .chapterhead{margin-bottom:14px}
+#atlas .chapterindex{display:none}
+#atlas .chapterhead h2{font-size:clamp(24px,3vw,34px)}
+#atlas .chapterhead p{font-size:14px;line-height:1.5;margin:5px 0 0}
+#atlas .chapterhead .titleline{border:none}
+@media(max-width:760px){#atlas .chapterhead p{display:none}#atlas.chapter{padding-top:0}}
 #atlas .filterbar{margin-top:12px}
 #atlas .table-info{margin:8px 0}
 #atlas .sheet-tools{margin:8px 0}
@@ -402,7 +407,6 @@ html:not(.enhanced) :where(.tools,.checkbar,button,#section-name,#lookup,.tick){
  .quicknav a,.quicknav a.where,#zone-bar .small{padding:6px 10px;font-size:13px}
  .paths a,.paths a+a{padding-block:11px}
 }
-#atlas #lookup{scroll-margin-top:76px}
 .chapter[tabindex="-1"]:focus,.checkgroup[tabindex="-1"]:focus,.topic[tabindex="-1"]:focus{outline:none}
 #atlas .filterbar{margin-bottom:4px}
 #map-legend{background-color:#10202cde}
