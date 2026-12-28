@@ -301,7 +301,7 @@ function focusPassage(el){
 }
 async function follow(target,update=true,keyboard=false){
  const token=++moveToken;
- let name=unpack(target.slice(1)),point=name.startsWith('pin-'),filteredAtlas=name.startsWith('atlas?');
+ let name=prepareField(unpack(target.slice(1))),point=name.startsWith('pin-'),filteredAtlas=name.startsWith('atlas?');
  const entry=id(name);
  if(!point && !filteredAtlas && !entry)return;
  if(entry && !point && !entry.closest('main'))return;
@@ -345,6 +345,7 @@ function buildCatalog(){
         catalog.push({title,id,hay,kind,chapter:s.dataset.name,pure:fold(title),caption:summary.slice(0,62)});
     };
     make(s.dataset.name,s.id,'第 '+s.dataset.number+' 节');
+    for(const row of galleries.get(s.id)?.rows || [])make(row.title,'field-'+row.pin,row.area+' · '+row.look+' '+row.place+' '+row.how,cat,row.words);
     for(const el of $$('[data-title]',s)){
         const kind=el.classList.contains('step')?'jobs':cat;
         const title=el.dataset.title;
@@ -1103,22 +1104,164 @@ function installRouteReader(){
 }
 installRouteReader();
 
-// Do not send any reading state in image requests. Offline copies keep their own pixels.
-for(const shot of $$('.field-image img')){
-    if(shot.getAttribute('src').startsWith('data:'))continue;
-    const url=shot.src, name=url.split('/').pop();
-    const fallback='https://raw.githubusercontent.com/fbritoferreira/gta6/79416f554b6412a4438cdbde24302a6b7cd28945/public/screenshots/'+name;
-    let tried=false;
-    function failed(){
-        if(!tried){tried=true;shot.src=fallback;return}
-        if(!shot.isConnected)return;
-        const link=node('a','图片暂时未载入 · 查看原图 ↗','failed');
-        link.href=url;link.target='_blank';link.rel='noopener noreferrer';
-        shot.replaceWith(link);
+// Each chapter is searchable in full. Add cards just before the reader reaches them.
+const galleries=new Map(), fieldIndex=new Map(), fieldRoutes=new Map();
+function fieldCard(r,chapter){
+    const card=node('figure','','field-card');
+    card.id='field-'+r.pin;
+    const compact=['单品','造型','整套搭配'].includes(r.kind);
+    const textOnly=!r.art;
+    if(compact)card.classList.add('product');
+    if(textOnly)card.classList.add('written');
+    if(r.art){
+        const wrap=node('div','','field-pictures');
+        const shots=r.art.length>1 && r.art.every(([,w,h])=>w>600 && w>h);
+        if(shots && r.art.length>6)card.classList.add('many-views');
+        if(r.art.length>1)wrap.classList.add(shots?'field-shots':'outfit-parts');
+        for(const [src,w,h,caption] of r.art){
+            const link=node('a','','field-image');
+            link.setAttribute('aria-label','放大'+r.title);
+            link.href=src;link.target='_blank';link.rel='noopener noreferrer';
+            if(w===h && w<=320)link.classList.add('item-thumb');
+            const im=new Image();im.width=w;im.height=h;im.alt=r.title+' · '+(caption||r.label);
+            im.loading='lazy';im.decoding='async';im.referrerPolicy='no-referrer';im.src=src;
+            link.append(im);
+            if(shots){
+                const frame=node('div','','field-view');
+                frame.append(link);
+                if(caption)frame.append(node('div',caption,'field-tone'));
+                wrap.append(frame);
+            }else wrap.append(link);
+        }
+        card.append(wrap);
     }
-    shot.addEventListener('error',failed);
-    if(shot.complete && !shot.naturalWidth)failed();
+    const cap=node('figcaption','');
+    const top=node('div','','field-meta');
+    top.append(node('b',[...new Set([r.group,r.label])].join(' · ')),node('span',r.area+(r.grid && !compact && r.kind!=='车型'?'　'+r.grid:'')));
+    cap.append(top,node('h4',r.title));
+    if(r.colors?.length){
+        const swatches=node('div','','swatches');swatches.setAttribute('aria-hidden','true');
+        for(const color of r.colors){const item=node('i','');item.style.backgroundColor=color;swatches.append(item)}
+        cap.append(swatches);
+    }
+    cap.append(node('p',r.look,'field-look'));
+    const line=(key,value)=>{const p=node('p','');p.append(node('strong',key),value);cap.append(p)};
+    line('地点',r.place);
+    line(chapter==='eggs'?'触发':chapter==='travel'?'查找':'获取',r.how);
+    if(r.note)cap.append(node('p',r.note,'field-note'));
+    card.append(cap);
+    const bar=node('div','','field-links');
+    if(r.original || r.imageCredit){
+        const refs=node('div','','field-refs');
+        for(const [name,url] of [['看原图 ↗',r.original],['图源 ↗',r.imageCredit]])if(url){
+            const a=node('a',name);a.href=url;a.target='_blank';a.rel='noopener noreferrer';refs.append(a);
+        }
+        cap.append(refs);
+    }
+    const link=node('a','来源 ↗','source');link.href=r.source;link.target='_blank';link.rel='noopener noreferrer';
+    if(r.target){
+        for(const [pid,cell] of (r.points||[[r.target,r.grid]])){
+            const pin=node('a',r.points?'地图 '+cell+' ↗':'在地图上看　'+cell+' ↗','field-pin');
+            pin.href='#atlas';pin.dataset.pin=pid;pin.setAttribute('aria-label','在地图上看'+r.title+'，'+cell);
+            bar.append(pin);
+        }
+    }else if(r.pin.startsWith('pin-'))link.textContent='查看来源地图 ↗';
+    bar.append(link);card.append(bar);
+    return card;
 }
+for(const key of ['style','travel','eggs']){
+    const chapter=id(key),rows=JSON.parse(id('index-'+key).textContent);
+    const grid=$('.field-library',chapter),opening=$('.field-opening',chapter),more=$('.field-more',chapter);
+    const tools=id('guide-'+key),input=$('input',tools),select=$('select',tools),count=$('.field-count',tools);
+    const modes=$$('[data-mode]',tools);
+    let shown=[],cursor=0,mode='',observer;
+    const fixed=$$('figure[id]',opening).map(el=>[el,el.id]);
+    for(const r of rows){
+        r.words=fold([r.pin,r.kind,r.group,r.title,r.label,r.look,r.area,r.place,r.how,r.grid,r.alias,r.note].filter(Boolean).join(' '));
+        fieldIndex.set('field-'+r.pin,{key,r});
+    }
+    function controls(){
+        select.replaceChildren(new Option('所有分类',''));
+        const options=new Set(rows.filter(r=>!mode||mode===r.kind).map(r=>r.group));
+        for(const group of options)select.add(new Option(group,group));
+        for(const button of modes)button.setAttribute('aria-pressed',String(button.dataset.mode===mode));
+    }
+    function next(){
+        const end=Math.min(shown.length,cursor+24);
+        const batch=document.createDocumentFragment();
+        while(cursor<end)batch.append(fieldCard(shown[cursor++],key));
+        grid.append(batch);
+        more.hidden=cursor>=shown.length;
+        if(!more.hidden)more.textContent='继续浏览　'+(shown.length-cursor).toLocaleString('en-US')+' 张卡片 ↓';
+    }
+    function show(one=null){
+        const words=tokens(input.value);
+        const all=!mode&&!select.value&&!words.length&&!one;
+        grid.replaceChildren();cursor=0;
+        opening.hidden=!all;
+        for(const [el,name] of fixed){if(all)el.id=name;else el.removeAttribute('id')}
+        shown=one?[one]:rows.filter(r=>all?!r.opening:(!mode||mode===r.kind)&&(!select.value||select.value===r.group)&&words.every(w=>r.words.includes(w)));
+        count.textContent=all?'':one?'已定位到图鉴条目 · 重置可看全部':shown.length?shown.length.toLocaleString('en-US')+' 张卡片':'没找到。试试英文名、地名，或清除分类。';
+        next();
+    }
+    function reset(nextMode='',one=null){
+        input.value='';mode=nextMode;controls();show(one);
+    }
+    const state={rows,reset};galleries.set(key,state);
+    for(const b of modes){
+        b.addEventListener('click',()=>{
+            mode=b.dataset.mode;controls();show();
+            if(tools.getBoundingClientRect().top<$('.mast').offsetHeight)tools.scrollIntoView({block:'start'});
+        });
+        if(b.id)fieldRoutes.set(b.id,{key,mode:b.dataset.mode});
+    }
+    $('.field-reset',tools).onclick=()=>reset();
+    input.oninput=()=>show();select.onchange=()=>show();
+    more.onclick=()=>next();
+    if('IntersectionObserver' in window){
+        observer=new IntersectionObserver(entries=>{
+            if(!more.hidden && entries.some(e=>e.isIntersecting))next();
+        },{rootMargin:'1150px 0px'});
+        observer.observe(more);
+    }
+    tools.hidden=false;reset();
+}
+function prepareField(name){
+    const route=fieldRoutes.get(name);
+    if(route){galleries.get(route.key).reset(route.mode);return route.key}
+    if(galleries.has(name))galleries.get(name).reset();
+    if(name==='portal' && id('portal').closest('[hidden]'))galleries.get('eggs').reset();
+    const found=fieldIndex.get(name);
+    if(found && (!id(name)||id(name).closest('[hidden]'))){
+        galleries.get(found.key).reset('',found.r.opening?null:found.r);
+    }
+    return name;
+}
+const fieldZoom=node('dialog','','field-zoom');
+fieldZoom.setAttribute('aria-label','图鉴原图');
+const closeZoom=node('button','关闭 ×'),bigShot=new Image(),zoomLabel=node('p','');
+closeZoom.type='button';bigShot.referrerPolicy='no-referrer';
+fieldZoom.append(bigShot,zoomLabel,closeZoom);document.body.append(fieldZoom);
+fieldZoom.addEventListener('click',e=>{
+    if(e.target===bigShot){fieldZoom.classList.toggle('full');return}
+    fieldZoom.close();
+});
+fieldZoom.addEventListener('close',()=>{bigShot.removeAttribute('src');fieldZoom.classList.remove('full')});
+document.addEventListener('click',e=>{
+    const a=e.target.closest?.('a.field-image');
+    if(!a||!fieldZoom.showModal||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    const im=$('img',a);if(!im?.naturalWidth)return;
+    e.preventDefault();bigShot.src=im.src;bigShot.alt=im.alt;
+    zoomLabel.textContent=im.alt+'　'+im.naturalWidth+' × '+im.naturalHeight;
+    fieldZoom.showModal();fieldZoom.scrollTo(0,0);
+});
+function fieldFailure(img){
+    const link=img.closest('a.field-image');if(!link)return;
+    link.classList.add('failed');link.textContent='暂时无法加载，打开原图 ↗';
+}
+document.addEventListener('error',e=>{if(e.target instanceof HTMLImageElement)fieldFailure(e.target)},true);
+for(const im of $$('.field-image img'))if(im.complete&&!im.naturalWidth)fieldFailure(im);
+
 
 appearance();scoreAll();$$('[data-star]').forEach(setMark);html.classList.add('enhanced');
 if(!/Mac|iPhone|iPad/.test(navigator.platform))$('kbd').textContent='Ctrl K';

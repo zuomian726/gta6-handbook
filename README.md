@@ -5,14 +5,20 @@
 </p>
 
 <p align="center">
-  <a href="https://zuomian726.github.io/gta6-handbook/#style"><img src="docs/assets/entry-style.png" width="32%" alt="服装图鉴 · 32 张"></a>
-  <a href="https://zuomian726.github.io/gta6-handbook/#travel"><img src="docs/assets/entry-travel.png" width="32%" alt="载具图鉴 · 32 张"></a>
-  <a href="https://zuomian726.github.io/gta6-handbook/#eggs"><img src="docs/assets/entry-eggs.png" width="32%" alt="彩蛋图鉴 · 36 张"></a>
+  <a href="https://zuomian726.github.io/gta6-handbook/#style"><img src="docs/assets/entry-style.png" width="32%" alt="服装与造型 · 6,170 条"></a>
+  <a href="https://zuomian726.github.io/gta6-handbook/#travel"><img src="docs/assets/entry-travel.png" width="32%" alt="载具图鉴 · 602 款"></a>
+  <a href="https://zuomian726.github.io/gta6-handbook/#eggs"><img src="docs/assets/entry-eggs.png" width="32%" alt="彩蛋图鉴 · 447 条记录"></a>
 </p>
 
 **图鉴速查**　[渐变训练背心](https://zuomian726.github.io/gta6-handbook/#field-pin-clothing-pickups-078)　·　[暗红色 Emerus](https://zuomian726.github.io/gta6-handbook/#field-pin-standout-vehicle-044)　·　[骑水上摩托的狗](https://zuomian726.github.io/gta6-handbook/#field-pin-easter-egg-096)　·　[回到旧罪恶城的 14 站](https://zuomian726.github.io/gta6-handbook/#portal)
 
-100 张游戏截图，图下写着地点、拿法或触发条件。按「在地图上看」就能定位。遇到剧情分支或限时物品，建议先留个存档。
+| 想找什么 | 从这里翻 |
+| --- | --- |
+| 衣服去哪儿买 | [单品和配色](https://zuomian726.github.io/gta6-handbook/#wardrobe) · [112 套穿搭](https://zuomian726.github.io/gta6-handbook/#outfits) · [发型与纹身](https://zuomian726.github.io/gta6-handbook/#makeovers) |
+| 想开哪一款 | [602 款载具](https://zuomian726.github.io/gta6-handbook/#models) · [特殊涂装](https://zuomian726.github.io/gta6-handbook/#liveries) · [车库与登记](https://zuomian726.github.io/gta6-handbook/#travel-tips) |
+| 去哪儿碰运气 | [355 条彩蛋线索](https://zuomian726.github.io/gta6-handbook/#eggs) · [78 个手机扫描点](https://zuomian726.github.io/gta6-handbook/#scans) · [旧罪恶城 14 站](https://zuomian726.github.io/gta6-handbook/#portal) |
+
+衣服按角色和款式排在一起，试穿图下写着配色和售价。找车可以搜中英文车名，再看地图上的车位。6,170 条服装与造型记录包含发型、纹身和不同配色。
 
 | 正在玩到哪儿 | 直接翻到 |
 | :--- | :--- |
@@ -34,6 +40,6 @@
 
 ---
 
-地图数据和图鉴截图来自 [Open GTA 6 Map (fbritoferreira)](https://github.com/fbritoferreira/gta6)。地图数据依 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 筛选、改编并补充中文说明。游戏画面通过外链显示，权利归相应权利人。
+地图资料来自 [Open GTA 6 Map (fbritoferreira)](https://github.com/fbritoferreira/gta6)。地图数据依 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 筛选、改编并补充中文说明。中文款名与试穿截图参考 [安稳 GTA 数据库](https://www.antwen.cn/gta6/clothing)。单品与配色参考 [Kerosene](https://kerosene.gg/research/database/wardrobe/) 和 [GTA Jim](https://gtajim.com/wardrobe/)，车型与场景参考 [MyGTAmap](https://mygtamap.com/vehicles/) 和 [GTABase](https://www.gtabase.com/gta-6/map/)。游戏画面通过外链显示，权利归相应权利人。
 
 《GTA 手册》由玩家独立整理，资料均来自公开网络。如有侵权，请[联系我删除](https://github.com/zuomian726/gta6-handbook/issues/new?template=rights.md)。[权利声明](NOTICE.md) · [纠错和补充](https://github.com/zuomian726/gta6-handbook/issues)

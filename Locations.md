@@ -18,7 +18,7 @@ area 缺失时按邻近区域锚点补全，near 是相对社区地标的估算�
 
 在[地点索引](https://zuomian726.github.io/gta6-handbook/#atlas)展开“按线索查找”，或直接查看[收藏卡与屋顶](https://zuomian726.github.io/gta6-handbook/#atlas?kind=card&q=屋顶)、[书刊与货架](https://zuomian726.github.io/gta6-handbook/#atlas?kind=magazine&q=货架)、[水下金币](https://zuomian726.github.io/gta6-handbook/#atlas?kind=doubloon&q=水下)、[前空翻挑战](https://zuomian726.github.io/gta6-handbook/#atlas?kind=stunt&q=前空翻)。
 
-原始数据经过字段筛选、地点编号加前缀、取整、分组、补充中文分类及地标提示。Pins.json 去掉截图路径、现实地址和标志。另在 [FieldGuide.json](data/FieldGuide.json) 保留 100 个对应截图文件名、尺寸、校验值和中文图注，网页按同一上游的 [海岸线、地表、道路、铁路和路号](https://github.com/fbritoferreira/gta6/tree/79416f554b6412a4438cdbde24302a6b7cd28945/public/data)重新绘制。上游依据游戏和可打印地图标绘，本站简化坐标、分组压缩并调整图层样式，改编数据继续按 CC BY 4.0 署名。未使用原图瓦片或游戏截图。社区坐标可能有重复候选、缺漏或随机刷新的情况。收集计数以游戏为准。
+原始数据经过字段筛选、地点编号加前缀、取整、分组、补充中文分类及地标提示。Pins.json 去掉截图路径、现实地址和标志。另在 [FieldGuide.json](data/FieldGuide.json) 整理图鉴、款式、配色、实景照片与商品图的外部链接、尺寸和校验值。target 对应地图，points 列出同一车型的多个地点。图鉴点位还收录部分仅有来源地图的新线索，网页按同一上游的 [海岸线、地表、道路、铁路和路号](https://github.com/fbritoferreira/gta6/tree/79416f554b6412a4438cdbde24302a6b7cd28945/public/data)重新绘制。上游依据游戏和可打印地图标绘，本站简化坐标、分组压缩并调整图层样式，改编数据继续按 CC BY 4.0 署名。未使用原图瓦片或游戏截图。社区坐标可能有重复候选、缺漏或随机刷新的情况。收集计数以游戏为准。
 
 查找定点跳伞时，请在 basejump 类中按 type 区分 25 个挑战与 61 条降落伞拾取记录。冥想地点也可能对应两个角色的独立进度。具体目标见[完成度](Goals.md)。
 
